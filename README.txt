@@ -80,8 +80,7 @@ sound on the click that reveals them; the rest play muted and loop.
   assets/videos/phase-reluctant.mp4        slide 43       portrait 9:16    Phase 1 clip: reluctant
   assets/videos/phase-student.mp4          slide 43       portrait 9:16    Phase 2 clip: being taught by Immie
   assets/videos/phase-soloist.mp4          slide 43       portrait 9:16    Phase 3 clip: dancing alone
-  assets/audio/walk-up.mp3                 slide 44       audio            Walk-up song for the award (plays on the "MASON" click)
-
+  assets/audio/walk-up.m4a                 slide 44       audio            Walk-up song: "6 In the Morning" (the Hyrox Instagram song). Starts on the confetti click, loops, fades out on leaving [SUPPLIED]
   (Slide 32 "A pattern emerges" reuses the six chart-*.jpg photos from slide 4.)
   (Radar chart values/criteria on slide 42 are placeholders: edit CHARTS at the top of assets/js/deck.js.)
 

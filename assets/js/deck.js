@@ -73,7 +73,7 @@ const VIDEOS = {
 };
 
 const AUDIO = {
-  walkUp:         'assets/audio/walk-up.mp3',                  // award slide - Walk-up song for the award (plays on the "MASON" click)
+  walkUp:         { src: 'assets/audio/walk-up.m4a', loop: true }, // slide 44 - Walk-up song: "6 In the Morning" (the Hyrox Instagram song). Starts on the confetti click, loops, fades out on leaving
 };
 
 // Radar chart ("Mason vs the competition"). ALL VALUES ARE PLACEHOLDERS (0 to max).
@@ -219,22 +219,52 @@ const CHARTS = {
     slides.forEach((s, i) => s.querySelectorAll('video, audio').forEach((v) => {
       const want = i === cur && step >= playAt(v);
       if (want) {
+        if (v._fade) { cancelAnimationFrame(v._fade); v._fade = null; v.volume = 1; }
         if (v.paused && !v.ended) {
           const pr = v.play();
           if (pr && pr.catch) pr.catch(() => {
             // autoplay with sound refused (no tap/key yet): play muted, unmute on the next tap/key
             if (v.dataset.sound && !v.muted && v.tagName === 'VIDEO') { v.muted = true; v.dataset.wantSound = '1'; v.play().catch(() => {}); }
+            else if (v.tagName === 'AUDIO') v.dataset.retry = '1';   // try again on the next tap/key
           });
         }
+      } else if (v.tagName === 'AUDIO') {
+        if (!v.paused) fadeOut(v, i === cur ? 350 : 1200);   // back = quick fade; leaving the slide = 1.2 s fade
+        else { try { v.currentTime = 0; } catch (e) {} }
       } else if (!v.paused || v.currentTime > 0) {
         v.pause();
         if (v.dataset.sound || i !== cur) { try { v.currentTime = 0; } catch (e) {} }
       }
     }));
   }
-  ['pointerdown', 'keydown'].forEach((ev) => document.addEventListener(ev, () => {
+  function fadeOut(m, ms) {
+    if (m._fade) return;
+    const v0 = m.volume, t0 = performance.now();
+    const tick = (t) => {
+      const k = Math.min(1, (t - t0) / ms);
+      try { m.volume = v0 * (1 - k); } catch (e) {}          // iOS ignores volume: it just stops at the end
+      if (k < 1) m._fade = requestAnimationFrame(tick);
+      else { m._fade = null; m.pause(); try { m.currentTime = 0; } catch (e) {} m.volume = 1; }
+    };
+    m._fade = requestAnimationFrame(tick);
+  }
+  // Autoplay unlock: on the first tap/click/key, silently prime every audio element inside that gesture
+  // (needed on iOS/Safari), so later cues can start with sound the instant their click lands.
+  let unlocked = false;
+  function unlockAudio() {
     document.querySelectorAll('video[data-want-sound]').forEach((v) => { v.muted = false; delete v.dataset.wantSound; });
-  }, true));
+    document.querySelectorAll('audio[data-retry]').forEach((a) => { delete a.dataset.retry; a.play().catch(() => {}); });
+    if (unlocked) return;
+    unlocked = true;
+    document.querySelectorAll('audio').forEach((a) => {
+      if (!a.paused) return;
+      a.muted = true;
+      const pr = a.play();
+      const done = () => { if (!a.dataset.retry && playAt(a) > step || a.closest('.slide') !== slides[cur]) { a.pause(); try { a.currentTime = 0; } catch (e) {} } a.muted = false; };
+      if (pr && pr.then) pr.then(done, () => { a.muted = false; unlocked = false; }); else done();
+    });
+  }
+  ['pointerdown', 'touchend', 'keydown', 'click'].forEach((ev) => document.addEventListener(ev, unlockAudio, true));
 
   /* ---------- rendering ---------- */
   function setBuildClasses(el, n) {
