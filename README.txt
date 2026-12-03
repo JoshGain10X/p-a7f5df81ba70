@@ -1,4 +1,4 @@
-MASON: MY LITTLE BROTHER — best man deck v1 (opening section)
+MASON: MY LITTLE BROTHER — best man deck v2 (full speech, 45 slides, 172 clicks)
 
 RUN LOCALLY: double-click index.html (Chrome recommended), press F for fullscreen. Works fully offline.
 LIVE LINK (once published): https://joshgain10x.github.io/p-a7f5df81ba70/   (unlisted, no password)
@@ -21,11 +21,76 @@ PHONE / TABLET CONTROLS
   Portrait works (letterboxed) with a "Rotate for best view" hint; landscape fills the screen.
   Videos play muted inline; if iOS blocks autoplay, the next tap starts them.
 
-PHOTOS / VIDEOS: put files in assets/photos/ and assets/videos/ with the names listed
-in the PHOTOS / VIDEOS config at the top of assets/js/deck.js (or edit the paths there).
-Missing files show a labelled grey placeholder automatically.
+PHOTOS / VIDEOS / AUDIO: put files in assets/photos/, assets/videos/ and assets/audio/ with the
+exact names below (or edit the paths in the config at the top of assets/js/deck.js).
+Missing files show a labelled grey placeholder automatically. Videos marked [SOUND] play with
+sound on the click that reveals them; the rest play muted and loop.
 
-SPEAKER SCRIPT: edit the <aside class="notes"> inside each slide in index.html.
+  FILE                                      SLIDE    SHAPE            WHAT
+  assets/photos/heartfelt.jpg              slide 1, 3     landscape 4:3    Heartfelt photo of Josh & Mason
+  assets/photos/da-nams.jpg                slide 2        landscape 5:4    "Da nams on the bed"
+  assets/photos/drop-ball.jpg              slide 2        landscape 5:4    "Drop ball in the garden"
+  assets/photos/moon-stomp.jpg             slide 2        landscape 5:4    "The skinhead moon stomp"
+  assets/photos/ballet-school.jpg          slide 2        landscape 5:4    The ballet school
+  assets/videos/moon-stomp.mp4             slide 2        landscape        The skinhead moon stomp in action (optional)
+  assets/photos/chart-astronaut.jpg        slide 4, 32    landscape 4:3    Little Mason, astronaut (costume)
+  assets/photos/chart-nascar.jpg           slide 4, 32    landscape 4:3    Mason, NASCAR driver (overalls)
+  assets/photos/chart-ice-hockey.jpg       slide 4, 32    landscape 4:3    Mason, ice hockey kit
+  assets/photos/chart-wwe.jpg              slide 4, 32    landscape 4:3    Mason, WWE wrestler outfit
+  assets/photos/chart-bike-empire.jpg      slide 4, 32    landscape 4:3    The Surrey Bike Empire
+  assets/photos/chart-ballet.jpg           slide 4, 32    landscape 4:3    Mason, ballet mogul
+  assets/photos/mugshot.jpg                slide 6        portrait 5:6     Immie mugshot-style photo (straight to camera)
+  assets/photos/immie.jpg                  slide 7        portrait 4:5     Immie looking stunning
+  assets/photos/crazy-golf.jpg             slide 8        landscape 4:3    Mason at crazy golf (Florida)
+  assets/photos/immie-nice.jpg             slide 10       landscape 4:3    A lovely photo of Immie (dancing, or at the school)
+  assets/photos/immie-suspect.jpg          slide 11       portrait 4:5     Immie, for the PRIME SUSPECT slam
+  assets/photos/tiktok-early.jpg           slide 21       portrait 9:16    Still from an early TikTok (Mason reluctant)
+  assets/photos/tiktok-mid.jpg             slide 21       portrait 9:16    Still from a middle-era TikTok (joining in)
+  assets/photos/tiktok-now.jpg             slide 21       portrait 9:16    Still from a recent TikTok (Mason leading/choreographing)
+  assets/videos/tiktok-early.mp4           slide 21       portrait 9:16    Early TikTok: Mason reluctant
+  assets/videos/tiktok-mid.mp4             slide 21       portrait 9:16    Middle TikTok: joining in
+  assets/videos/tiktok-now.mp4             slide 21       portrait 9:16    Recent TikTok: Mason leading / choreographing
+  assets/photos/age4-chair.jpg             slide 22       landscape 4:3    Mason aged 4, white briefs, on a chair, singing
+  assets/videos/age4-song.mp4              slide 22       landscape 4:3    Mason aged 4 singing "dan nam dan nam..." (optional; photo used if missing) [SOUND]
+  assets/photos/choc-advert.jpg            slide 23       landscape 16:9   Still from the early-2000s chocolate bar advert
+  assets/videos/choc-advert.mp4            slide 23       landscape 16:9   The early-2000s chocolate bar advert the song came from [SOUND]
+  assets/photos/show-costume-1.jpg         slide 24       portrait 4:5     Annual show costume #1
+  assets/photos/show-costume-2.jpg         slide 24       portrait 4:5     Annual show costume #2
+  assets/photos/show-costume-3.jpg         slide 24       portrait 4:5     Annual show costume #3
+  assets/photos/jack-frost.jpg             slide 25       portrait 3:4     Jack Frost: silver zigzags, Batman top, white sparkly tights
+  assets/photos/cricket.jpg                slide 26       landscape 4:3    Mason in full cricket whites
+  assets/photos/cricket-australia.jpg      slide 26       landscape 4:3    Cricket tour of Australia
+  assets/videos/hyrox-dress.mp4            slide 28       portrait 384x736 LOCKED: Mason Hyrox dress clip with song (supplied, already in place) [SOUND]
+  assets/photos/oxford-gown.jpg            slide 29       portrait 3:4     Mason in his Oxford gown (full length; robes get zoomed)
+  assets/photos/oxford-dinner.jpg          slide 29       landscape 4:3    Oxford formal dinner
+  assets/photos/lipstick-1.jpg             slide 30       portrait 4:5     Lipstick photo #1
+  assets/photos/lipstick-2.jpg             slide 30       portrait 4:5     Lipstick photo #2
+  assets/photos/dreads-1.jpg               slide 31       portrait 4:5     The dreadlocks look #1
+  assets/photos/dreads-2.jpg               slide 31       portrait 4:5     The dreadlocks look #2
+  assets/photos/nine-to-five.jpg           slide 33       landscape 16:9   Still for the 9 to 5 performance (shown until the video exists)
+  assets/videos/nine-to-five.mp4           slide 33       landscape 16:9   Mason performing Dolly Parton's 9 to 5 with your sister and Dad [SOUND]
+  assets/photos/verdict-stage.jpg          slide 35       landscape 4:3    Mason on stage
+  assets/photos/verdict-school.jpg         slide 35       landscape 4:3    Mason & Immie at their ballet school
+  assets/photos/verdict-partner.jpg        slide 35       landscape 4:3    Mason & Immie together
+  assets/photos/google-criteria.png        slide 38       landscape ~16:9  Screenshot: Google results for "most powerful man in ballet" (the criteria)
+  assets/photos/phase-reluctant.jpg        slide 43       portrait 9:16    Still: Phase 1, reluctant (video looks forced)
+  assets/photos/phase-student.jpg          slide 43       portrait 9:16    Still: Phase 2, student (taught by Immie)
+  assets/photos/phase-soloist.jpg          slide 43       portrait 9:16    Still: Phase 3, soloist (dancing alone)
+  assets/photos/jump.jpg                   slide 43       landscape 3:2    Striking photo of Mason mid-jump
+  assets/videos/phase-reluctant.mp4        slide 43       portrait 9:16    Phase 1 clip: reluctant
+  assets/videos/phase-student.mp4          slide 43       portrait 9:16    Phase 2 clip: being taught by Immie
+  assets/videos/phase-soloist.mp4          slide 43       portrait 9:16    Phase 3 clip: dancing alone
+  assets/audio/walk-up.mp3                 slide 44       audio            Walk-up song for the award (plays on the "MASON" click)
+
+  (Slide 32 "A pattern emerges" reuses the six chart-*.jpg photos from slide 4.)
+  (Radar chart values/criteria on slide 42 are placeholders: edit CHARTS at the top of assets/js/deck.js.)
+
+EDITING SLIDES / SPEAKER NOTES
+  Slides 7-45 are generated: edit /workspace/speech/deck-src/build.py (text, notes, fill-ins), then run
+      python3 /workspace/speech/deck-src/build.py
+  It rewrites index.html, the config block in assets/js/deck.js and this asset list
+  (slides 1-6 come from deck-src/v1_slides.html). Do NOT hand-edit index.html or deck.js directly,
+  they get overwritten. Fill-in fields show on the slides as yellow [BRACKETED] tags.
 
 REDEPLOYING UPDATES (same URL every time)
   On the Grok Bot box, after editing anything in /workspace/speech/deck/:

@@ -12,32 +12,79 @@
    .jpg / .jpeg / .png / .webp all work — just make the path match.
    ========================================================================== */
 const PHOTOS = {
-  // Slides 1 & 3 — the big "innocent" title photo
-  heartfelt:    'assets/photos/heartfelt.jpg',      // Josh & Mason, heartfelt (landscape works best)
-
-  // Slide 2 — memory cards (landscape 5:4)
-  daNams:       'assets/photos/da-nams.jpg',        // "Da nams on the bed"
-  dropBall:     'assets/photos/drop-ball.jpg',      // "Drop ball in the garden"
-  moonStomp:    'assets/photos/moon-stomp.jpg',     // "The skinhead moon stomp" (a video can replace this, see VIDEOS)
-  balletSchool: 'assets/photos/ballet-school.jpg',  // "Ballet school"
-
-  // Slide 4 — The Promising Boy chart (small landscape thumbnails)
-  astronaut:    'assets/photos/chart-astronaut.jpg',
-  nascar:       'assets/photos/chart-nascar.jpg',
-  iceHockey:    'assets/photos/chart-ice-hockey.jpg',
-  wwe:          'assets/photos/chart-wwe.jpg',
-  bikeEmpire:   'assets/photos/chart-bike-empire.jpg',
-  ballet:       'assets/photos/chart-ballet.jpg',   // "The Most Powerful Man in Ballet" (bigger card)
-
-  // Slide 6 — Exhibit A mugshot (portrait 5:6)
-  mugshot:      'assets/photos/mugshot.jpg',
+  heartfelt:      'assets/photos/heartfelt.jpg',               // slide 1, 3 - Heartfelt photo of Josh & Mason (landscape 4:3)
+  daNams:         'assets/photos/da-nams.jpg',                 // slide 2 - "Da nams on the bed" (landscape 5:4)
+  dropBall:       'assets/photos/drop-ball.jpg',               // slide 2 - "Drop ball in the garden" (landscape 5:4)
+  moonStomp:      'assets/photos/moon-stomp.jpg',              // slide 2 - "The skinhead moon stomp" (landscape 5:4)
+  balletSchool:   'assets/photos/ballet-school.jpg',           // slide 2 - The ballet school (landscape 5:4)
+  astronaut:      'assets/photos/chart-astronaut.jpg',         // slide 4, 32 - Little Mason, astronaut (costume) (landscape 4:3)
+  nascar:         'assets/photos/chart-nascar.jpg',            // slide 4, 32 - Mason, NASCAR driver (overalls) (landscape 4:3)
+  iceHockey:      'assets/photos/chart-ice-hockey.jpg',        // slide 4, 32 - Mason, ice hockey kit (landscape 4:3)
+  wwe:            'assets/photos/chart-wwe.jpg',               // slide 4, 32 - Mason, WWE wrestler outfit (landscape 4:3)
+  bikeEmpire:     'assets/photos/chart-bike-empire.jpg',       // slide 4, 32 - The Surrey Bike Empire (landscape 4:3)
+  ballet:         'assets/photos/chart-ballet.jpg',            // slide 4, 32 - Mason, ballet mogul (landscape 4:3)
+  mugshot:        'assets/photos/mugshot.jpg',                 // slide 6 - Immie mugshot-style photo (straight to camera) (portrait 5:6)
+  immieHero:      'assets/photos/immie.jpg',                   // slide 7 - Immie looking stunning (portrait 4:5)
+  crazyGolf:      'assets/photos/crazy-golf.jpg',              // slide 8 - Mason at crazy golf (Florida) (landscape 4:3)
+  immieNice:      'assets/photos/immie-nice.jpg',              // slide 10 - A lovely photo of Immie (dancing, or at the school) (landscape 4:3)
+  immieSuspect:   'assets/photos/immie-suspect.jpg',           // slide 11 - Immie, for the PRIME SUSPECT slam (portrait 4:5)
+  tiktokEarly:    'assets/photos/tiktok-early.jpg',            // slide 21 - Still from an early TikTok (Mason reluctant) (portrait 9:16)
+  tiktokMid:      'assets/photos/tiktok-mid.jpg',              // slide 21 - Still from a middle-era TikTok (joining in) (portrait 9:16)
+  tiktokNow:      'assets/photos/tiktok-now.jpg',              // slide 21 - Still from a recent TikTok (Mason leading/choreographing) (portrait 9:16)
+  age4Chair:      'assets/photos/age4-chair.jpg',              // slide 22 - Mason aged 4, white briefs, on a chair, singing (landscape 4:3)
+  chocAdvert:     'assets/photos/choc-advert.jpg',             // slide 23 - Still from the early-2000s chocolate bar advert (landscape 16:9)
+  showCostume1:   'assets/photos/show-costume-1.jpg',          // slide 24 - Annual show costume #1 (portrait 4:5)
+  showCostume2:   'assets/photos/show-costume-2.jpg',          // slide 24 - Annual show costume #2 (portrait 4:5)
+  showCostume3:   'assets/photos/show-costume-3.jpg',          // slide 24 - Annual show costume #3 (portrait 4:5)
+  jackFrost:      'assets/photos/jack-frost.jpg',              // slide 25 - Jack Frost: silver zigzags, Batman top, white sparkly tights (portrait 3:4)
+  cricket:        'assets/photos/cricket.jpg',                 // slide 26 - Mason in full cricket whites (landscape 4:3)
+  cricketTour:    'assets/photos/cricket-australia.jpg',       // slide 26 - Cricket tour of Australia (landscape 4:3)
+  oxfordGown:     'assets/photos/oxford-gown.jpg',             // slide 29 - Mason in his Oxford gown (full length; robes get zoomed) (portrait 3:4)
+  oxfordDinner:   'assets/photos/oxford-dinner.jpg',           // slide 29 - Oxford formal dinner (landscape 4:3)
+  lipstick1:      'assets/photos/lipstick-1.jpg',              // slide 30 - Lipstick photo #1 (portrait 4:5)
+  lipstick2:      'assets/photos/lipstick-2.jpg',              // slide 30 - Lipstick photo #2 (portrait 4:5)
+  dreads1:        'assets/photos/dreads-1.jpg',                // slide 31 - The dreadlocks look #1 (portrait 4:5)
+  dreads2:        'assets/photos/dreads-2.jpg',                // slide 31 - The dreadlocks look #2 (portrait 4:5)
+  nineToFive:     'assets/photos/nine-to-five.jpg',            // slide 33 - Still for the 9 to 5 performance (shown until the video exists) (landscape 16:9)
+  verdictStage:   'assets/photos/verdict-stage.jpg',           // slide 35 - Mason on stage (landscape 4:3)
+  verdictSchool:  'assets/photos/verdict-school.jpg',          // slide 35 - Mason & Immie at their ballet school (landscape 4:3)
+  verdictPartner: 'assets/photos/verdict-partner.jpg',         // slide 35 - Mason & Immie together (landscape 4:3)
+  googleCriteria: 'assets/photos/google-criteria.png',         // slide 38 - Screenshot: Google results for "most powerful man in ballet" (the criteria) (landscape ~16:9)
+  phaseReluctant: 'assets/photos/phase-reluctant.jpg',         // slide 43 - Still: Phase 1, reluctant (video looks forced) (portrait 9:16)
+  phaseStudent:   'assets/photos/phase-student.jpg',           // slide 43 - Still: Phase 2, student (taught by Immie) (portrait 9:16)
+  phaseSoloist:   'assets/photos/phase-soloist.jpg',           // slide 43 - Still: Phase 3, soloist (dancing alone) (portrait 9:16)
+  jumpPhoto:      'assets/photos/jump.jpg',                    // slide 43 - Striking photo of Mason mid-jump (landscape 3:2)
 };
 
 const VIDEOS = {
   // A video takes priority over the photo with the same key, if the file exists.
-  // Videos play muted and loop while their slide is on screen.
-  // To play with sound use: moonStomp: { src: 'assets/videos/moon-stomp.mp4', sound: true }
-  moonStomp:    'assets/videos/moon-stomp.mp4',     // Slide 2 — the skinhead moon stomp in action (optional)
+  // sound: true = plays with sound (starts on the click that reveals it); loop: false = plays once.
+  moonStomp:      'assets/videos/moon-stomp.mp4',              // slide 2 - The skinhead moon stomp in action (optional) (landscape)
+  tiktokEarly:    'assets/videos/tiktok-early.mp4',            // slide 21 - Early TikTok: Mason reluctant (portrait 9:16)
+  tiktokMid:      'assets/videos/tiktok-mid.mp4',              // slide 21 - Middle TikTok: joining in (portrait 9:16)
+  tiktokNow:      'assets/videos/tiktok-now.mp4',              // slide 21 - Recent TikTok: Mason leading / choreographing (portrait 9:16)
+  age4Song:       { src: 'assets/videos/age4-song.mp4', sound: true, loop: false }, // slide 22 - Mason aged 4 singing "dan nam dan nam..." (optional; photo used if missing) (landscape 4:3)
+  chocAdvert:     { src: 'assets/videos/choc-advert.mp4', sound: true, loop: false }, // slide 23 - The early-2000s chocolate bar advert the song came from (landscape 16:9)
+  hyroxDress:     { src: 'assets/videos/hyrox-dress.mp4', sound: true, loop: false }, // slide 28 - LOCKED: Mason Hyrox dress clip with song (supplied, already in place) (portrait 384x736)
+  nineToFive:     { src: 'assets/videos/nine-to-five.mp4', sound: true, loop: false }, // slide 33 - Mason performing Dolly Parton's 9 to 5 with your sister and Dad (landscape 16:9)
+  phaseReluctant: 'assets/videos/phase-reluctant.mp4',         // slide 43 - Phase 1 clip: reluctant (portrait 9:16)
+  phaseStudent:   'assets/videos/phase-student.mp4',           // slide 43 - Phase 2 clip: being taught by Immie (portrait 9:16)
+  phaseSoloist:   'assets/videos/phase-soloist.mp4',           // slide 43 - Phase 3 clip: dancing alone (portrait 9:16)
+};
+
+const AUDIO = {
+  walkUp:         'assets/audio/walk-up.mp3',                  // award slide - Walk-up song for the award (plays on the "MASON" click)
+};
+
+// Radar chart ("Mason vs the competition"). ALL VALUES ARE PLACEHOLDERS (0 to max).
+// Replace the axis names with the criteria from the real Google screenshot. Lowest Mason value gets the "weakest point" ring.
+const CHARTS = {
+  radar: {
+    axes:        ['Influence', 'Business', 'Showmanship', 'Costumes', 'Enthusiasm', 'Dancing'],
+    competition: [9, 8, 7, 5, 7, 10],
+    mason:       [4, 6, 10, 10, 10, 3],
+    max: 10,
+  },
 };
 /* ======================= end of config — engine below ===================== */
 
@@ -99,7 +146,8 @@ const VIDEOS = {
       };
       if (v && v.src) {
         const vid = document.createElement('video');
-        vid.muted = !v.sound; vid.loop = true; vid.playsInline = true; vid.preload = 'auto';
+        vid.muted = !v.sound; vid.loop = v.loop !== false;
+        if (v.sound) vid.dataset.sound = '1'; vid.playsInline = true; vid.preload = 'auto';
         // iOS Safari: inline playback + muted attribute are required for autoplay; anything else starts on the next tap
         vid.setAttribute('playsinline', ''); vid.setAttribute('webkit-playsinline', '');
         if (!v.sound) vid.setAttribute('muted', '');
@@ -114,17 +162,87 @@ const VIDEOS = {
     });
   }
 
+  // A video/audio plays when its slide is on screen AND its build has been reached:
+  // data-play="k" on the figure, else the build of the nearest [data-b] ancestor, else straight away.
+  function playAt(m) {
+    const host = m.closest('[data-play]');
+    if (host) return +host.dataset.play;
+    const b = m.closest('[data-b]');
+    return b ? +b.dataset.b : 0;
+  }
+  /* ---------- audio cues: <span data-audio="key"> ---------- */
+  function initAudio() {
+    document.querySelectorAll('[data-audio]').forEach((el) => {
+      const a = entry(typeof AUDIO !== 'undefined' ? AUDIO[el.dataset.audio] : null);
+      if (!a || !a.src) return;
+      const au = document.createElement('audio');
+      au.preload = 'auto'; au.dataset.sound = '1'; au.loop = !!a.loop;
+      au.addEventListener('error', () => au.remove(), { once: true });
+      au.src = a.src;
+      el.appendChild(au);
+    });
+  }
+
+  /* ---------- radar chart (values in CHARTS config at the top) ---------- */
+  function initCharts() {
+    if (typeof CHARTS === 'undefined') return;
+    document.querySelectorAll('svg[data-chart="radar"]').forEach((svg) => {
+      const c = CHARTS.radar, n = c.axes.length, cx = +svg.dataset.cx, cy = +svg.dataset.cy, R = +svg.dataset.r;
+      const NS = 'http://www.w3.org/2000/svg';
+      const pt = (k, v) => { const a = -Math.PI / 2 + k * 2 * Math.PI / n, r = R * v / c.max; return [cx + r * Math.cos(a), cy + r * Math.sin(a)]; };
+      const mk = (tag, attrs, parent) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); (parent || svg).appendChild(e); return e; };
+      const g = mk('g', { class: 'rd-grid' });
+      for (let ring = 1; ring <= 5; ring++) mk('polygon', { points: c.axes.map((_, k) => pt(k, c.max * ring / 5).join(',')).join(' ') }, g);
+      c.axes.forEach((name, k) => {
+        const [x, y] = pt(k, c.max); mk('line', { x1: cx, y1: cy, x2: x, y2: y }, g);
+        const [lx, ly] = pt(k, c.max * 1.17);
+        const t = mk('text', { x: lx, y: ly + 12, class: 'rd-label', 'text-anchor': Math.abs(lx - cx) < 20 ? 'middle' : (lx > cx ? 'start' : 'end') });
+        t.textContent = name;
+      });
+      const poly = (vals, cls, b) => {
+        const p = mk('polygon', { points: vals.map((v, k) => pt(k, v).join(',')).join(' '), class: cls, 'data-b': b });
+        p.style.transformOrigin = cx + 'px ' + cy + 'px';
+      };
+      poly(c.competition, 'rd-comp', 1);
+      poly(c.mason, 'rd-mason', 2);
+      let w = 0; c.mason.forEach((v, k) => { if (v < c.mason[w]) w = k; });
+      const [wx, wy] = pt(w, c.mason[w]);
+      const ring = mk('circle', { cx: wx, cy: wy, r: 34, class: 'rd-weak', 'data-b': 3 });
+      ring.style.transformOrigin = wx + 'px ' + wy + 'px';
+      const [lx, ly] = pt(w, c.max * 1.17);
+      const hl = mk('text', { x: lx, y: ly + 12, class: 'rd-label rd-weak-label', 'data-b': 3, 'text-anchor': Math.abs(lx - cx) < 20 ? 'middle' : (lx > cx ? 'start' : 'end') });
+      hl.textContent = c.axes[w];
+    });
+  }
+
   function syncVideos() {
-    slides.forEach((s, i) => s.querySelectorAll('video').forEach((v) => {
-      if (i === cur) { const pr = v.play(); if (pr && pr.catch) pr.catch(() => {}); }
-      else { v.pause(); }
+    slides.forEach((s, i) => s.querySelectorAll('video, audio').forEach((v) => {
+      const want = i === cur && step >= playAt(v);
+      if (want) {
+        if (v.paused && !v.ended) {
+          const pr = v.play();
+          if (pr && pr.catch) pr.catch(() => {
+            // autoplay with sound refused (no tap/key yet): play muted, unmute on the next tap/key
+            if (v.dataset.sound && !v.muted && v.tagName === 'VIDEO') { v.muted = true; v.dataset.wantSound = '1'; v.play().catch(() => {}); }
+          });
+        }
+      } else if (!v.paused || v.currentTime > 0) {
+        v.pause();
+        if (v.dataset.sound || i !== cur) { try { v.currentTime = 0; } catch (e) {} }
+      }
     }));
   }
+  ['pointerdown', 'keydown'].forEach((ev) => document.addEventListener(ev, () => {
+    document.querySelectorAll('video[data-want-sound]').forEach((v) => { v.muted = false; delete v.dataset.wantSound; });
+  }, true));
 
   /* ---------- rendering ---------- */
   function setBuildClasses(el, n) {
     const max = parseInt(el.dataset.builds || '0', 10);
     for (let k = 1; k <= max; k++) el.classList.toggle('b' + k, k <= n);
+    // generic builds: data-b="k" appears at click k, data-bout="k" disappears at click k
+    el.querySelectorAll('[data-b]').forEach((x) => x.classList.toggle('on', n >= +x.dataset.b));
+    el.querySelectorAll('[data-bout]').forEach((x) => x.classList.toggle('off', n >= +x.dataset.bout));
   }
   function instantly(el, fn) {
     el.classList.add('instant');
@@ -293,6 +411,8 @@ const VIDEOS = {
 
   /* ---------- start (supports #slide.build in the URL, e.g. index.html#4.6) ---------- */
   initMedia();
+  initAudio();
+  initCharts();
   const m = /^#(\d+)(?:\.(\d+))?$/.exec(location.hash || '');
   show(m ? parseInt(m[1], 10) - 1 : 0, m && m[2] ? parseInt(m[2], 10) : 0, { instant: true });
   // expose a tiny API for testing
