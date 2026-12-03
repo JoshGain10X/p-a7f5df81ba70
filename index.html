@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Mason: My Little Brother</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#000000">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="format-detection" content="telephone=no">
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/deck.css">
+</head>
+<body>
+<!--
+  MASON: MY LITTLE BROTHER — best man deck, v1 (opening section)
+  Photos/videos: edit the PHOTOS / VIDEOS config at the top of assets/js/deck.js.
+  Speaker script: the <aside class="notes"> inside each slide (press N to show).
+  data-builds = number of clicks on that slide before moving on.
+  data-cues   = what each click reveals (shown in the notes overlay as "next click").
+-->
+
+<!-- Shared SVG defs: rough "rubber stamp" ink edges -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <filter id="ink" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="5" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feComponentTransfer in="n" result="spots"><feFuncA type="discrete" tableValues="1 1 1 0.35 1 1 1 1"/></feComponentTransfer>
+      <feComposite in="d" in2="spots" operator="in"/>
+    </filter>
+  </defs>
+</svg>
+
+<div id="viewport">
+<div id="stage">
+
+  <!-- ============ SLIDE 1 — TITLE (innocent) ============ -->
+  <section class="slide s-title s1" data-builds="0">
+    <div class="title-block">
+      <div class="t1">MASON:</div>
+      <div class="t2">MY LITTLE<br>BROTHER</div>
+    </div>
+    <div class="byline">A best man&rsquo;s speech &middot; 18&nbsp;December&nbsp;2026</div>
+    <figure class="photo kb hero" data-photo="heartfelt" data-label="Heartfelt photo of Josh &amp; Mason"></figure>
+    <aside class="notes">
+      <p>In true Gain fashion, I sat down an hour ago and thought, ah, I&rsquo;d better start writing my speech.</p>
+      <p>So I started thinking about what I could say about Mason. And what came into my head was&hellip;</p>
+    </aside>
+  </section>
+
+  <!-- ============ SLIDE 2 — MEMORIES ============ -->
+  <section class="slide s-memories s2" data-builds="5"
+    data-cues="Da nams on the bed|Drop ball in the garden|The skinhead moon stomp|Ballet school (card)|Everything fades &rarr; &lsquo;Ballet school.&rsquo; alone">
+    <div class="kicker">What came into my head&hellip;</div>
+    <div class="card c1"><figure class="photo kb" data-photo="daNams" data-label="Da nams on the bed"></figure><div class="cap">Da nams on the&nbsp;bed</div></div>
+    <div class="card c2"><figure class="photo kb" data-photo="dropBall" data-label="Drop ball in the garden"></figure><div class="cap">Drop ball in the&nbsp;garden</div></div>
+    <div class="card c3"><figure class="photo kb" data-photo="moonStomp" data-video="moonStomp" data-label="The skinhead moon stomp"></figure><div class="cap">The skinhead moon&nbsp;stomp</div></div>
+    <div class="card c4"><figure class="photo kb" data-photo="balletSchool" data-label="The ballet school"></figure><div class="cap">Ballet school</div></div>
+    <div class="alone">Ballet school.</div>
+    <aside class="notes">
+      <p>&hellip;da nams on the bed&hellip; <em>[click]</em> drop ball in the garden&hellip; <em>[click]</em> the skinhead moon stomp&hellip; <em>[click]</em> ballet school.</p>
+      <p><em>(Stop. Stare.) [click]</em> Ballet school.</p>
+      <p>How has my brother ended up as the owner of a ballet school?</p>
+      <p>I then spent the remaining 57 minutes of my preparation time thinking about that one question. Which means I ran out of time to write a speech.</p>
+      <p>So instead, I&rsquo;m just going to share with you the results of my investigation.</p>
+    </aside>
+  </section>
+
+  <!-- ============ SLIDE 3 — TITLE REVEAL ============ -->
+  <section class="slide s-title s3" data-builds="1" data-cues="&hellip;WHAT WENT WRONG? (photo cracks, line slams in)">
+    <div class="title-block">
+      <div class="t1">MASON:</div>
+      <div class="t2">MY LITTLE<br>BROTHER</div>
+      <div class="t3">&hellip;WHAT WENT<br>WRONG?</div>
+    </div>
+    <div class="byline">A best man&rsquo;s speech &middot; 18&nbsp;December&nbsp;2026</div>
+    <figure class="photo kb hero" data-photo="heartfelt" data-label="Heartfelt photo of Josh &amp; Mason">
+      <svg class="crack" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+        <g class="crack-lines">
+          <path pathLength="1" d="M68 32 L73 21 L79 15 L84 6 L88 0"/>
+          <path pathLength="1" d="M68 32 L80 30 L89 36 L100 33"/>
+          <path pathLength="1" d="M68 32 L75 43 L80 55 L91 68 L97 82 L100 86"/>
+          <path pathLength="1" d="M68 32 L65 45 L58 57 L61 71 L55 88 L53 100"/>
+          <path pathLength="1" d="M68 32 L57 30 L45 22 L31 25 L19 15 L0 17"/>
+          <path pathLength="1" d="M68 32 L61 19 L59 8 L55 0"/>
+          <path pathLength="1" d="M68 32 L58 39 L44 41 L33 52 L18 55 L0 63"/>
+          <path pathLength="1" d="M63 28 L70 26.5 L73.5 33 L70 37.5 L63.5 36 Z"/>
+        </g>
+      </svg>
+    </figure>
+    <aside class="notes">
+      <p>So for the next hour, I&rsquo;ll be talking to you about&hellip;</p>
+      <p>Mason: My Little Brother&hellip; <em>[click]</em> What Went Wrong?</p>
+    </aside>
+  </section>
+
+  <!-- ============ SLIDE 4 — THE PROMISING BOY (chart) ============ -->
+  <section class="slide s-chart s4" data-builds="6"
+    data-cues="Astronaut|NASCAR Driver|Ice Hockey Player|WWE Wrestler|The Surrey Bike Empire|THE PLUMMET &rarr; The Most Powerful Man in Ballet">
+    <h1 class="chart-title">THE PROMISING BOY</h1>
+    <div class="chart-sub">Fig. 1 &mdash; Career ambitions of M. Gain vs. big brother pride</div>
+    <svg class="chart" viewBox="0 0 1920 1080" aria-hidden="true">
+      <defs>
+        <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse" x="200" y="900">
+          <path d="M50 0 L0 0 0 50" fill="none" stroke="#d9d4c8" stroke-width="1.5"/>
+        </pattern>
+        <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+          <path d="M0 0 L10 5 L0 10 z" fill="#16161a"/>
+        </marker>
+        <marker id="arrowRed" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto">
+          <path d="M0 0 L10 5 L0 10 z" fill="#d3262f"/>
+        </marker>
+      </defs>
+      <rect x="200" y="200" width="1600" height="700" fill="url(#grid)"/>
+      <line class="axis" x1="200" y1="900" x2="200" y2="185" marker-end="url(#arrow)"/>
+      <line class="axis" x1="200" y1="900" x2="1850" y2="900" marker-end="url(#arrow)"/>
+      <text class="axis-label" transform="translate(150 550) rotate(-90)" text-anchor="middle">BIG BROTHER PRIDE</text>
+      <text class="axis-label" x="1850" y="962" text-anchor="end">AGE</text>
+      <g class="ticks">
+        <g class="tk tk1"><line x1="290" y1="900" x2="290" y2="915"/><text x="290" y="950">5</text></g>
+        <g class="tk tk2"><line x1="520" y1="900" x2="520" y2="915"/><text x="520" y="950">8</text></g>
+        <g class="tk tk3"><line x1="750" y1="900" x2="750" y2="915"/><text x="750" y="950">11</text></g>
+        <g class="tk tk4"><line x1="980" y1="900" x2="980" y2="915"/><text x="980" y="950">14</text></g>
+        <g class="tk tk5"><line x1="1210" y1="900" x2="1210" y2="915"/><text x="1210" y="950">18</text></g>
+      </g>
+      <!-- line segments (drawn one per click) -->
+      <path class="seg seg2" pathLength="1" d="M290 620 L520 515"/>
+      <path class="seg seg3" pathLength="1" d="M520 515 L750 410"/>
+      <path class="seg seg4" pathLength="1" d="M750 410 L980 305"/>
+      <path class="seg seg5" pathLength="1" d="M980 305 L1210 200"/>
+      <path class="seg plateau" pathLength="1" d="M1210 200 L1300 188 L1450 192"/>
+      <path class="seg plummet" pathLength="1" d="M1450 192 C1462 260 1480 520 1520 985"/>
+      <!-- points -->
+      <circle class="dot d1" cx="290" cy="620" r="15"/>
+      <circle class="dot d2" cx="520" cy="515" r="15"/>
+      <circle class="dot d3" cx="750" cy="410" r="15"/>
+      <circle class="dot d4" cx="980" cy="305" r="15"/>
+      <circle class="dot d5" cx="1210" cy="200" r="15"/>
+      <g class="splat">
+        <path d="M1520 985 m0 -34 l9 22 22 -12 -8 23 25 3 -22 12 15 20 -24 -6 -2 25 -15 -20 -15 20 -2 -25 -24 6 15 -20 -22 -12 25 -3 -8 -23 22 12 z"/>
+        <circle cx="1520" cy="985" r="12"/>
+      </g>
+      <path class="pointer" pathLength="1" d="M1585 805 C1545 840 1525 890 1524 935" marker-end="url(#arrowRed)"/>
+    </svg>
+    <div class="pt-card p1"><figure class="photo" data-photo="astronaut" data-label="Little Mason, astronaut"></figure><div class="cap">Astronaut</div></div>
+    <div class="pt-card p2"><figure class="photo" data-photo="nascar" data-label="Mason, NASCAR driver"></figure><div class="cap">NASCAR Driver</div></div>
+    <div class="pt-card p3"><figure class="photo" data-photo="iceHockey" data-label="Mason, ice hockey"></figure><div class="cap">Ice Hockey Player</div></div>
+    <div class="pt-card p4"><figure class="photo" data-photo="wwe" data-label="Mason, WWE wrestler"></figure><div class="cap">WWE Wrestler</div></div>
+    <div class="pt-card p5"><figure class="photo" data-photo="bikeEmpire" data-label="The Surrey Bike Empire"></figure><div class="cap">The Surrey Bike Empire</div></div>
+    <div class="annot">what happened here?</div>
+    <div class="pt-card p6"><figure class="photo kb" data-photo="ballet" data-label="Mason, ballet mogul"></figure><div class="cap">The Most Powerful Man in&nbsp;Ballet</div></div>
+    <aside class="notes">
+      <p><em>(Proud big-brother voice, building with each click.)</em></p>
+      <p>Now, Mason was a promising boy. When he was little, he wanted to be&hellip; <em>[click]</em> an astronaut.</p>
+      <p>Then&hellip; <em>[click]</em> a NASCAR driver.</p>
+      <p>Then&hellip; <em>[click]</em> an ice hockey player.</p>
+      <p>Then&hellip; <em>[click]</em> a WWE wrestler.</p>
+      <p>And then, as a young man, he built&hellip; <em>[click]</em> the Surrey Bike Empire.</p>
+      <p><em>(Beat. Drop the pride completely. Deadpan.) [click]</em></p>
+      <p>&hellip;And now he is the most powerful man in ballet.</p>
+    </aside>
+  </section>
+
+  <!-- ============ SLIDE 5 — ADMIN INTERLUDE ============ -->
+  <section class="slide s-admin s5" data-builds="9"
+    data-cues="Clipboard appears|&#10003; Thank everyone for coming|&#10003; Thank parents|&#10003; Bridesmaids|&#10003; Immie looks stunning|+ (far too good for him)|&#10003; Thank Mason for his kind words|+ (he said some, I think)|ADMIN COMPLETE stamp">
+    <div class="ai-msg">My AI of choice has informed me I&nbsp;can&rsquo;t just rinse Mason for the next 45&nbsp;minutes.</div>
+    <div class="board">
+      <div class="clip"></div>
+      <div class="paper">
+        <div class="form-head">
+          <div class="form-ref">FORM BM/1 &middot; BEST MAN OBLIGATIONS</div>
+          <div class="form-status">STATUS: <span class="st-pending">PENDING</span><span class="st-done">COMPLETE</span></div>
+        </div>
+        <div class="form-title">ADMIN</div>
+        <ol class="checklist">
+          <li class="r1"><span class="box"><svg viewBox="0 0 60 60"><path pathLength="1" d="M8 32 L24 48 L54 6"/></svg></span><span class="txt">Thank everyone for coming</span></li>
+          <li class="r2"><span class="box"><svg viewBox="0 0 60 60"><path pathLength="1" d="M8 32 L24 48 L54 6"/></svg></span><span class="txt">Thank <span class="fill">[parents]</span> for <span class="fill">[hosting / paying / raising the suspect]</span></span></li>
+          <li class="r3"><span class="box"><svg viewBox="0 0 60 60"><path pathLength="1" d="M8 32 L24 48 L54 6"/></svg></span><span class="txt">Tell the bridesmaids they look wonderful</span></li>
+          <li class="r4"><span class="box"><svg viewBox="0 0 60 60"><path pathLength="1" d="M8 32 L24 48 L54 6"/></svg></span><span class="txt">Tell Immie she looks stunning <span class="aside a4">(far too good for him)</span></span></li>
+          <li class="r5"><span class="box"><svg viewBox="0 0 60 60"><path pathLength="1" d="M8 32 L24 48 L54 6"/></svg></span><span class="txt">Thank Mason for his kind words <span class="aside a5">(he said some, I think)</span></span></li>
+        </ol>
+        <div class="big-stamp">ADMIN<br>COMPLETE</div>
+      </div>
+    </div>
+    <aside class="notes">
+      <p>My AI of choice has informed me I can&rsquo;t just rinse Mason for the next 45 minutes. Apparently a best man has obligations&hellip; <em>[click]</em></p>
+      <p><em>[click]</em> Thank you all for coming &mdash; it means the world to Mason and Immie.</p>
+      <p><em>[click]</em> Thank you to [parents] for [hosting / paying / raising the suspect].</p>
+      <p><em>[click]</em> The bridesmaids &mdash; you all look wonderful.</p>
+      <p><em>[click]</em> Immie, you look absolutely stunning&hellip; <em>[click]</em> (far too good for him).</p>
+      <p><em>[click]</em> And thank you, Mason, for your kind words&hellip; <em>[click]</em> (he said some, I think).</p>
+      <p><em>[click]</em> Admin complete. Back to the investigation.</p>
+    </aside>
+  </section>
+
+  <!-- ============ SLIDE 6 — EXHIBIT A (holding slide) ============ -->
+  <section class="slide s-suspect s6" data-builds="0">
+    <div class="ex-title">
+      <div class="ex-a">EXHIBIT A:</div>
+      <div class="ex-b">THE PRIME<br>SUSPECT</div>
+    </div>
+    <div class="lineup">
+      <div class="heights">
+        <span style="top:60px">6'6"</span><span style="top:200px">6'0"</span><span style="top:340px">5'6"</span><span style="top:480px">5'0"</span><span style="top:620px">4'6"</span><span style="top:760px">4'0"</span>
+      </div>
+      <figure class="photo kb mug" data-photo="mugshot" data-label="Mason mugshot (straight to camera, unimpressed)"></figure>
+      <div class="placard"><div>MASON GAIN</div><div class="pl-sm">CASE No. 18&middot;12&middot;2026</div></div>
+    </div>
+    <div class="flash"></div>
+    <aside class="notes">
+      <p>Exhibit A: the prime suspect.</p>
+      <p><em>[TO BE CONTINUED &mdash; the next section of the investigation starts here. End of v1.]</em></p>
+    </aside>
+  </section>
+
+</div>
+</div>
+
+<!-- Presenter aids (hidden until used) -->
+<div id="notes" class="hidden" aria-live="polite">
+  <div class="n-head"><span class="n-pos"></span><span class="n-next"></span><span class="n-keys">N notes &middot; G+number jump &middot; B blank &middot; F fullscreen</span><span class="n-touch">Tap right = next &middot; tap left = back &middot; swipe works too</span></div>
+  <div class="n-body"></div>
+</div>
+<div id="goto" class="hidden"></div>
+<div id="blackout"></div>
+
+<!-- Touch devices only: corner menu (notes / fullscreen) and portrait hint -->
+<div id="touchui" aria-label="Presenter menu">
+  <div class="tu-panel">
+    <button type="button" class="tu-btn" data-act="notes"><svg viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5"/></svg><span>Notes</span></button>
+    <button type="button" class="tu-btn" data-act="fullscreen"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg><span>Full screen</span></button>
+  </div>
+  <button type="button" class="tu-toggle" data-act="menu" aria-label="Menu"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg></button>
+</div>
+<div id="rotate-hint"><svg viewBox="0 0 24 24"><path d="M7 3h7a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM19 8a5 5 0 0 1 0 8M17.5 14.5 19 16l1.5-1.5"/></svg>Rotate for best view</div>
+
+<script src="assets/js/deck.js"></script>
+</body>
+</html>
