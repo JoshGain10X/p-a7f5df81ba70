@@ -12,7 +12,7 @@
    .jpg / .jpeg / .png / .webp all work — just make the path match.
    ========================================================================== */
 const PHOTOS = {
-  heartfelt:      'assets/photos/heartfelt.jpg',               // slide 1, 3 - Heartfelt photo of Josh & Mason (landscape 4:3)
+  heartfelt:      { src: 'assets/photos/heartfelt.jpg', pos: '50% 45%' }, // slide 1, 3 - Heartfelt photo of Josh & Mason (landscape 4:3)
   daNams:         'assets/photos/da-nams.jpg',                 // slide 2 - "Da nams on the bed" (landscape 5:4)
   dropBall:       'assets/photos/drop-ball.jpg',               // slide 2 - "Drop ball in the garden" (landscape 5:4)
   moonStomp:      'assets/photos/moon-stomp.jpg',              // slide 2 - "The skinhead moon stomp" (landscape 5:4)
@@ -39,21 +39,24 @@ const PHOTOS = {
   jackFrost:      'assets/photos/jack-frost.jpg',              // slide 25 - Jack Frost: silver zigzags, Batman top, white sparkly tights (portrait 3:4)
   cricket:        'assets/photos/cricket.jpg',                 // slide 26 - Mason in full cricket whites (landscape 4:3)
   cricketTour:    'assets/photos/cricket-australia.jpg',       // slide 26 - Cricket tour of Australia (landscape 4:3)
-  oxfordGown:     'assets/photos/oxford-gown.jpg',             // slide 29 - Mason in his Oxford gown (full length; robes get zoomed) (portrait 3:4)
-  oxfordDinner:   'assets/photos/oxford-dinner.jpg',           // slide 29 - Oxford formal dinner (landscape 4:3)
-  lipstick1:      'assets/photos/lipstick-1.jpg',              // slide 30 - Lipstick photo #1 (portrait 4:5)
-  lipstick2:      'assets/photos/lipstick-2.jpg',              // slide 30 - Lipstick photo #2 (portrait 4:5)
+  oxfordGown:     'assets/photos/oxford-gown.jpg',             // slide 29 - SUPPLIED: Mason in full academic gown between ivy walls (robes get zoomed) (in place) (portrait 3:4)
+  oxfordDinner:   'assets/photos/oxford-dinner.jpg',           // slide 29 - SUPPLIED: formal dinner in the college dining hall (Hogwarts vibes) (in place) (portrait 3:4)
+  oxfordArrival:  'assets/photos/oxford-arrival.jpg',          // slide 29 - SUPPLIED: Mason and Mum on the lawn, arriving at Oxford (in place) (portrait 3:4)
+  lipstick1:      { src: 'assets/photos/lipstick-1.jpg', pos: '50% 40%' }, // slide 30 - SUPPLIED: Mason on the 2011 rugby tour, orange cowboy hat + red lipstick (in place) (portrait 3:4)
+  lipstick2:      'assets/photos/lipstick-2.jpg',              // slide 30 - OPTIONAL second lipstick photo (hidden if missing) (portrait 4:5)
   dreads1:        'assets/photos/dreads-1.jpg',                // slide 31 - The dreadlocks look #1 (portrait 4:5)
   dreads2:        'assets/photos/dreads-2.jpg',                // slide 31 - The dreadlocks look #2 (portrait 4:5)
-  nineToFive:     'assets/photos/nine-to-five.jpg',            // slide 33 - Still for the 9 to 5 performance (shown until the video exists) (landscape 16:9)
-  verdictStage:   'assets/photos/verdict-stage.jpg',           // slide 35 - Mason on stage (landscape 4:3)
-  verdictSchool:  'assets/photos/verdict-school.jpg',          // slide 35 - Mason & Immie at their ballet school (landscape 4:3)
-  verdictPartner: 'assets/photos/verdict-partner.jpg',         // slide 35 - Mason & Immie together (landscape 4:3)
-  googleCriteria: 'assets/photos/google-criteria.png',         // slide 38 - Screenshot: Google results for "most powerful man in ballet" (the criteria) (landscape ~16:9)
-  phaseReluctant: 'assets/photos/phase-reluctant.jpg',         // slide 43 - Still: Phase 1, reluctant (video looks forced) (portrait 9:16)
-  phaseStudent:   'assets/photos/phase-student.jpg',           // slide 43 - Still: Phase 2, student (taught by Immie) (portrait 9:16)
-  phaseSoloist:   'assets/photos/phase-soloist.jpg',           // slide 43 - Still: Phase 3, soloist (dancing alone) (portrait 9:16)
-  jumpPhoto:      'assets/photos/jump.jpg',                    // slide 43 - Striking photo of Mason mid-jump (landscape 3:2)
+  nineToFive:     'assets/photos/nine-to-five.jpg',            // slide 34 - Still for the 9 to 5 performance (shown until the video exists) (landscape 16:9)
+  verdictStage:   'assets/photos/verdict-stage.jpg',           // slide 36 - Mason on stage (landscape 4:3)
+  verdictSchool:  'assets/photos/verdict-school.jpg',          // slide 36 - Mason & Immie at their ballet school (landscape 4:3)
+  verdictPartner: 'assets/photos/verdict-partner.jpg',         // slide 36 - Mason & Immie together (landscape 4:3)
+  googleCriteria: 'assets/photos/google-criteria.png',         // slide 39 - Screenshot: Google results for "most powerful man in ballet" (the criteria) (landscape ~16:9)
+  phaseReluctant: 'assets/photos/phase-reluctant.jpg',         // slide 44 - Still: Phase 1, reluctant (video looks forced) (portrait 9:16)
+  phaseStudent:   'assets/photos/phase-student.jpg',           // slide 44 - Still: Phase 2, student (taught by Immie) (portrait 9:16)
+  phaseSoloist:   'assets/photos/phase-soloist.jpg',           // slide 44 - Still: Phase 3, soloist (dancing alone) (portrait 9:16)
+  jumpPhoto:      { src: 'assets/photos/jump.jpg', pos: '50% 21%' }, // slide 44 - SUPPLIED: Mason mid-air split leap, studio (cropped to the full leap) (portrait 3:4, shown 3:2)
+  jgJumper:       'assets/photos/jg-jumper.jpg',               // slide 33 - SUPPLIED: Mason in Josh's school quarter-zip, initials J.G. (in place) (portrait 3:4)
+  masonLetter:    'assets/photos/mason-letter.jpg',            // slide 47 - SUPPLIED: Mason's childhood letter to Josh (final slide, already in place) (portrait 3:4)
 };
 
 const VIDEOS = {
@@ -66,14 +69,14 @@ const VIDEOS = {
   age4Song:       { src: 'assets/videos/age4-song.mp4', sound: true, loop: false }, // slide 22 - Mason aged 4 singing "dan nam dan nam..." (optional; photo used if missing) (landscape 4:3)
   chocAdvert:     { src: 'assets/videos/choc-advert.mp4', sound: true, loop: false }, // slide 23 - The early-2000s chocolate bar advert the song came from (landscape 16:9)
   hyroxDress:     { src: 'assets/videos/hyrox-dress.mp4', sound: true, loop: false }, // slide 28 - LOCKED: Mason Hyrox dress clip with song (supplied, already in place) (portrait 384x736)
-  nineToFive:     { src: 'assets/videos/nine-to-five.mp4', sound: true, loop: false }, // slide 33 - Mason performing Dolly Parton's 9 to 5 with your sister and Dad (landscape 16:9)
-  phaseReluctant: 'assets/videos/phase-reluctant.mp4',         // slide 43 - Phase 1 clip: reluctant (portrait 9:16)
-  phaseStudent:   'assets/videos/phase-student.mp4',           // slide 43 - Phase 2 clip: being taught by Immie (portrait 9:16)
-  phaseSoloist:   'assets/videos/phase-soloist.mp4',           // slide 43 - Phase 3 clip: dancing alone (portrait 9:16)
+  nineToFive:     { src: 'assets/videos/nine-to-five.mp4', sound: true, loop: false }, // slide 34 - Mason performing Dolly Parton's 9 to 5 with your sister and Dad (landscape 16:9)
+  phaseReluctant: 'assets/videos/phase-reluctant.mp4',         // slide 44 - Phase 1 clip: reluctant (portrait 9:16)
+  phaseStudent:   'assets/videos/phase-student.mp4',           // slide 44 - Phase 2 clip: being taught by Immie (portrait 9:16)
+  phaseSoloist:   'assets/videos/phase-soloist.mp4',           // slide 44 - Phase 3 clip: dancing alone (portrait 9:16)
 };
 
 const AUDIO = {
-  walkUp:         { src: 'assets/audio/walk-up.m4a', loop: true }, // slide 44 - Walk-up song: "6 In the Morning" (the Hyrox Instagram song). Starts on the confetti click, loops, fades out on leaving
+  walkUp:         { src: 'assets/audio/walk-up.m4a', loop: true }, // slide 45 - Walk-up song: "6 In the Morning" (the Hyrox Instagram song). Starts on the confetti click, loops, fades out on leaving
 };
 
 // Radar chart ("Mason vs the competition"). ALL VALUES ARE PLACEHOLDERS (0 to max).

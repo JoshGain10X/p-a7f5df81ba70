@@ -1,4 +1,4 @@
-MASON: MY LITTLE BROTHER — best man deck v2 (full speech, 45 slides, 172 clicks)
+MASON: MY LITTLE BROTHER — best man deck v3 (full speech, 47 slides, 181 clicks; ends on Mason's letter)
 
 RUN LOCALLY: double-click index.html (Chrome recommended), press F for fullscreen. Works fully offline.
 LIVE LINK (once published): https://joshgain10x.github.io/p-a7f5df81ba70/   (unlisted, no password)
@@ -26,7 +26,6 @@ exact names below (or edit the paths in the config at the top of assets/js/deck.
 Missing files show a labelled grey placeholder automatically. Videos marked [SOUND] play with
 sound on the click that reveals them; the rest play muted and loop.
 
-  FILE                                      SLIDE    SHAPE            WHAT
   assets/photos/heartfelt.jpg              slide 1, 3     landscape 4:3    Heartfelt photo of Josh & Mason
   assets/photos/da-nams.jpg                slide 2        landscape 5:4    "Da nams on the bed"
   assets/photos/drop-ball.jpg              slide 2        landscape 5:4    "Drop ball in the garden"
@@ -62,30 +61,32 @@ sound on the click that reveals them; the rest play muted and loop.
   assets/photos/cricket-australia.jpg      slide 26       landscape 4:3    Cricket tour of Australia
   assets/videos/hyrox-dress.mp4            slide 28       portrait 384x736 LOCKED: Mason Hyrox dress clip with song (supplied, already in place) [SOUND]
   assets/photos/oxford-gown.jpg            slide 29       portrait 3:4     Mason in his Oxford gown (full length; robes get zoomed)
-  assets/photos/oxford-dinner.jpg          slide 29       landscape 4:3    Oxford formal dinner
-  assets/photos/lipstick-1.jpg             slide 30       portrait 4:5     Lipstick photo #1
-  assets/photos/lipstick-2.jpg             slide 30       portrait 4:5     Lipstick photo #2
+  assets/photos/oxford-arrival.jpg         slide 29       portrait 3:4     SUPPLIED: Mason and Mum on the lawn, arriving at Oxford (in place)
+  assets/photos/lipstick-1.jpg             slide 30       portrait 3:4     SUPPLIED: Mason on the 2011 rugby tour, orange cowboy hat + red lipstick (in place)
+  assets/photos/lipstick-2.jpg             slide 30       portrait 4:5     OPTIONAL second lipstick photo (hidden if missing)
   assets/photos/dreads-1.jpg               slide 31       portrait 4:5     The dreadlocks look #1
   assets/photos/dreads-2.jpg               slide 31       portrait 4:5     The dreadlocks look #2
-  assets/photos/nine-to-five.jpg           slide 33       landscape 16:9   Still for the 9 to 5 performance (shown until the video exists)
-  assets/videos/nine-to-five.mp4           slide 33       landscape 16:9   Mason performing Dolly Parton's 9 to 5 with your sister and Dad [SOUND]
-  assets/photos/verdict-stage.jpg          slide 35       landscape 4:3    Mason on stage
-  assets/photos/verdict-school.jpg         slide 35       landscape 4:3    Mason & Immie at their ballet school
-  assets/photos/verdict-partner.jpg        slide 35       landscape 4:3    Mason & Immie together
-  assets/photos/google-criteria.png        slide 38       landscape ~16:9  Screenshot: Google results for "most powerful man in ballet" (the criteria)
-  assets/photos/phase-reluctant.jpg        slide 43       portrait 9:16    Still: Phase 1, reluctant (video looks forced)
-  assets/photos/phase-student.jpg          slide 43       portrait 9:16    Still: Phase 2, student (taught by Immie)
-  assets/photos/phase-soloist.jpg          slide 43       portrait 9:16    Still: Phase 3, soloist (dancing alone)
-  assets/photos/jump.jpg                   slide 43       landscape 3:2    Striking photo of Mason mid-jump
-  assets/videos/phase-reluctant.mp4        slide 43       portrait 9:16    Phase 1 clip: reluctant
-  assets/videos/phase-student.mp4          slide 43       portrait 9:16    Phase 2 clip: being taught by Immie
-  assets/videos/phase-soloist.mp4          slide 43       portrait 9:16    Phase 3 clip: dancing alone
+  assets/photos/jg-jumper.jpg              slide 33       portrait 3:4     SUPPLIED: Mason in Josh's school quarter-zip, initials J.G. (in place)
+  assets/photos/nine-to-five.jpg           slide 34       landscape 16:9   Still for the 9 to 5 performance (shown until the video exists)
+  assets/videos/nine-to-five.mp4           slide 34       landscape 16:9   Mason performing Dolly Parton's 9 to 5 with your sister and Dad [SOUND]
+  assets/photos/verdict-stage.jpg          slide 36       landscape 4:3    Mason on stage
+  assets/photos/verdict-school.jpg         slide 36       landscape 4:3    Mason & Immie at their ballet school
+  assets/photos/verdict-partner.jpg        slide 36       landscape 4:3    Mason & Immie together
+  assets/photos/google-criteria.png        slide 39       landscape ~16:9  Screenshot: Google results for "most powerful man in ballet" (the criteria)
+  assets/photos/phase-reluctant.jpg        slide 44       portrait 9:16    Still: Phase 1, reluctant (video looks forced)
+  assets/photos/phase-student.jpg          slide 44       portrait 9:16    Still: Phase 2, student (taught by Immie)
+  assets/photos/phase-soloist.jpg          slide 44       portrait 9:16    Still: Phase 3, soloist (dancing alone)
+  assets/photos/jump.jpg                   slide 44       portrait 3:4, shown 3:2 SUPPLIED: Mason mid-air split leap, studio (cropped to the full leap)
+  assets/videos/phase-reluctant.mp4        slide 44       portrait 9:16    Phase 1 clip: reluctant
+  assets/videos/phase-student.mp4          slide 44       portrait 9:16    Phase 2 clip: being taught by Immie
+  assets/videos/phase-soloist.mp4          slide 44       portrait 9:16    Phase 3 clip: dancing alone
   assets/audio/walk-up.m4a                 slide 44       audio            Walk-up song: "6 In the Morning" (the Hyrox Instagram song). Starts on the confetti click, loops, fades out on leaving [SUPPLIED]
+  assets/photos/mason-letter.jpg           slide 47       portrait 3:4     SUPPLIED: Mason's childhood letter to Josh (final slide, already in place)
   (Slide 32 "A pattern emerges" reuses the six chart-*.jpg photos from slide 4.)
-  (Radar chart values/criteria on slide 42 are placeholders: edit CHARTS at the top of assets/js/deck.js.)
+  (Radar chart values/criteria on slide 43 are placeholders: edit CHARTS at the top of assets/js/deck.js.)
 
 EDITING SLIDES / SPEAKER NOTES
-  Slides 7-45 are generated: edit /workspace/speech/deck-src/build.py (text, notes, fill-ins), then run
+  Slides 7-47 are generated: edit /workspace/speech/deck-src/build.py (text, notes, fill-ins), then run
       python3 /workspace/speech/deck-src/build.py
   It rewrites index.html, the config block in assets/js/deck.js and this asset list
   (slides 1-6 come from deck-src/v1_slides.html). Do NOT hand-edit index.html or deck.js directly,
@@ -108,3 +109,5 @@ deck-src/script.py. After editing it run:
   tools/venv/bin/python deck-src/make_script.py   (rewrites script/*.md, *.docx, cue-cards.html + notes json)
   python3 deck-src/build.py                       (injects notes into index.html)
   node tools/pdf.js                               (re-renders script/cue-cards.pdf)
+  Crop focus points for photos: POS dict in build.py (heartfelt 50% 45%, lipstick1 50% 40%, jumpPhoto 50% 21%).
+  Photos with class "opt" (e.g. lipstick-2.jpg) are hidden when the file is missing.
