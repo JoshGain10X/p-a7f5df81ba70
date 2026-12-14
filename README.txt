@@ -99,3 +99,12 @@ REDEPLOYING UPDATES (same URL every time)
   GitHub Pages caches for up to ~10 minutes; if the old version still shows, wait a bit or
   add ?v=2 (any number) to the end of the URL.
   One-time requirement: `gh auth login` on the box (GitHub account JoshGain10X).
+
+SPEAKER SCRIPT
+--------------
+The speaker notes (press N) are the word-for-word speech, one paragraph per click
+(0 = as the slide arrives; the current click is highlighted). Source of truth:
+deck-src/script.py. After editing it run:
+  tools/venv/bin/python deck-src/make_script.py   (rewrites script/*.md, *.docx, cue-cards.html + notes json)
+  python3 deck-src/build.py                       (injects notes into index.html)
+  node tools/pdf.js                               (re-renders script/cue-cards.pdf)

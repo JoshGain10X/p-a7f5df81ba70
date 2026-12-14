@@ -321,7 +321,14 @@ const CHARTS = {
     notesEl.querySelector('.n-next').innerHTML = step < max
       ? 'Next click: ' + (cues[step] || 'build ' + (step + 1))
       : (cur < total - 1 ? 'Next click: next slide' : 'End of deck');
-    notesEl.querySelector('.n-body').innerHTML = aside ? aside.innerHTML : '';
+    const body = notesEl.querySelector('.n-body');
+    body.innerHTML = aside ? aside.innerHTML : '';
+    // highlight the beat for the current click (script notes are one <p> per click, starting at click 0)
+    const ps = body.querySelectorAll('p');
+    if (ps.length === max + 1 && ps[step]) {
+      ps[step].classList.add('now');
+      notesEl.scrollTop = Math.max(0, ps[step].offsetTop - 60);
+    }
   }
   function toggleNotes() {
     notesEl.classList.toggle('hidden');

@@ -240,3 +240,9 @@
 .sing.b4 .lyr div{animation:bounce .6s ease-in-out infinite alternate}
 .sing.b4 .lyr div:nth-child(2){animation-delay:.15s}.sing.b4 .lyr div:nth-child(3){animation-delay:.3s}
 @keyframes bounce{to{transform:translateY(-14px) scale(1.02)}}
+
+/* speaker-notes overlay: click numbers + placeholders */
+#notes .n-body .ck{display:inline-block;min-width:1.6em;margin-right:.4em;padding:0 .3em;border-radius:5px;background:#ffd166;color:#111;font-weight:900;text-align:center}
+#notes .n-body mark{background:#5b4a00;color:#fff3a8;padding:0 .2em;border-radius:3px}
+#notes .n-body p{opacity:.55}
+#notes .n-body p.now{opacity:1;border-left:4px solid #ffd166;padding-left:10px;margin-left:-14px}
