@@ -304,3 +304,12 @@
 .s-oxford .zoom{--zo:26% 37.5%}
 .s-oxford .zoom.on .media>*{transform:scale(1.4)}
 .hyrox.wide-clip .rtable{left:110px;width:1220px}
+
+/* slide 3: Dear Santa */
+.s-santa .santa-q{position:absolute;left:980px;width:820px;font-size:64px;font-weight:900;line-height:1.08;letter-spacing:-.015em}
+.s-santa .santa-q .hand{font-size:76px;font-weight:700;color:var(--red);margin-top:14px;letter-spacing:0}
+/* voice trumpets (after the PRIME SUSPECT slam) */
+.s-trumpets .vt-l{position:absolute;left:140px;top:380px;font-size:110px;font-weight:900;line-height:1;letter-spacing:-.03em}
+.s-trumpets .vt-l.off{opacity:0}
+.s-trumpets .vt-list{position:absolute;left:140px;top:300px;width:1000px}
+.s-trumpets .vt-list div{font-size:96px;font-weight:900;line-height:1.12;letter-spacing:-.03em}

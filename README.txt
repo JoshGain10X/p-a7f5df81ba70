@@ -1,4 +1,4 @@
-MASON: MY LITTLE BROTHER — best man deck v5 (full speech, 48 slides, 185 clicks; ends on Mason's letter)
+MASON: MY LITTLE BROTHER — best man deck v6 (full speech, 50 slides, 191 clicks; ends on Mason's letter)
 
 RUN LOCALLY: double-click index.html (Chrome recommended), press F for fullscreen. Works fully offline.
 LIVE LINK (once published): https://joshgain10x.github.io/p-a7f5df81ba70/   (unlisted, no password)
@@ -10,7 +10,7 @@ LAPTOP / CLICKER CONTROLS
   N  speaker notes overlay (shows slide/click count + what the next click reveals)
   G then number (then Enter or wait 1.5 s)  jump to slide, e.g. G 4
   B or .  blank (black) screen          F  fullscreen
-  Home / End  first / last slide        URL #3.6 opens slide 3 at click 6
+  Home / End  first / last slide        URL #4.6 opens slide 4 at click 6
 
 PHONE / TABLET CONTROLS
   Tap right two-thirds of the screen = next    Tap left third = back
@@ -26,76 +26,76 @@ exact names below (or edit the paths in the config at the top of assets/js/deck.
 Missing files show a labelled grey placeholder automatically. Videos marked [SOUND] play with
 sound on the click that reveals them; the rest play muted and loop.
 
-  assets/photos/heartfelt.jpg              slide 1, 4     portrait 3:4     SUPPLIED: festive family photo (portrait frame) (in place)
+  assets/photos/heartfelt.jpg              slide 1, 5     portrait 3:4     SUPPLIED: festive family photo (portrait frame) (in place)
   assets/photos/da-nams.jpg                slide 2        square-ish       WA: two boys pulling faces (childhood) - illustrates "Da nams on the bed"
   assets/photos/drop-ball.jpg              slide 2        landscape 5:4    WA: kids in the garden (childhood) - illustrates "Drop ball in the garden"
   assets/photos/moon-stomp.jpg             slide 2        portrait 3:4     WA: childhood hug, one in a dinosaur costume - illustrates "The skinhead moon stomp"
   assets/photos/ballet-school.jpg          slide 2        landscape 5:4    The ballet school
   assets/videos/moon-stomp.mp4             slide 2        landscape        The skinhead moon stomp in action (optional)
-  assets/photos/chart-astronaut.jpg        slide 3, 32    landscape 4:3    Little Mason, astronaut (costume)
-  assets/photos/chart-nascar.jpg           slide 3, 32    landscape 4:3    Mason, NASCAR driver (overalls)
-  assets/photos/chart-ice-hockey.jpg       slide 3, 32    landscape 4:3    Mason, ice hockey kit
-  assets/photos/chart-wwe.jpg              slide 3, 32    landscape 4:3    Mason, WWE wrestler outfit
-  assets/photos/chart-bike-empire.jpg      slide 3, 32    landscape 4:3    The Surrey Bike Empire
-  assets/photos/chart-ballet.jpg           slide 3, 32    portrait (cropped to the shoes) WA: Mason in shorts trying on pointe shoes
-  assets/photos/mugshot.jpg                slide 6        portrait 5:6     Immie mugshot-style photo (straight to camera)
-  assets/photos/immie.jpg                  slide 7        portrait 4:5     Immie looking stunning
-  assets/photos/crazy-golf.jpg             slide 8        landscape 4:3    Mason at crazy golf (Florida)
-  assets/photos/immie-nice.jpg             slide 10       landscape 4:3    A lovely photo of Immie (dancing, or at the school)
-  assets/photos/immie-suspect.jpg          slide 11       portrait 4:5     Immie, for the PRIME SUSPECT slam
-  assets/photos/tiktok-early.jpg           slide 21       portrait 9:16    Still from an early TikTok (Mason reluctant)
-  assets/photos/tiktok-mid.jpg             slide 21       portrait 9:16    Still from a middle-era TikTok (joining in)
-  assets/photos/tiktok-now.jpg             slide 21       portrait 9:16    Still from a recent TikTok (Mason leading/choreographing)
-  assets/videos/tiktok-early.mp4           slide 21       portrait 9:16    Early TikTok: Mason reluctant
-  assets/videos/tiktok-mid.mp4             slide 21       portrait 9:16    Middle TikTok: joining in
-  assets/videos/tiktok-now.mp4             slide 21       portrait 9:16    WA clip 41: the sunglasses routine (choreographed)
-  assets/photos/age4-chair.jpg             slide 22       landscape 4:3    Mason aged 4, white briefs, on a chair, singing
-  assets/videos/age4-song.mp4              slide 22       landscape 4:3    Mason aged 4 singing "dan nam dan nam..." (optional; photo used if missing) [SOUND]
-  assets/photos/choc-advert.jpg            slide 23       landscape 16:9   Still from the early-2000s chocolate bar advert
-  assets/videos/choc-advert.mp4            slide 23       landscape 16:9   The early-2000s chocolate bar advert the song came from [SOUND]
-  assets/photos/show-costume-1.jpg         slide 24       portrait         Still from WA school-show clip #1 (pirates/urchins show)
-  assets/photos/show-costume-2.jpg         slide 24       portrait         Still from WA school-show clip #2 (Victorian-dress show)
-  assets/photos/show-costume-3.jpg         slide 24       portrait         Still from WA school-show clip #3 (Oz-style show)
-  assets/videos/show-costume-1.mp4         slide 24       portrait         WA clip 29: school show filmed off the TV (pirates/urchins)
-  assets/videos/show-costume-2.mp4         slide 24       portrait         WA clip 30: school show filmed off the TV (Victorian dress)
-  assets/videos/show-costume-3.mp4         slide 24       portrait         WA clip 32: school show filmed off the TV (Oz-style)
-  assets/photos/jack-frost.jpg             slide 25       portrait 3:4     WA: silver zigzag costume with crown + wand (Jack Frost - Josh to confirm)
-  assets/photos/cricket.jpg                slide 26       landscape 4:3    Mason in full cricket whites
-  assets/photos/cricket-australia.jpg      slide 26       landscape 4:3    Cricket tour of Australia
-  assets/photos/hyrox-sled.jpg             slide 27       portrait 9:16    Still: Mason on the Hyrox sled pull
-  assets/videos/hyrox-sled.mp4             slide 27       portrait 9:16    WA clip 18: Mason on the Hyrox sled pull
-  assets/videos/hyrox-dress.mp4            slide 28       portrait 384x736 LOCKED: Mason Hyrox dress clip with song (supplied, already in place) [SOUND]
-  assets/photos/oxford-gown.jpg            slide 29       portrait 3:4     SUPPLIED: Mason in full academic gown between ivy walls (robes get zoomed) (in place)
-  assets/photos/oxford-dinner.jpg          slide 29       portrait 3:4     SUPPLIED: formal dinner in the college dining hall (Hogwarts vibes) (in place)
-  assets/photos/oxford-arrival.jpg         slide 29       portrait 3:4     SUPPLIED: Mason and Mum on the lawn, arriving at Oxford (in place)
-  assets/photos/lipstick-1.jpg             slide 30       portrait 3:4     SUPPLIED: Mason on the 2011 rugby tour, orange cowboy hat + red lipstick (in place)
-  assets/photos/lipstick-2.jpg             slide 30       portrait 4:5     OPTIONAL second lipstick photo (hidden if missing)
-  assets/photos/dreads-1.jpg               slide 31       portrait 4:5     The dreadlocks look #1
-  assets/photos/dreads-2.jpg               slide 31       portrait 4:5     The dreadlocks look #2
-  assets/photos/costume-detective.jpg      slide 33       portrait 9:16    WA: detective costume (deerstalker, pipe, moustache)
-  assets/photos/costume-horse.jpg          slide 33       portrait 3:4     WA: inflatable horse costume
-  assets/photos/costume-beard.jpg          slide 33       portrait 9:16    WA: wig and beard
-  assets/photos/jg-jumper.jpg              slide 34       portrait 3:4     SUPPLIED: Mason in Josh's school quarter-zip, initials J.G. (in place)
-  assets/photos/nine-to-five.jpg           slide 35       landscape 16:9   Still for the 9 to 5 performance (shown until the video exists)
-  assets/videos/nine-to-five.mp4           slide 35       landscape 16:9   Mason performing Dolly Parton's 9 to 5 with your sister and Dad [SOUND]
-  assets/photos/verdict-stage.jpg          slide 37       landscape 4:3    Mason on stage
-  assets/photos/verdict-school.jpg         slide 37       landscape 4:3    Mason & Immie at their ballet school
-  assets/photos/verdict-partner.jpg        slide 37       landscape 4:3    Mason & Immie together
-  assets/photos/google-criteria.png        slide 40       landscape ~16:9  Screenshot: Google results for "most powerful man in ballet" (the criteria)
-  assets/photos/phase-reluctant.jpg        slide 45       portrait 9:16    Still: Phase 1, reluctant (video looks forced)
-  assets/photos/phase-student.jpg          slide 45       portrait 9:16    Still: Phase 2, student (taught by Immie)
-  assets/photos/phase-soloist.jpg          slide 45       portrait 9:16    Still: Phase 3, soloist (dancing alone)
-  assets/photos/jump.jpg                   slide 45       portrait 3:4, shown 3:2 SUPPLIED: Mason mid-air split leap, studio (cropped to the full leap)
-  assets/videos/phase-reluctant.mp4        slide 45       portrait 9:16    WA clip 24: teen in football kit attempting ballet
-  assets/videos/phase-student.mp4          slide 45       portrait 9:16    WA clip 33: in the studio at the barre
-  assets/videos/phase-soloist.mp4          slide 45       portrait 9:16    WA clip 35: arabesques in the living room, unprompted
-  assets/audio/walk-up.m4a                 slide 45       audio            Walk-up song: "6 In the Morning" (the Hyrox Instagram song). Starts on the confetti click, loops, fades out on leaving [SUPPLIED]
-  assets/photos/mason-letter.jpg           slide 48       portrait 3:4     SUPPLIED: Mason's childhood letter to Josh (final slide, already in place)
-  (Slide 32 "A pattern emerges" reuses the six chart-*.jpg photos from slide 3.)
-  (Radar chart values/criteria on slide 43 are placeholders: edit CHARTS at the top of assets/js/deck.js.)
+  assets/photos/dear-santa.jpg             slide 3        portrait 3:4     SUPPLIED: Mason's letter to Santa (WA photo 03)
+  assets/photos/chart-astronaut.jpg        slide 4, 34    landscape 4:3    Little Mason, astronaut (costume)
+  assets/photos/chart-nascar.jpg           slide 4, 34    landscape 4:3    Mason, NASCAR driver (overalls)
+  assets/photos/chart-ice-hockey.jpg       slide 4, 34    landscape 4:3    Mason, ice hockey kit
+  assets/photos/chart-wwe.jpg              slide 4, 34    landscape 4:3    Mason, WWE wrestler outfit
+  assets/photos/chart-bike-empire.jpg      slide 4, 34    landscape 4:3    The Surrey Bike Empire
+  assets/photos/chart-ballet.jpg           slide 4, 34    portrait (cropped to the shoes) WA: Mason in shorts trying on pointe shoes
+  assets/photos/mugshot.jpg                slide 7        portrait 5:6     Immie mugshot-style photo (straight to camera)
+  assets/photos/immie.jpg                  slide 8        portrait 4:5     Immie looking stunning
+  assets/photos/crazy-golf.jpg             slide 9        landscape 4:3    Mason at crazy golf (Florida)
+  assets/photos/immie-nice.jpg             slide 11       landscape 4:3    A lovely photo of Immie (dancing, or at the school)
+  assets/photos/immie-suspect.jpg          slide 12       portrait 4:5     Immie, for the PRIME SUSPECT slam
+  assets/photos/voice-trumpets.jpg         slide 13       portrait 9:16    Still: Mason & Immie, voice trumpets
+  assets/videos/voice-trumpets.mp4         slide 13       portrait 9:16    WA clip 40: Mason & Immie perform voice trumpets for the family (sound, 24 s) [SOUND]
+  assets/photos/tiktok-early.jpg           slide 23       portrait 9:16    Still: early TikTok, Mason in the back row
+  assets/photos/tiktok-mid.jpg             slide 23       portrait 9:16    Still: Mason in the 80s aerobics leotard
+  assets/photos/tiktok-now.jpg             slide 23       portrait 9:16    Still: Mason & Immie sunglasses routine
+  assets/videos/tiktok-early.mp4           slide 23       portrait 9:16    WA clip 34: TikTok, Mason dancing in the back row (muted)
+  assets/videos/tiktok-mid.mp4             slide 23       portrait 9:16    WA clip 36: Mason in a full 80s aerobics leotard (muted, editor UI cropped)
+  assets/videos/tiktok-now.mp4             slide 23       portrait 9:16    WA clip 41: Mason & Immie, the sunglasses routine
+  assets/photos/age4-chair.jpg             slide 24       landscape 4:3    Mason aged 4, white briefs, on a chair, singing
+  assets/videos/age4-song.mp4              slide 24       landscape 4:3    Mason aged 4 singing "dan nam dan nam..." (optional; photo used if missing) [SOUND]
+  assets/photos/choc-advert.jpg            slide 25       landscape 16:9   Still from the early-2000s chocolate bar advert
+  assets/videos/choc-advert.mp4            slide 25       landscape 16:9   The early-2000s chocolate bar advert the song came from [SOUND]
+  assets/photos/show-costume-1.jpg         slide 26       portrait 4:5     Annual show costume #1
+  assets/photos/show-costume-2.jpg         slide 26       portrait 4:5     Annual show costume #2
+  assets/photos/show-costume-3.jpg         slide 26       portrait 4:5     Annual show costume #3
+  assets/photos/jack-frost.jpg             slide 27       portrait 3:4     SUPPLIED: Jack Frost - silver zigzag costume, crown and wand (in place)
+  assets/photos/cricket.jpg                slide 28       landscape 4:3    Mason in full cricket whites
+  assets/photos/cricket-australia.jpg      slide 28       landscape 4:3    Cricket tour of Australia
+  assets/photos/hyrox-sled.jpg             slide 29       portrait 9:16    Still: Mason on the Hyrox sled pull
+  assets/videos/hyrox-sled.mp4             slide 29       portrait 9:16    WA clip 18: Mason on the Hyrox sled pull
+  assets/videos/hyrox-dress.mp4            slide 30       portrait 384x736 LOCKED: Mason Hyrox dress clip with song (supplied, already in place) [SOUND]
+  assets/photos/oxford-gown.jpg            slide 31       portrait 3:4     SUPPLIED: Mason in full academic gown between ivy walls (robes get zoomed) (in place)
+  assets/photos/oxford-dinner.jpg          slide 31       portrait 3:4     SUPPLIED: formal dinner in the college dining hall (Hogwarts vibes) (in place)
+  assets/photos/oxford-arrival.jpg         slide 31       portrait 3:4     SUPPLIED: Mason and Mum on the lawn, arriving at Oxford (in place)
+  assets/photos/lipstick-1.jpg             slide 32       portrait 3:4     SUPPLIED: Mason on the 2011 rugby tour, orange cowboy hat + red lipstick (in place)
+  assets/photos/lipstick-2.jpg             slide 32       portrait 4:5     OPTIONAL second lipstick photo (hidden if missing)
+  assets/photos/dreads-1.jpg               slide 33       portrait 4:5     The dreadlocks look #1
+  assets/photos/dreads-2.jpg               slide 33       portrait 4:5     The dreadlocks look #2
+  assets/photos/costume-detective.jpg      slide 35       portrait 9:16    WA: detective costume (deerstalker, pipe, moustache)
+  assets/photos/costume-horse.jpg          slide 35       portrait 3:4     WA: inflatable horse costume
+  assets/photos/costume-beard.jpg          slide 35       portrait 9:16    WA: wig and beard
+  assets/photos/jg-jumper.jpg              slide 36       portrait 3:4     SUPPLIED: Mason in Josh's school quarter-zip, initials J.G. (in place)
+  assets/photos/nine-to-five.jpg           slide 37       landscape 16:9   Still for the 9 to 5 performance (shown until the video exists)
+  assets/videos/nine-to-five.mp4           slide 37       landscape 16:9   Mason performing Dolly Parton's 9 to 5 with your sister and Dad [SOUND]
+  assets/photos/verdict-stage.jpg          slide 39       landscape 4:3    Mason on stage
+  assets/photos/verdict-school.jpg         slide 39       landscape 4:3    Mason & Immie at their ballet school
+  assets/photos/verdict-partner.jpg        slide 39       landscape 4:3    Mason & Immie together
+  assets/photos/google-criteria.png        slide 42       landscape ~16:9  Screenshot: Google results for "most powerful man in ballet" (the criteria)
+  assets/photos/phase-reluctant.jpg        slide 47       portrait 9:16    Still: Phase 1, reluctant (video looks forced)
+  assets/photos/phase-student.jpg          slide 47       portrait 9:16    Still: Phase 2, student (taught by Immie)
+  assets/photos/phase-soloist.jpg          slide 47       portrait 9:16    Still: Phase 3, soloist (dancing alone)
+  assets/photos/jump.jpg                   slide 47       portrait 3:4, shown 3:2 SUPPLIED: Mason mid-air split leap, studio (cropped to the full leap)
+  assets/videos/phase-reluctant.mp4        slide 47       portrait 9:16    WA clip 24: teen in football kit attempting ballet
+  assets/videos/phase-student.mp4          slide 47       portrait 9:16    WA clip 33: in the studio at the barre
+  assets/videos/phase-soloist.mp4          slide 47       portrait 9:16    WA clip 35: arabesques in the living room, unprompted
+  assets/audio/walk-up.m4a                 slide 47       audio            Walk-up song: "6 In the Morning" (the Hyrox Instagram song). Starts on the confetti click, loops, fades out on leaving [SUPPLIED]
+  assets/photos/mason-letter.jpg           slide 50       portrait 3:4     SUPPLIED: Mason's childhood letter to Josh (final slide, already in place)
+  (Slide 34 "A pattern emerges" reuses the six chart-*.jpg photos from slide 4.)
+  (Radar chart values/criteria on slide 45 are placeholders: edit CHARTS at the top of assets/js/deck.js.)
 
 EDITING SLIDES / SPEAKER NOTES
-  Slides 7-48 are generated: edit /workspace/speech/deck-src/build.py (text, notes, fill-ins), then run
+  Slides 3 and 8-50 are generated: edit /workspace/speech/deck-src/build.py (text, notes, fill-ins), then run
       python3 /workspace/speech/deck-src/build.py
   It rewrites index.html, the config block in assets/js/deck.js and this asset list
   (slides 1-6 come from deck-src/v1_slides.html). Do NOT hand-edit index.html or deck.js directly,
@@ -121,8 +121,6 @@ deck-src/script.py. After editing it run:
   Crop focus points for photos: POS dict in build.py (heartfelt 50% 45%, lipstick1 50% 40%, jumpPhoto 50% 21%).
   Photos with class "opt" (e.g. lipstick-2.jpg) are hidden when the file is missing.
 
-9 TO 5 CANDIDATE (NOT WIRED)
-  WhatsApp clip 40 (duo performing to the family, Dad watching) is trimmed to its first 31 s with sound at
-  /workspace/speech/wa/staged/nine-to-five-candidate.mp4. If Josh confirms it is the 9 to 5 performance:
-      cp /workspace/speech/wa/staged/nine-to-five-candidate.mp4 /workspace/speech/deck/assets/videos/nine-to-five.mp4
-  then run publish-tools/deploy.sh. Slide 35 plays it with sound on its click.
+
+9 TO 5 VIDEO: still to come from Josh. Save it as assets/videos/nine-to-five.mp4 (slide 37 plays it with sound on
+  its click), then run publish-tools/deploy.sh. (WhatsApp clip 40 turned out to be Mason & Immie's voice trumpets: slide 13.)
