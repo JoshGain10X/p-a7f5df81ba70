@@ -1,4 +1,4 @@
-MASON: MY LITTLE BROTHER — best man deck v6 (full speech, 50 slides, 191 clicks; ends on Mason's letter)
+MASON: MY LITTLE BROTHER — best man deck v7 (full speech, 50 slides, 193 clicks; ends on Mason's letter)
 
 RUN LOCALLY: double-click index.html (Chrome recommended), press F for fullscreen. Works fully offline.
 LIVE LINK (once published): https://joshgain10x.github.io/p-a7f5df81ba70/   (unlisted, no password)
@@ -26,7 +26,7 @@ exact names below (or edit the paths in the config at the top of assets/js/deck.
 Missing files show a labelled grey placeholder automatically. Videos marked [SOUND] play with
 sound on the click that reveals them; the rest play muted and loop.
 
-  assets/photos/heartfelt.jpg              slide 1, 5     portrait 3:4     SUPPLIED: festive family photo (portrait frame) (in place)
+  assets/photos/heartfelt.jpg              slide 1, 6     portrait 3:4     SUPPLIED: festive family photo (portrait frame) (in place)
   assets/photos/da-nams.jpg                slide 2        square-ish       WA: two boys pulling faces (childhood) - illustrates "Da nams on the bed"
   assets/photos/drop-ball.jpg              slide 2        landscape 5:4    WA: kids in the garden (childhood) - illustrates "Drop ball in the garden"
   assets/photos/moon-stomp.jpg             slide 2        portrait 3:4     WA: childhood hug, one in a dinosaur costume - illustrates "The skinhead moon stomp"
@@ -39,13 +39,13 @@ sound on the click that reveals them; the rest play muted and loop.
   assets/photos/chart-wwe.jpg              slide 4, 34    landscape 4:3    Mason, WWE wrestler outfit
   assets/photos/chart-bike-empire.jpg      slide 4, 34    landscape 4:3    The Surrey Bike Empire
   assets/photos/chart-ballet.jpg           slide 4, 34    portrait (cropped to the shoes) WA: Mason in shorts trying on pointe shoes
-  assets/photos/mugshot.jpg                slide 7        portrait 5:6     Immie mugshot-style photo (straight to camera)
-  assets/photos/immie.jpg                  slide 8        portrait 4:5     Immie looking stunning
-  assets/photos/crazy-golf.jpg             slide 9        landscape 4:3    Mason at crazy golf (Florida)
-  assets/photos/immie-nice.jpg             slide 11       landscape 4:3    A lovely photo of Immie (dancing, or at the school)
-  assets/photos/immie-suspect.jpg          slide 12       portrait 4:5     Immie, for the PRIME SUSPECT slam
-  assets/photos/voice-trumpets.jpg         slide 13       portrait 9:16    Still: Mason & Immie, voice trumpets
-  assets/videos/voice-trumpets.mp4         slide 13       portrait 9:16    WA clip 40: Mason & Immie perform voice trumpets for the family (sound, 24 s) [SOUND]
+  assets/photos/voice-trumpets.jpg         slide 5        portrait 9:16    Still: Mason & Immie, voice trumpets
+  assets/videos/voice-trumpets.mp4         slide 5        portrait 9:16    WA clip 40: Mason & Immie's voice-trumpet bugle call, the mock memorial (sound, 24 s) [SOUND]
+  assets/photos/mugshot.jpg                slide 8        portrait 5:6     Immie mugshot-style photo (straight to camera)
+  assets/photos/immie.jpg                  slide 9        portrait 4:5     Immie looking stunning
+  assets/photos/crazy-golf.jpg             slide 10       landscape 4:3    Mason at crazy golf (Florida)
+  assets/photos/immie-nice.jpg             slide 12       landscape 4:3    A lovely photo of Immie (dancing, or at the school)
+  assets/photos/immie-suspect.jpg          slide 13       portrait 4:5     Immie, for the PRIME SUSPECT slam
   assets/photos/tiktok-early.jpg           slide 23       portrait 9:16    Still: early TikTok, Mason in the back row
   assets/photos/tiktok-mid.jpg             slide 23       portrait 9:16    Still: Mason in the 80s aerobics leotard
   assets/photos/tiktok-now.jpg             slide 23       portrait 9:16    Still: Mason & Immie sunglasses routine
@@ -123,4 +123,4 @@ deck-src/script.py. After editing it run:
 
 
 9 TO 5 VIDEO: still to come from Josh. Save it as assets/videos/nine-to-five.mp4 (slide 37 plays it with sound on
-  its click), then run publish-tools/deploy.sh. (WhatsApp clip 40 turned out to be Mason & Immie's voice trumpets: slide 13.)
+  its click), then run publish-tools/deploy.sh. (WhatsApp clip 40 turned out to be Mason & Immie's voice-trumpet bugle call: slide 5, the mock memorial after the careers chart.)

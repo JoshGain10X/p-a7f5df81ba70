@@ -313,3 +313,17 @@
 .s-trumpets .vt-l.off{opacity:0}
 .s-trumpets .vt-list{position:absolute;left:140px;top:300px;width:1000px}
 .s-trumpets .vt-list div{font-size:96px;font-weight:900;line-height:1.12;letter-spacing:-.03em}
+
+/* slide 5: mock memorial (a moment of silence) */
+.s-memorial.gen.dark{background:radial-gradient(ellipse at 35% 45%,#22201d 0%,#121110 65%,#0a0a09 100%);color:#ece6db}
+.s-memorial .mem-band{position:absolute;left:-120px;top:150px;width:520px;height:46px;background:#000;transform:rotate(-45deg);transform-origin:0 0;box-shadow:0 0 0 1px rgba(255,255,255,.06)}
+.s-memorial .mem-k{position:absolute;left:150px;top:210px;font-family:'Special Elite',monospace;font-size:28px;letter-spacing:.42em;color:#9d968a}
+.s-memorial .mem-t{position:absolute;left:150px;top:300px;width:1080px}
+.s-memorial .mem-t>div{font-size:76px;font-weight:600;line-height:1.12;letter-spacing:-.015em;margin-bottom:26px}
+.s-memorial .mem-t .l0{color:#cfc8bc}
+.s-memorial .mem-t .l2{font-weight:900;color:#fff}
+.s-memorial .mem-t .l3{font-size:58px;font-weight:700;color:#d8d1c5;margin-top:40px}
+.s-memorial .mem-t .l3 small{display:block;font-size:40px;font-weight:500;color:#9d968a;margin-top:12px}
+.s-memorial .mem-t [data-b]{--from:none;transition:opacity 1.6s ease !important}
+.s-memorial .mem-clip{--from:none;transition:opacity 1.4s ease !important}
+.s-memorial.b3 .mem-t .l0,.s-memorial.b3 .mem-t .l1{opacity:.45}
