@@ -303,3 +303,4 @@
 /* slide 29: robes zoom centred on the gown (x 205-455, y 240-745 of 768x1024), whole gown stays in frame */
 .s-oxford .zoom{--zo:26% 37.5%}
 .s-oxford .zoom.on .media>*{transform:scale(1.4)}
+.hyrox.wide-clip .rtable{left:110px;width:1220px}
