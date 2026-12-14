@@ -10,7 +10,7 @@ LAPTOP / CLICKER CONTROLS
   N  speaker notes overlay (shows slide/click count + what the next click reveals)
   G then number (then Enter or wait 1.5 s)  jump to slide, e.g. G 4
   B or .  blank (black) screen          F  fullscreen
-  Home / End  first / last slide        URL #4.6 opens slide 4 at click 6
+  Home / End  first / last slide        URL #3.6 opens slide 3 at click 6
 
 PHONE / TABLET CONTROLS
   Tap right two-thirds of the screen = next    Tap left third = back
@@ -26,18 +26,18 @@ exact names below (or edit the paths in the config at the top of assets/js/deck.
 Missing files show a labelled grey placeholder automatically. Videos marked [SOUND] play with
 sound on the click that reveals them; the rest play muted and loop.
 
-  assets/photos/heartfelt.jpg              slide 1, 3     landscape 4:3    Heartfelt photo of Josh & Mason
+  assets/photos/heartfelt.jpg              slide 1, 4     portrait 3:4     SUPPLIED: festive family photo (portrait frame) (in place)
   assets/photos/da-nams.jpg                slide 2        landscape 5:4    "Da nams on the bed"
   assets/photos/drop-ball.jpg              slide 2        landscape 5:4    "Drop ball in the garden"
   assets/photos/moon-stomp.jpg             slide 2        landscape 5:4    "The skinhead moon stomp"
   assets/photos/ballet-school.jpg          slide 2        landscape 5:4    The ballet school
   assets/videos/moon-stomp.mp4             slide 2        landscape        The skinhead moon stomp in action (optional)
-  assets/photos/chart-astronaut.jpg        slide 4, 32    landscape 4:3    Little Mason, astronaut (costume)
-  assets/photos/chart-nascar.jpg           slide 4, 32    landscape 4:3    Mason, NASCAR driver (overalls)
-  assets/photos/chart-ice-hockey.jpg       slide 4, 32    landscape 4:3    Mason, ice hockey kit
-  assets/photos/chart-wwe.jpg              slide 4, 32    landscape 4:3    Mason, WWE wrestler outfit
-  assets/photos/chart-bike-empire.jpg      slide 4, 32    landscape 4:3    The Surrey Bike Empire
-  assets/photos/chart-ballet.jpg           slide 4, 32    landscape 4:3    Mason, ballet mogul
+  assets/photos/chart-astronaut.jpg        slide 3, 32    landscape 4:3    Little Mason, astronaut (costume)
+  assets/photos/chart-nascar.jpg           slide 3, 32    landscape 4:3    Mason, NASCAR driver (overalls)
+  assets/photos/chart-ice-hockey.jpg       slide 3, 32    landscape 4:3    Mason, ice hockey kit
+  assets/photos/chart-wwe.jpg              slide 3, 32    landscape 4:3    Mason, WWE wrestler outfit
+  assets/photos/chart-bike-empire.jpg      slide 3, 32    landscape 4:3    The Surrey Bike Empire
+  assets/photos/chart-ballet.jpg           slide 3, 32    landscape 4:3    Mason, ballet mogul
   assets/photos/mugshot.jpg                slide 6        portrait 5:6     Immie mugshot-style photo (straight to camera)
   assets/photos/immie.jpg                  slide 7        portrait 4:5     Immie looking stunning
   assets/photos/crazy-golf.jpg             slide 8        landscape 4:3    Mason at crazy golf (Florida)
@@ -60,7 +60,8 @@ sound on the click that reveals them; the rest play muted and loop.
   assets/photos/cricket.jpg                slide 26       landscape 4:3    Mason in full cricket whites
   assets/photos/cricket-australia.jpg      slide 26       landscape 4:3    Cricket tour of Australia
   assets/videos/hyrox-dress.mp4            slide 28       portrait 384x736 LOCKED: Mason Hyrox dress clip with song (supplied, already in place) [SOUND]
-  assets/photos/oxford-gown.jpg            slide 29       portrait 3:4     Mason in his Oxford gown (full length; robes get zoomed)
+  assets/photos/oxford-gown.jpg            slide 29       portrait 3:4     SUPPLIED: Mason in full academic gown between ivy walls (robes get zoomed) (in place)
+  assets/photos/oxford-dinner.jpg          slide 29       portrait 3:4     SUPPLIED: formal dinner in the college dining hall (Hogwarts vibes) (in place)
   assets/photos/oxford-arrival.jpg         slide 29       portrait 3:4     SUPPLIED: Mason and Mum on the lawn, arriving at Oxford (in place)
   assets/photos/lipstick-1.jpg             slide 30       portrait 3:4     SUPPLIED: Mason on the 2011 rugby tour, orange cowboy hat + red lipstick (in place)
   assets/photos/lipstick-2.jpg             slide 30       portrait 4:5     OPTIONAL second lipstick photo (hidden if missing)
@@ -80,9 +81,9 @@ sound on the click that reveals them; the rest play muted and loop.
   assets/videos/phase-reluctant.mp4        slide 44       portrait 9:16    Phase 1 clip: reluctant
   assets/videos/phase-student.mp4          slide 44       portrait 9:16    Phase 2 clip: being taught by Immie
   assets/videos/phase-soloist.mp4          slide 44       portrait 9:16    Phase 3 clip: dancing alone
-  assets/audio/walk-up.m4a                 slide 44       audio            Walk-up song: "6 In the Morning" (the Hyrox Instagram song). Starts on the confetti click, loops, fades out on leaving [SUPPLIED]
+  assets/audio/walk-up.m4a                 slide 45       audio            Walk-up song: "6 In the Morning" (the Hyrox Instagram song). Starts on the confetti click, loops, fades out on leaving [SUPPLIED]
   assets/photos/mason-letter.jpg           slide 47       portrait 3:4     SUPPLIED: Mason's childhood letter to Josh (final slide, already in place)
-  (Slide 32 "A pattern emerges" reuses the six chart-*.jpg photos from slide 4.)
+  (Slide 32 "A pattern emerges" reuses the six chart-*.jpg photos from slide 3.)
   (Radar chart values/criteria on slide 43 are placeholders: edit CHARTS at the top of assets/js/deck.js.)
 
 EDITING SLIDES / SPEAKER NOTES
