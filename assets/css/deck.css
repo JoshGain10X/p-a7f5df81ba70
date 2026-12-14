@@ -110,9 +110,9 @@ body.idle{cursor:none}
 .s4 .pt-card .cap{margin-top:14px;font-size:32px;font-weight:800;font-stretch:92%;line-height:1.02}
 .s4 .p1{left:315px;top:650px}.s4 .p2{left:545px;top:545px}.s4 .p3{left:775px;top:440px}.s4 .p4{left:1005px;top:335px}.s4 .p5{left:1235px;top:230px}
 .s4 .p2 .photo{transform:rotate(1.2deg)}.s4 .p4 .photo{transform:rotate(1.8deg)}
-.s4 .p6{left:1578px;top:404px;width:310px}
-.s4 .p6 .photo{width:310px;height:230px;padding:11px;--phs:18px;transform:rotate(2.2deg)}
-.s4 .p6 .cap{color:var(--red);font-size:42px;font-weight:900;font-stretch:90%;margin-top:20px;line-height:1}
+.s4 .pb{left:1578px;top:404px;width:310px}
+.s4 .pb .photo{width:310px;height:230px;padding:11px;--phs:18px;transform:rotate(2.2deg)}
+.s4 .pb .cap{color:var(--red);font-size:42px;font-weight:900;font-stretch:90%;margin-top:20px;line-height:1}
 .s4 .annot{position:absolute;left:1420px;top:104px;font-family:'Caveat',cursive;font-weight:700;font-size:56px;color:var(--red);
   transform:rotate(-4deg);opacity:0;transition:opacity .3s ease}
 /* builds: point k on click k; segment into point k drawn first */
@@ -121,13 +121,13 @@ body.idle{cursor:none}
 .s4.b2 .seg2,.s4.b3 .seg3,.s4.b4 .seg4,.s4.b5 .seg5{stroke-dashoffset:0}
 .s4.b1 .p1,.s4.b2 .p2,.s4.b3 .p3,.s4.b4 .p4,.s4.b5 .p5{opacity:1;transform:none;transition-delay:.32s}
 .s4.b1 .p1{transition-delay:.05s}
-.s4.b6 .plateau{stroke-dashoffset:0}
-.s4.b6 .plummet{stroke-dashoffset:0;transition-delay:.4s}
-.s4.b6 .splat{transform:scale(1);transition-delay:.9s}
-.s4.b6 .p6{opacity:1;transform:none;transition-delay:1.15s}
-.s4.b6 .pointer{opacity:1;stroke-dashoffset:0;transition-delay:1.35s}
-.s4.b6 .annot{opacity:1;transition-delay:1.6s}
-.s4.b6{animation:shake .4s .9s both}
+.s4.b8 .plateau{stroke-dashoffset:0}
+.s4.b8 .plummet{stroke-dashoffset:0;transition-delay:.4s}
+.s4.b8 .splat{transform:scale(1);transition-delay:.9s}
+.s4.b8 .pb{opacity:1;transform:none;transition-delay:1.15s}
+.s4.b8 .pointer{opacity:1;stroke-dashoffset:0;transition-delay:1.35s}
+.s4.b8 .annot{opacity:1;transition-delay:1.6s}
+.s4.b8{animation:shake .4s .9s both}
 
 /* ======================= SLIDE 5 — admin ======================= */
 .s5 .ai-msg{position:absolute;left:200px;width:1520px;top:540px;transform:translateY(-50%);text-align:center;

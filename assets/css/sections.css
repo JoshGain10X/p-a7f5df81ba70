@@ -337,3 +337,43 @@
 .s-letter svg.lt-hl{opacity:1 !important;transform:none !important;--from:none}
 .s-letter svg.lt-hl .hl{stroke-dashoffset:1}
 .s-letter svg.lt-hl.on .hl{stroke-dashoffset:0}
+
+
+/* v9 careers chart: 7 career points (water polo + tennis added), plummet on click 8 */
+.s4 .pt-card{width:168px}
+.s4 .pt-card .photo{width:168px;height:122px;padding:7px;--phs:13px}
+.s4 .pt-card .cap{font-size:26px;margin-top:10px}
+.s4 .p1{left:306px;top:676px} .s4 .p2{left:471px;top:601px} .s4 .p3{left:636px;top:526px} .s4 .p4{left:801px;top:451px} .s4 .p5{left:966px;top:376px} .s4 .p6{left:1131px;top:301px} .s4 .p7{left:1296px;top:226px}
+.s4 .p2 .photo,.s4 .p5 .photo{transform:rotate(1.4deg)}
+.s4 .p7 .cap{font-size:24px}
+.s4.b1 .d1,.s4.b2 .d2,.s4.b3 .d3,.s4.b4 .d4,.s4.b5 .d5,.s4.b6 .d6,.s4.b7 .d7{transform:scale(1);transition-delay:.3s}
+.s4.b2 .seg2,.s4.b3 .seg3,.s4.b4 .seg4,.s4.b5 .seg5,.s4.b6 .seg6,.s4.b7 .seg7{stroke-dashoffset:0}
+.s4.b1 .p1,.s4.b2 .p2,.s4.b3 .p3,.s4.b4 .p4,.s4.b5 .p5,.s4.b6 .p6,.s4.b7 .p7{opacity:1;transform:none;transition-delay:.32s}
+
+/* v9: Santa delivered payoff (slide 3, click 3) */
+.s-santa .santa-del{position:absolute;left:560px;top:880px;font-family:'Caveat',cursive;font-weight:700;font-size:110px;color:var(--red);transform:rotate(-5deg);--from:scale(.6) rotate(-5deg);--to:rotate(-5deg);text-shadow:0 3px 0 var(--paper),0 -3px 0 var(--paper),3px 0 0 var(--paper),-3px 0 0 var(--paper)}
+/* v9: lipstick slide, heels clip replaces the log + stamp on click 3 */
+.s-lipstick.b3 .photo.opt{opacity:0 !important}
+/* v9: careers chart, keep the ballet card big */
+.s4 .pt-card.pb{width:310px}
+.s4 .pt-card.pb .photo{width:310px;height:230px;padding:11px;--phs:18px;transform:rotate(2.2deg)}
+.s4 .pt-card.pb .cap{font-size:42px;margin-top:20px}
+/* v9: title slide 1 uses the landscape kids-on-the-stairs photo (no faces cropped); reveal slide keeps the festive portrait */
+.s1 .hero{left:1030px;top:190px;width:800px;height:678px;transform-origin:92% 3%}
+/* v9: twist cards, 7 across */
+.cards6{left:70px;gap:20px}
+.ccard{width:237px}
+.ccard .photo{width:237px;height:184px}
+.ccard .cl{font-size:33px}
+.ccard .chk{font-size:26px}
+
+/* v9: slide 50 callback ("IN MEMORIAM · A RESPONSE"), reuses the slide 5 memorial look */
+.s-callback .cb-clip{--from:scale(.94);transition:opacity .8s ease, transform .8s ease !important}
+.s-callback.b4 .cb-clip{opacity:0 !important;transition:opacity .6s ease !important}
+.s-callback.b3 .mem-k{opacity:0}
+.s-callback .mem-k{transition:opacity .6s ease}
+.s-callback .cb-end{position:absolute;left:150px;top:250px;width:1600px;font-size:92px;font-weight:700;line-height:1.1;color:#d8d1c5;--from:none;transition:opacity 1.2s ease !important}
+.s-callback .cb-end span{font-weight:900;color:#fff}
+.s-callback .cb-lyr{position:absolute;left:150px;top:600px;width:1650px;--from:translateY(14px);transition:opacity 1.4s ease, transform 1.4s ease !important}
+.s-callback .cb-lyr .q{font-family:'Special Elite',monospace;font-size:42px;color:#b9ad9b;margin-bottom:16px}
+.s-callback .cb-lyr .hand{font-family:'Caveat',cursive;font-size:96px;color:#f6e6c4;margin-top:26px;line-height:1}
