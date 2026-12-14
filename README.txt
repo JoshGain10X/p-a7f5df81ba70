@@ -1,4 +1,4 @@
-MASON: MY LITTLE BROTHER — best man deck v7 (full speech, 50 slides, 193 clicks; ends on Mason's letter)
+MASON: MY LITTLE BROTHER — best man deck v8 (full speech, 50 slides, 193 clicks; closes on Mason's letter + the toast)
 
 RUN LOCALLY: double-click index.html (Chrome recommended), press F for fullscreen. Works fully offline.
 LIVE LINK (once published): https://joshgain10x.github.io/p-a7f5df81ba70/   (unlisted, no password)
@@ -90,7 +90,7 @@ sound on the click that reveals them; the rest play muted and loop.
   assets/videos/phase-student.mp4          slide 47       portrait 9:16    WA clip 33: in the studio at the barre
   assets/videos/phase-soloist.mp4          slide 47       portrait 9:16    WA clip 35: arabesques in the living room, unprompted
   assets/audio/walk-up.m4a                 slide 47       audio            Walk-up song: "6 In the Morning" (the Hyrox Instagram song). Starts on the confetti click, loops, fades out on leaving [SUPPLIED]
-  assets/photos/mason-letter.jpg           slide 50       portrait 3:4     SUPPLIED: Mason's childhood letter to Josh (final slide, already in place)
+  assets/photos/mason-letter.jpg           slide 50       portrait 3:4     SUPPLIED: Mason's letter to Josh, written aged six (closing slide, in place)
   (Slide 34 "A pattern emerges" reuses the six chart-*.jpg photos from slide 4.)
   (Radar chart values/criteria on slide 45 are placeholders: edit CHARTS at the top of assets/js/deck.js.)
 
@@ -124,3 +124,12 @@ deck-src/script.py. After editing it run:
 
 9 TO 5 VIDEO: still to come from Josh. Save it as assets/videos/nine-to-five.mp4 (slide 37 plays it with sound on
   its click), then run publish-tools/deploy.sh. (WhatsApp clip 40 turned out to be Mason & Immie's voice-trumpet bugle call: slide 5, the mock memorial after the careers chart.)
+
+CLOSING SLIDE (50) ORDER
+  Default: click 0 calm setup ("A final thought…") -> 1 letter pops up -> 2 highlight
+  "I know we fight sometimes but when we fight I still love you" -> 3 toast "To Mason & Immie"
+  (the letter dims behind it and stays up as the end screen).
+  To flip to toast first (toast -> setup -> letter -> highlight, ending on the letter):
+  set TOAST_FIRST = True in deck-src/closing.py, then run make_script.py and build.py
+  (the slide builds, the script, the cue cards and the notes all follow the switch), then deploy.
+

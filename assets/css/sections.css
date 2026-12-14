@@ -327,3 +327,13 @@
 .s-memorial .mem-t [data-b]{--from:none;transition:opacity 1.6s ease !important}
 .s-memorial .mem-clip{--from:none;transition:opacity 1.4s ease !important}
 .s-memorial.b3 .mem-t .l0,.s-memorial.b3 .mem-t .l1{opacity:.45}
+
+/* v8 closing: calm setup line, highlight tied to its own click, no EXHIBIT Z */
+.s-letter .lt-intro{position:absolute;left:110px;top:400px;width:470px;text-align:center;transition:opacity 1.4s ease}
+.s-letter .lt-intro .hand{font-family:'Caveat',cursive;font-size:84px;line-height:1;color:#f6e6c4}
+.s-letter .lt-intro .sub{margin-top:18px;font-size:27px;font-weight:600;letter-spacing:.04em;color:#a99d8b}
+.s-letter.b1 .lt-intro,.s-letter.b2 .lt-intro,.s-letter.b3 .lt-intro{opacity:.4}
+.s-letter .lt-frame{transition:opacity 1.6s ease, filter 1.6s ease !important}
+.s-letter svg.lt-hl{opacity:1 !important;transform:none !important;--from:none}
+.s-letter svg.lt-hl .hl{stroke-dashoffset:1}
+.s-letter svg.lt-hl.on .hl{stroke-dashoffset:0}
