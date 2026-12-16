@@ -1,4 +1,4 @@
-MASON: MY LITTLE BROTHER — best man deck v10 (full speech, 51 slides, 206 clicks; closes on Mason's letter + the toast)
+MASON: MY LITTLE BROTHER — best man deck v11 (full speech, 50 slides, 247 clicks incl. 41 zoom clicks; closes on Mason's letter + the toast)
 
 RUN LOCALLY: double-click index.html (Chrome recommended), press F for fullscreen. Works fully offline.
 LIVE LINK (once published): https://joshgain10x.github.io/p-a7f5df81ba70/   (unlisted, no password)
@@ -11,6 +11,7 @@ LAPTOP / CLICKER CONTROLS
   G then number (then Enter or wait 1.5 s)  jump to slide, e.g. G 4
   B or .  blank (black) screen          F  fullscreen
   Home / End  first / last slide        URL #4.6 opens slide 4 at click 6
+  Z  zoom on/off (photo/video zoom-to-full-screen; remembered on that device; toast confirms)
 
 PHONE / TABLET CONTROLS
   Tap right two-thirds of the screen = next    Tap left third = back
@@ -41,13 +42,15 @@ sound on the click that reveals them; the rest play muted and loop.
   assets/photos/chart-wwe.jpg              slide 3, 34    landscape 4:3    Mason, WWE wrestler outfit
   assets/photos/surrey-bike.jpg            slide 3, 34    landscape 4:3    SUPPLIED: the Surrey Bike Empire (Florida surrey bike, Mason steering)
   assets/photos/chart-ballet.jpg           slide 3, 34    portrait (cropped to the shoes) WA: Mason in shorts trying on pointe shoes
+  assets/photos/nine-to-five.jpg           slide 3        landscape 16:9   Still: the 9 to 5 performance
+  assets/videos/nine-to-five.mp4           slide 3        landscape 16:9   SUPPLIED: Mason, his sister and Dad sing Dolly Parton's 9 to 5 (trimmed 33.5-57 s, sound) [SOUND]
   assets/photos/voice-trumpets.jpg         slide 4        portrait 9:16    Still: Mason & Immie, voice trumpets
   assets/videos/voice-trumpets.mp4         slide 4        portrait 9:16    WA clip 40: Mason & Immie's voice-trumpet bugle call, the mock memorial (sound, 24 s) [SOUND]
-  assets/photos/heartfelt.jpg              slide 5        portrait 3:4     SUPPLIED: festive family photo (portrait frame) (in place)
-  assets/photos/mugshot.jpg                slide 7        portrait 5:6     Immie mugshot-style photo (straight to camera)
-  assets/photos/immie.jpg                  slide 8        portrait 4:5     Immie looking stunning
-  assets/photos/crazy-golf.jpg             slide 9        landscape 4:3    Mason at crazy golf (Florida)
-  assets/photos/immie-nice.jpg             slide 11       landscape 4:3    A lovely photo of Immie (dancing, or at the school)
+  assets/photos/heartfelt.jpg              slide 6        portrait 3:4     SUPPLIED: festive family photo (portrait frame) (in place)
+  assets/photos/mugshot.jpg                slide 8        portrait 5:6     Immie mugshot-style photo (straight to camera)
+  assets/photos/immie.jpg                  slide 9        portrait 4:5     Immie looking stunning
+  assets/photos/crazy-golf.jpg             slide 10       landscape 4:3    Mason at crazy golf (Florida)
+  assets/photos/immie-nice.jpg             slide 12       landscape 4:3    A lovely photo of Immie (dancing, or at the school)
   assets/photos/tiktok-early.jpg           slide 22       portrait 9:16    Still: early TikTok, Mason in the back row
   assets/photos/tiktok-mid.jpg             slide 22       portrait 9:16    Still: Mason in the 80s aerobics leotard
   assets/photos/tiktok-now.jpg             slide 22       portrait 9:16    Still: Mason & Immie sunglasses routine
@@ -82,27 +85,25 @@ sound on the click that reveals them; the rest play muted and loop.
   assets/photos/costume-horse.jpg          slide 35       portrait 3:4     WA: inflatable horse costume
   assets/photos/costume-beard.jpg          slide 35       portrait 9:16    WA: wig and beard
   assets/photos/jg-jumper.jpg              slide 36       portrait 3:4     SUPPLIED: Mason in Josh's school quarter-zip, initials J.G. (in place)
-  assets/photos/nine-to-five.jpg           slide 37       landscape 16:9   Still: the 9 to 5 performance
-  assets/videos/nine-to-five.mp4           slide 37       landscape 16:9   SUPPLIED: Mason, his sister and Dad sing Dolly Parton's 9 to 5 (trimmed 33.5-57 s, sound) [SOUND]
-  assets/photos/verdict-stage.jpg          slide 39       landscape 4:3    Mason on stage
-  assets/photos/ballet-britain-card.jpg    slide 39       landscape 4:3    SUPPLIED: Ballet Britain logo (swap for a photo of Mason & Immie at Ballet Britain if you have one)
-  assets/photos/verdict-partner.jpg        slide 39       landscape 4:3    Mason & Immie together
-  assets/photos/google-criteria.png        slide 42       landscape ~16:9  Screenshot: Google results for "most powerful man in ballet" (the criteria)
-  assets/photos/solo-choreographing.jpg    slide 47       portrait 9:16    Still: Mason choreographing a solo in the kitchen
-  assets/photos/dance-instruction.jpg      slide 47       portrait 9:16    Still: Mason taking dance instruction in the kitchen
-  assets/photos/phase-reluctant.jpg        slide 47       portrait 9:16    Still: Phase 1, reluctant (video looks forced)
-  assets/photos/phase-student.jpg          slide 47       portrait 9:16    Still: Phase 2, student (taught by Immie)
-  assets/photos/phase-soloist.jpg          slide 47       portrait 9:16    Still: Phase 3, soloist (dancing alone)
-  assets/photos/jump.jpg                   slide 47       portrait 3:4, shown 3:2 SUPPLIED: Mason mid-air split leap, studio (cropped to the full leap)
-  assets/videos/solo-choreographing.mp4    slide 47       portrait 9:16    SUPPLIED: Mason choreographing his own solo dance (trimmed 4-31.6 s, sound) [SOUND]
-  assets/videos/dance-instruction.mp4      slide 47       portrait 9:16    SUPPLIED: Mason taking dance instruction in the kitchen (trimmed 13-42 s, sound) [SOUND]
-  assets/videos/phase-reluctant.mp4        slide 47       portrait 9:16    WA clip 24: teen in football kit attempting ballet
-  assets/videos/phase-student.mp4          slide 47       portrait 9:16    WA clip 33: in the studio at the barre
-  assets/videos/phase-soloist.mp4          slide 47       portrait 9:16    WA clip 35: arabesques in the living room, unprompted
+  assets/photos/verdict-stage.jpg          slide 38       landscape 4:3    Mason on stage
+  assets/photos/ballet-britain-card.jpg    slide 38       landscape 4:3    SUPPLIED: Ballet Britain logo (swap for a photo of Mason & Immie at Ballet Britain if you have one)
+  assets/photos/verdict-partner.jpg        slide 38       landscape 4:3    Mason & Immie together
+  assets/photos/google-criteria.png        slide 41       landscape ~16:9  Screenshot: Google results for "most powerful man in ballet" (the criteria)
+  assets/photos/solo-choreographing.jpg    slide 46       portrait 9:16    Still: Mason choreographing a solo in the kitchen
+  assets/photos/dance-instruction.jpg      slide 46       portrait 9:16    Still: Mason taking dance instruction in the kitchen
+  assets/photos/phase-reluctant.jpg        slide 46       portrait 9:16    Still: Phase 1, reluctant (video looks forced)
+  assets/photos/phase-student.jpg          slide 46       portrait 9:16    Still: Phase 2, student (taught by Immie)
+  assets/photos/phase-soloist.jpg          slide 46       portrait 9:16    Still: Phase 3, soloist (dancing alone)
+  assets/photos/jump.jpg                   slide 46       portrait 3:4, shown 3:2 SUPPLIED: Mason mid-air split leap, studio (cropped to the full leap)
+  assets/videos/solo-choreographing.mp4    slide 46       portrait 9:16    SUPPLIED: Mason choreographing his own solo dance (trimmed 4-31.6 s, sound) [SOUND]
+  assets/videos/dance-instruction.mp4      slide 46       portrait 9:16    SUPPLIED: Mason taking dance instruction in the kitchen (trimmed 13-42 s, sound) [SOUND]
+  assets/videos/phase-reluctant.mp4        slide 46       portrait 9:16    WA clip 24: teen in football kit attempting ballet
+  assets/videos/phase-student.mp4          slide 46       portrait 9:16    WA clip 33: in the studio at the barre
+  assets/videos/phase-soloist.mp4          slide 46       portrait 9:16    WA clip 35: arabesques in the living room, unprompted
   assets/audio/walk-up.m4a                 slide 47       audio            Walk-up song: "6 In the Morning" (the Hyrox Instagram song). Starts on the confetti click, loops, fades out on leaving [SUPPLIED]
-  assets/photos/waterloo-trumpet.jpg       slide 50       portrait 9:16    Still: Mason, solo voice trumpet
+  assets/photos/waterloo-trumpet.jpg       slide 49       portrait 9:16    Still: Mason, solo voice trumpet
+  assets/videos/waterloo-trumpet.mp4       slide 49       portrait 9:16    SUPPLIED: Mason solo voice-trumpets ABBA's Waterloo (callback to slide 5, 19.6 s, sound) [SOUND]
   assets/photos/mason-letter.jpg           slide 50       portrait 3:4     SUPPLIED: Mason's childhood letter to Josh (final slide, already in place)
-  assets/videos/waterloo-trumpet.mp4       slide 50       portrait 9:16    SUPPLIED: Mason solo voice-trumpets ABBA's Waterloo (callback to slide 5, 19.6 s, sound) [SOUND]
   (Slide 34 "A pattern emerges" reuses the six chart-*.jpg photos from slide 4.)
   (Radar chart values/criteria on slide 45 are placeholders: edit CHARTS at the top of assets/js/deck.js.)
 
@@ -134,10 +135,10 @@ deck-src/script.py. After editing it run:
   Photos with class "opt" (e.g. lipstick-2.jpg) are hidden when the file is missing.
 
 
-9 TO 5 VIDEO: still to come from Josh. Save it as assets/videos/nine-to-five.mp4 (slide 37 plays it with sound on
-  its click), then run publish-tools/deploy.sh. (WhatsApp clip 40 turned out to be Mason & Immie's voice-trumpet bugle call: slide 5, the mock memorial after the careers chart.)
+9 TO 5 VIDEO: now on the careers chart (slide 3, click 9): full-screen clip with sound, click 10 back to the graph,
+  click 11 the plummet to ballet. (WhatsApp clip 40 is Mason & Immie's voice-trumpet bugle call: slide 4, the mock memorial.)
 
-CLOSING SLIDE (51) ORDER
+CLOSING SLIDE (50) ORDER
   Default: click 0 calm setup ("A final thought…") -> 1 letter pops up -> 2 highlight
   "I know we fight sometimes but when we fight I still love you" -> 3 toast "To Mason & Immie"
   (the letter dims behind it and stays up as the end screen).
@@ -145,14 +146,31 @@ CLOSING SLIDE (51) ORDER
   set TOAST_FIRST = True in deck-src/closing.py, then run make_script.py and build.py
   (the slide builds, the script, the cue cards and the notes all follow the switch), then deploy.
 
-SLIDE 50 CALLBACK ("IN MEMORIAM · A RESPONSE")
-  Calls back to the slide 5 memorial. Clicks: He's heard about it -> And he'd like to respond ->
+SLIDE 49 CALLBACK ("IN MEMORIAM · A RESPONSE")
+  Calls back to the slide 4 memorial. Clicks: He's heard about it -> And he'd like to respond ->
   Waterloo voice-trumpet clip (sound) -> "Not gone. Not forgotten. Just… rehearsing." -> Waterloo lyric bridge to Immie.
 
 v10 NOTES
-  Ballet Britain (Mason & Immie's ballet school) is now the PRIME SUSPECT (slide 12 case-file lineup).
-  Immie is Exhibit A as a "person of interest" (slide 7) and the co-owner who gives the witness statements.
+  Ballet Britain (Mason & Immie's ballet school) is now the PRIME SUSPECT (case-file lineup; slide 5 from v11).
+  Immie is Exhibit A as a "person of interest" (slide 8 from v11) and the co-owner who gives the witness statements.
   Logo files: assets/photos/ballet-britain-navy.png (light slides), ballet-britain-cream.png (dark slides),
-  ballet-britain-card.jpg (photo slots: slide 2 memory card, slide 39 verdict).
+  ballet-britain-card.jpg (photo slots: slide 2 memory card, slide 38 verdict).
   Letter to Santa moved from the opening to slide 25 (supplementary exhibit, pre-Immie evidence).
+
+v11 NOTES
+  ZOOM: every photo/video reveal first zooms to near full screen (slide dimmed behind); the next click glides it
+  back to its place. One extra click per media item; several on one click zoom one at a time in reading order.
+  Videos keep playing (with sound) through the zoom. Back reverses exactly. Works with clicker, keyboard and tap.
+  Toggle: Z key (remembered per device), or ?zoom=0 / ?zoom=1 in the URL, default in deck-src/deck.template.js
+  (ZOOM_DEFAULT = true; ZOOM_MIN_GAIN = 1.2 means anything already ~full screen is not zoomed).
+  Opt out per element with data-nozoom; force the click with data-z="k".
+  Not zoomed (by design): slide 6 title-reveal photo (data-nozoom), items already near full screen (slide 3 9 to 5
+  clip, slide 5 Ballet Britain lineup, slide 30 dress clip, slide 49 Waterloo clip, slide 50 letter), grey placeholders
+  (ice hockey, WWE, mugshot, Immie photos, etc. — they start zooming automatically once the real file is added),
+  slide 1 title photo (shown on load).
+  Order change: PRIME SUSPECT (Ballet Britain) is now slide 5, straight after the memorial and before
+  "…What Went Wrong?" (slide 6). Admin 7, Exhibit A 8, character reference 9, Florida 10, Disney 11, "in all
+  seriousness" 12; witness statements start at 13 with "Back to the prime suspect… one of Ballet Britain's co-owners".
+  The separate 9 to 5 twist slide is gone (clip moved to slide 3), so everything from the old slide 38 is one lower.
+  "The most powerful man in ballet" now appears only in the finale.
 

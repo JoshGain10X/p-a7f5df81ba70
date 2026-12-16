@@ -419,3 +419,23 @@
 .ccard .chk{font-size:23px}
 /* v10: "A PERSON OF INTEREST" must clear the lineup */
 .s6 .ex-b{font-size:112px}
+
+/* v11: zoom-to-fit media reveals */
+.zoom-dim{position:absolute;inset:0;z-index:90;background:rgba(10,10,12,.84);opacity:0;pointer-events:none;transition:opacity .45s ease}
+.zoom-dim.on{opacity:1}
+.zoomed{box-shadow:0 30px 80px rgba(0,0,0,.55)}
+
+/* v11: 9 to 5 punchline on the careers chart (clicks 9-10) */
+.s4 .n5-dim{position:absolute;inset:0;z-index:20;background:rgba(14,14,16,.86);--from:none;transition:opacity .45s ease !important}
+.s4 .n5-clip{position:absolute;left:230px;top:70px;width:1460px;height:821px;z-index:21;padding:12px;--from:scale(.92);--to:none;transition:opacity .45s ease, transform .55s var(--spring) !important}
+.s4 .n5-cap{position:absolute;left:0;right:0;top:925px;z-index:21;text-align:center;font-family:'Special Elite',monospace;font-size:30px;color:#d8d3c8;--from:none}
+.s4 .n5-cap span:first-child{display:block;font-family:'Archivo',sans-serif;font-weight:900;font-size:50px;color:#fff;margin-bottom:10px}
+/* v11: memories slide, the Ballet Britain card reads clearly */
+.s2 .c4 .photo img{object-fit:contain;background:#fbfaf8}
+.s4 .n5-clip{left:180px;top:36px;width:1560px;height:878px}
+.s4 .n5-cap{top:935px}
+/* v11: the chart is a hand-built slide (not .gen), so the 9 to 5 overlay needs its own show/hide */
+.s4 .n5-dim,.s4 .n5-clip,.s4 .n5-cap{opacity:0;pointer-events:none;transition:opacity .4s ease,transform .5s var(--ease)}
+.s4 .n5-clip{transform:scale(.94)}
+.s4.b9:not(.b10) .n5-dim,.s4.b9:not(.b10) .n5-clip,.s4.b9:not(.b10) .n5-cap{opacity:1}
+.s4.b9:not(.b10) .n5-clip{transform:none}

@@ -12,15 +12,15 @@
    .jpg / .jpeg / .png / .webp all work — just make the path match.
    ========================================================================== */
 const PHOTOS = {
-  heartfelt:      { src: 'assets/photos/heartfelt.jpg', pos: '50% 45%' }, // slide 5 - SUPPLIED: festive family photo (portrait frame) (in place) (portrait 3:4)
+  heartfelt:      { src: 'assets/photos/heartfelt.jpg', pos: '50% 45%' }, // slide 6 - SUPPLIED: festive family photo (portrait frame) (in place) (portrait 3:4)
   daNams:         { src: 'assets/photos/da-nams-bed.jpg', pos: '50% 55%' }, // slide 2 - SUPPLIED: toddler Mason upside down mid-laugh - "Da nams on the bed" (deliberately upside down) (portrait 3:4)
   titleKids:      { src: 'assets/photos/title-kids.jpg', pos: '50% 45%' }, // slide 1 - SUPPLIED: three kids on the stairs (title photo) (landscape ~6:5)
   waterPolo:      { src: 'assets/photos/water-polo.jpg', pos: '45% 32%' }, // slide 3, 34 - SUPPLIED: Mason, water polo (mid-throw) (portrait (card crops to face + ball))
   tennis:         { src: 'assets/photos/tennis-card.jpg', pos: '55% 40%' }, // slide 3 - SUPPLIED: Mason, tennis forehand (cropped from tennis.jpg) (portrait (card crops))
   highHeels:      'assets/photos/high-heels.jpg',              // slide 32 - Still: Mason in a floral dress and heels (portrait 9:16)
-  waterloo:       'assets/photos/waterloo-trumpet.jpg',        // slide 50 - Still: Mason, solo voice trumpet (portrait 9:16)
-  soloChoreo:     'assets/photos/solo-choreographing.jpg',     // slide 47 - Still: Mason choreographing a solo in the kitchen (portrait 9:16)
-  danceInstruction:'assets/photos/dance-instruction.jpg',       // slide 47 - Still: Mason taking dance instruction in the kitchen (portrait 9:16)
+  waterloo:       'assets/photos/waterloo-trumpet.jpg',        // slide 49 - Still: Mason, solo voice trumpet (portrait 9:16)
+  soloChoreo:     'assets/photos/solo-choreographing.jpg',     // slide 46 - Still: Mason choreographing a solo in the kitchen (portrait 9:16)
+  danceInstruction:'assets/photos/dance-instruction.jpg',       // slide 46 - Still: Mason taking dance instruction in the kitchen (portrait 9:16)
   dropBall:       'assets/photos/drop-ball.jpg',               // slide 2 - WA: kids in the garden (childhood) - illustrates "Drop ball in the garden" (landscape 5:4)
   moonStomp:      { src: 'assets/photos/moon-stomp.jpg', pos: '50% 30%' }, // slide 2 - WA: childhood hug, one in a dinosaur costume - illustrates "The skinhead moon stomp" (portrait 3:4)
   balletSchool:   'assets/photos/ballet-britain-card.jpg',     // slide 2 - SUPPLIED: Ballet Britain logo (the ballet school) (landscape 4:3)
@@ -31,10 +31,10 @@ const PHOTOS = {
   wwe:            'assets/photos/chart-wwe.jpg',               // slide 3, 34 - Mason, WWE wrestler outfit (landscape 4:3)
   bikeEmpire:     { src: 'assets/photos/surrey-bike.jpg', pos: '62% 45%' }, // slide 3, 34 - SUPPLIED: the Surrey Bike Empire (Florida surrey bike, Mason steering) (landscape 4:3)
   ballet:         { src: 'assets/photos/chart-ballet.jpg', pos: '50% 82%' }, // slide 3, 34 - WA: Mason in shorts trying on pointe shoes (portrait (cropped to the shoes))
-  mugshot:        'assets/photos/mugshot.jpg',                 // slide 7 - Immie mugshot-style photo (straight to camera) (portrait 5:6)
-  immieHero:      'assets/photos/immie.jpg',                   // slide 8 - Immie looking stunning (portrait 4:5)
-  crazyGolf:      'assets/photos/crazy-golf.jpg',              // slide 9 - Mason at crazy golf (Florida) (landscape 4:3)
-  immieNice:      'assets/photos/immie-nice.jpg',              // slide 11 - A lovely photo of Immie (dancing, or at the school) (landscape 4:3)
+  mugshot:        'assets/photos/mugshot.jpg',                 // slide 8 - Immie mugshot-style photo (straight to camera) (portrait 5:6)
+  immieHero:      'assets/photos/immie.jpg',                   // slide 9 - Immie looking stunning (portrait 4:5)
+  crazyGolf:      'assets/photos/crazy-golf.jpg',              // slide 10 - Mason at crazy golf (Florida) (landscape 4:3)
+  immieNice:      'assets/photos/immie-nice.jpg',              // slide 12 - A lovely photo of Immie (dancing, or at the school) (landscape 4:3)
   tiktokEarly:    'assets/photos/tiktok-early.jpg',            // slide 22 - Still: early TikTok, Mason in the back row (portrait 9:16)
   tiktokMid:      'assets/photos/tiktok-mid.jpg',              // slide 22 - Still: Mason in the 80s aerobics leotard (portrait 9:16)
   tiktokNow:      'assets/photos/tiktok-now.jpg',              // slide 22 - Still: Mason & Immie sunglasses routine (portrait 9:16)
@@ -53,14 +53,14 @@ const PHOTOS = {
   lipstick2:      'assets/photos/lipstick-2.jpg',              // slide 32 - OPTIONAL second lipstick photo (hidden if missing) (portrait 4:5)
   dreads1:        'assets/photos/dreads-1.jpg',                // slide 33 - The dreadlocks look #1 (portrait 4:5)
   dreads2:        'assets/photos/dreads-2.jpg',                // slide 33 - The dreadlocks look #2 (portrait 4:5)
-  nineToFive:     'assets/photos/nine-to-five.jpg',            // slide 37 - Still: the 9 to 5 performance (landscape 16:9)
-  verdictStage:   'assets/photos/verdict-stage.jpg',           // slide 39 - Mason on stage (landscape 4:3)
-  verdictSchool:  'assets/photos/ballet-britain-card.jpg',     // slide 39 - SUPPLIED: Ballet Britain logo (swap for a photo of Mason & Immie at Ballet Britain if you have one) (landscape 4:3)
-  verdictPartner: 'assets/photos/verdict-partner.jpg',         // slide 39 - Mason & Immie together (landscape 4:3)
-  googleCriteria: 'assets/photos/google-criteria.png',         // slide 42 - Screenshot: Google results for "most powerful man in ballet" (the criteria) (landscape ~16:9)
-  phaseReluctant: 'assets/photos/phase-reluctant.jpg',         // slide 47 - Still: Phase 1, reluctant (video looks forced) (portrait 9:16)
-  phaseStudent:   'assets/photos/phase-student.jpg',           // slide 47 - Still: Phase 2, student (taught by Immie) (portrait 9:16)
-  phaseSoloist:   'assets/photos/phase-soloist.jpg',           // slide 47 - Still: Phase 3, soloist (dancing alone) (portrait 9:16)
+  nineToFive:     'assets/photos/nine-to-five.jpg',            // slide 3 - Still: the 9 to 5 performance (landscape 16:9)
+  verdictStage:   'assets/photos/verdict-stage.jpg',           // slide 38 - Mason on stage (landscape 4:3)
+  verdictSchool:  'assets/photos/ballet-britain-card.jpg',     // slide 38 - SUPPLIED: Ballet Britain logo (swap for a photo of Mason & Immie at Ballet Britain if you have one) (landscape 4:3)
+  verdictPartner: 'assets/photos/verdict-partner.jpg',         // slide 38 - Mason & Immie together (landscape 4:3)
+  googleCriteria: 'assets/photos/google-criteria.png',         // slide 41 - Screenshot: Google results for "most powerful man in ballet" (the criteria) (landscape ~16:9)
+  phaseReluctant: 'assets/photos/phase-reluctant.jpg',         // slide 46 - Still: Phase 1, reluctant (video looks forced) (portrait 9:16)
+  phaseStudent:   'assets/photos/phase-student.jpg',           // slide 46 - Still: Phase 2, student (taught by Immie) (portrait 9:16)
+  phaseSoloist:   'assets/photos/phase-soloist.jpg',           // slide 46 - Still: Phase 3, soloist (dancing alone) (portrait 9:16)
   costumeDetective:{ src: 'assets/photos/costume-detective.jpg', pos: '50% 62%' }, // slide 35 - WA: detective costume (deerstalker, pipe, moustache) (portrait 9:16)
   costumeHorse:   { src: 'assets/photos/costume-horse.jpg', pos: '50% 35%' }, // slide 35 - WA: inflatable horse costume (portrait 3:4)
   costumeBeard:   { src: 'assets/photos/costume-beard.jpg', pos: '50% 30%' }, // slide 35 - WA: wig and beard (portrait 9:16)
@@ -68,7 +68,7 @@ const PHOTOS = {
   santaBallet:    { src: 'assets/photos/chart-ballet.jpg', pos: '50% 50%' }, // slide 25 - WA: Mason in shorts trying on pointe shoes (full frame, Santa payoff) (portrait 5:7)
   dearSanta:      'assets/photos/dear-santa.jpg',              // slide 25 - SUPPLIED: Mason's letter to Santa (WA photo 03) (portrait 3:4)
   voiceTrumpets:  'assets/photos/voice-trumpets.jpg',          // slide 4 - Still: Mason & Immie, voice trumpets (portrait 9:16)
-  jumpPhoto:      { src: 'assets/photos/jump.jpg', pos: '50% 21%' }, // slide 47 - SUPPLIED: Mason mid-air split leap, studio (cropped to the full leap) (portrait 3:4, shown 3:2)
+  jumpPhoto:      { src: 'assets/photos/jump.jpg', pos: '50% 21%' }, // slide 46 - SUPPLIED: Mason mid-air split leap, studio (cropped to the full leap) (portrait 3:4, shown 3:2)
   jgJumper:       'assets/photos/jg-jumper.jpg',               // slide 36 - SUPPLIED: Mason in Josh's school quarter-zip, initials J.G. (in place) (portrait 3:4)
   masonLetter:    'assets/photos/mason-letter.jpg',            // slide 50 - SUPPLIED: Mason's childhood letter to Josh (final slide, already in place) (portrait 3:4)
 };
@@ -85,18 +85,18 @@ const VIDEOS = {
   age4Song:       { src: 'assets/videos/age4-song.mp4', sound: true, loop: false }, // slide 23 - Mason aged 4 singing "dan nam dan nam..." (optional; photo used if missing) (landscape 4:3)
   chocAdvert:     { src: 'assets/videos/choc-advert.mp4', sound: true, loop: false }, // slide 24 - The early-2000s chocolate bar advert the song came from (landscape 16:9)
   hyroxDress:     { src: 'assets/videos/hyrox-dress.mp4', sound: true, loop: false }, // slide 30 - LOCKED: Mason Hyrox dress clip with song (supplied, already in place) (portrait 384x736)
-  nineToFive:     { src: 'assets/videos/nine-to-five.mp4', sound: true, loop: false }, // slide 37 - SUPPLIED: Mason, his sister and Dad sing Dolly Parton's 9 to 5 (trimmed 33.5-57 s, sound) (landscape 16:9)
+  nineToFive:     { src: 'assets/videos/nine-to-five.mp4', sound: true, loop: false }, // slide 3 - SUPPLIED: Mason, his sister and Dad sing Dolly Parton's 9 to 5 (trimmed 33.5-57 s, sound) (landscape 16:9)
   highHeels:      'assets/videos/high-heels.mp4',              // slide 32 - SUPPLIED: Mason in a floral dress and heels, walking up to the house (trimmed 3-15 s, muted) (portrait 9:16)
-  waterloo:       { src: 'assets/videos/waterloo-trumpet.mp4', sound: true, loop: false }, // slide 50 - SUPPLIED: Mason solo voice-trumpets ABBA's Waterloo (callback to slide 5, 19.6 s, sound) (portrait 9:16)
-  soloChoreo:     { src: 'assets/videos/solo-choreographing.mp4', sound: true, loop: false }, // slide 47 - SUPPLIED: Mason choreographing his own solo dance (trimmed 4-31.6 s, sound) (portrait 9:16)
-  danceInstruction:{ src: 'assets/videos/dance-instruction.mp4', sound: true, loop: false }, // slide 47 - SUPPLIED: Mason taking dance instruction in the kitchen (trimmed 13-42 s, sound) (portrait 9:16)
-  phaseReluctant: 'assets/videos/phase-reluctant.mp4',         // slide 47 - WA clip 24: teen in football kit attempting ballet (portrait 9:16)
-  phaseStudent:   'assets/videos/phase-student.mp4',           // slide 47 - WA clip 33: in the studio at the barre (portrait 9:16)
-  phaseSoloist:   'assets/videos/phase-soloist.mp4',           // slide 47 - WA clip 35: arabesques in the living room, unprompted (portrait 9:16)
+  waterloo:       { src: 'assets/videos/waterloo-trumpet.mp4', sound: true, loop: false }, // slide 49 - SUPPLIED: Mason solo voice-trumpets ABBA's Waterloo (callback to slide 5, 19.6 s, sound) (portrait 9:16)
+  soloChoreo:     { src: 'assets/videos/solo-choreographing.mp4', sound: true, loop: false }, // slide 46 - SUPPLIED: Mason choreographing his own solo dance (trimmed 4-31.6 s, sound) (portrait 9:16)
+  danceInstruction:{ src: 'assets/videos/dance-instruction.mp4', sound: true, loop: false }, // slide 46 - SUPPLIED: Mason taking dance instruction in the kitchen (trimmed 13-42 s, sound) (portrait 9:16)
+  phaseReluctant: 'assets/videos/phase-reluctant.mp4',         // slide 46 - WA clip 24: teen in football kit attempting ballet (portrait 9:16)
+  phaseStudent:   'assets/videos/phase-student.mp4',           // slide 46 - WA clip 33: in the studio at the barre (portrait 9:16)
+  phaseSoloist:   'assets/videos/phase-soloist.mp4',           // slide 46 - WA clip 35: arabesques in the living room, unprompted (portrait 9:16)
 };
 
 const AUDIO = {
-  walkUp:         { src: 'assets/audio/walk-up.m4a', loop: true }, // slide 48 - Walk-up song: "6 In the Morning" (the Hyrox Instagram song). Starts on the confetti click, loops, fades out on leaving
+  walkUp:         { src: 'assets/audio/walk-up.m4a', loop: true }, // slide 47 - Walk-up song: "6 In the Morning" (the Hyrox Instagram song). Starts on the confetti click, loops, fades out on leaving
 };
 
 // Radar chart ("Mason vs the competition"). ALL VALUES ARE PLACEHOLDERS (0 to max).
@@ -240,7 +240,8 @@ const CHARTS = {
 
   function syncVideos() {
     slides.forEach((s, i) => s.querySelectorAll('video, audio').forEach((v) => {
-      const want = i === cur && step >= playAt(v);
+      const stopHost = v.closest('[data-stop]');
+      const want = i === cur && step >= playAt(v) && !(stopHost && step >= +stopHost.dataset.stop);
       if (want) {
         if (v._fade) { cancelAnimationFrame(v._fade); v._fade = null; v.volume = 1; }
         if (v.paused && !v.ended) {
@@ -304,8 +305,129 @@ const CHARTS = {
     requestAnimationFrame(() => requestAnimationFrame(() => el.classList.remove('instant')));
   }
 
+
+  /* ---------- zoom-to-fit media reveals (v11) ----------
+     Every photo/video reveal first zooms to (nearly) full screen over a dimmed slide; the next click settles it
+     back into place (FLIP-style, via the CSS translate/scale properties, so the element's own transform is untouched
+     and videos keep playing). Several media on one click zoom one at a time in reading order.
+     Toggle: Z key (remembered in this browser), or ?zoom=0 / ?zoom=1 in the URL, or ZOOM_DEFAULT below. */
+  const ZOOM_DEFAULT = true;
+  const ZOOM_MARGIN = 36;        // stage px kept clear around a zoomed item
+  const ZOOM_MIN_GAIN = 1.2;     // items already this close to full screen are not zoomed
+  let zoomOn = ZOOM_DEFAULT;
+  try {
+    const q = new URLSearchParams(location.search).get('zoom');
+    const ls = localStorage.getItem('deckZoom');
+    if (q !== null) zoomOn = q !== '0'; else if (ls !== null) zoomOn = ls === '1';
+  } catch (e) {}
+  let zq = null;   // { list: [elements], i: index currently zoomed }
+  const ZT = 'translate .6s cubic-bezier(.2,.8,.2,1), scale .6s cubic-bezier(.2,.8,.2,1), opacity .35s ease, transform .45s ease, filter .3s ease';
+  function revealBuild(f, slide) {
+    if (f.dataset.z != null) return +f.dataset.z;
+    const b = f.closest('[data-b]');
+    return b && slide.contains(b) ? +b.dataset.b : 0;
+  }
+  function zoomTargets(i, k) {
+    const slide = slides[i], out = [];
+    slide.querySelectorAll('figure.photo, .zm').forEach((f) => {
+      if (f.closest('.notes') || f.closest('[data-nozoom]')) return;
+      if (revealBuild(f, slide) !== k) return;
+      if (f.matches('figure.photo') && !f.querySelector('.media img, .media video')) return;   // grey placeholder: skip
+      const bo = f.closest('[data-bout]');
+      if (bo && slide.contains(bo) && k >= +bo.dataset.bout) return;
+      let t = f;   // zoom the outermost clipping box so nothing gets cut off
+      for (let p = f.parentElement; p && p !== slide; p = p.parentElement) {
+        const cs = getComputedStyle(p);
+        if (cs.overflow !== 'visible' || cs.overflowX !== 'visible' || cs.overflowY !== 'visible') t = p;
+      }
+      if (getComputedStyle(t).display === 'none' || t.offsetWidth < 60 || t.offsetHeight < 60) return;
+      const gain = Math.min((1920 - 2 * ZOOM_MARGIN) / t.offsetWidth, (1080 - 2 * ZOOM_MARGIN) / t.offsetHeight);
+      if (gain < ZOOM_MIN_GAIN) return;
+      if (!out.includes(t)) out.push(t);
+    });
+    const pos = (t) => { let x = 0, y = 0; for (let e = t; e && e !== slide; e = e.offsetParent) { x += e.offsetLeft; y += e.offsetTop; } return [x, y]; };
+    out.forEach((t) => { t._zp = pos(t); });
+    out.sort((a, b) => (Math.abs(a._zp[1] - b._zp[1]) > 160 ? a._zp[1] - b._zp[1] : a._zp[0] - b._zp[0]));
+    return out;
+  }
+  function topOf(t) { let e = t; while (e.parentElement && !e.parentElement.classList.contains('slide')) e = e.parentElement; return e; }
+  function dimOf(slide) {
+    let d = slide.querySelector(':scope > .zoom-dim');
+    if (!d) { d = document.createElement('div'); d.className = 'zoom-dim'; slide.appendChild(d); }
+    return d;
+  }
+  function zoomIn(t) {
+    const slide = t.closest('.slide');
+    clearTimeout(t._zt);
+    const [x, y] = t._zp || [0, 0], w = t.offsetWidth, h = t.offsetHeight;
+    const k = Math.min((1920 - 2 * ZOOM_MARGIN) / w, (1080 - 2 * ZOOM_MARGIN) / h);
+    const top = topOf(t);
+    top.style.setProperty('z-index', '91', 'important');
+    if (top !== t && getComputedStyle(top).position === 'static') top.style.position = 'relative';
+    t.style.setProperty('transition', ZT, 'important');
+    t.style.setProperty('transform-origin', '50% 50%', 'important');
+    t.classList.add('zoomed');
+    t.style.translate = (960 - (x + w / 2)) + 'px ' + (540 - (y + h / 2)) + 'px';
+    t.style.scale = String(k);
+    dimOf(slide).classList.add('on');
+  }
+  function zoomOut(t, instant) {
+    clearTimeout(t._zt);
+    const top = topOf(t);
+    const done = () => {
+      t.style.removeProperty('transition'); t.style.removeProperty('transform-origin');
+      top.style.removeProperty('z-index'); t.classList.remove('zoomed');
+    };
+    if (instant) t.style.setProperty('transition', 'none', 'important');
+    t.style.translate = ''; t.style.scale = '';
+    if (instant) done(); else { top.style.setProperty('z-index', '92', 'important'); t._zt = setTimeout(done, 650); }
+  }
+  function clearZoom(instant) {
+    if (!zq) return;
+    const z = zq; zq = null;
+    if (z.list[z.i]) zoomOut(z.list[z.i], instant);
+    slides.forEach((sl) => { const d = sl.querySelector(':scope > .zoom-dim'); if (d) d.classList.remove('on'); });
+  }
+  // start zooming the media revealed at (cur, step); fromEnd = arriving backwards (zoom the last one)
+  function startZoom(fromEnd, delay) {
+    if (!zoomOn) return false;
+    const list = zoomTargets(cur, step);
+    if (!list.length) return false;
+    zq = { list, i: fromEnd ? list.length - 1 : 0, slide: cur, step };
+    const z = zq;
+    setTimeout(() => { if (zq === z) zoomIn(z.list[z.i]); }, delay || 0);
+    renderNotes();
+    return true;
+  }
+  function zoomStep(dir) {   // returns true if the click was used by the zoom
+    if (!zq) return false;
+    const z = zq;
+    if (dir > 0) {
+      zoomOut(z.list[z.i]);
+      if (z.i + 1 < z.list.length) { z.i++; zoomIn(z.list[z.i]); }
+      else { zq = null; dimOf(slides[cur]).classList.remove('on'); }
+    } else {
+      zoomOut(z.list[z.i]);
+      if (z.i > 0) { z.i--; zoomIn(z.list[z.i]); }
+      else { zq = null; dimOf(slides[cur]).classList.remove('on'); return false; }   // fall through: undo the reveal
+    }
+    renderNotes();
+    return true;
+  }
+  function toggleZoom() {
+    zoomOn = !zoomOn;
+    try { localStorage.setItem('deckZoom', zoomOn ? '1' : '0'); } catch (e) {}
+    if (!zoomOn) clearZoom();
+    gotoEl.textContent = 'Zoom-in on reveals: ' + (zoomOn ? 'ON' : 'OFF');
+    gotoEl.classList.remove('hidden');
+    clearTimeout(gotoTimer); gotoTimer = setTimeout(() => gotoEl.classList.add('hidden'), 1400);
+    renderNotes();
+  }
+  window.deckZoomState = () => ({ on: zoomOn, zoomed: !!zq, i: zq ? zq.i : -1, n: zq ? zq.list.length : 0, slide: cur + 1, step });
+
   function show(i, s, opts) {
     opts = opts || {};
+    clearZoom(true);
     i = Math.max(0, Math.min(total - 1, i));
     s = Math.max(0, Math.min(buildsOf(i), s));
     const prev = cur;
@@ -326,10 +448,13 @@ const CHARTS = {
   }
 
   function next() {
-    if (step < buildsOf(cur)) show(cur, step + 1);
-    else if (cur < total - 1) show(cur + 1, 0);
+    if (zoomStep(1)) return;
+    if (step < buildsOf(cur)) { show(cur, step + 1); startZoom(false, 30); }
+    else if (cur < total - 1) { show(cur + 1, 0); startZoom(false, 90); }
   }
   function prev() {
+    if (zq) { if (zoomStep(-1)) return; }
+    else if (!(cur === 0 && step === 0) && startZoom(true, 0)) return;   // reverse the settle: re-zoom the last item revealed on this click
     if (step > 0) show(cur, step - 1);
     else if (cur > 0) show(cur - 1, buildsOf(cur - 1), { instant: true });
   }
@@ -340,8 +465,8 @@ const CHARTS = {
     if (notesEl.classList.contains('hidden')) return;
     const aside = slides[cur].querySelector('.notes');
     const max = buildsOf(cur), cues = cuesOf(cur);
-    notesEl.querySelector('.n-pos').textContent = 'Slide ' + (cur + 1) + '/' + total + '  ·  click ' + step + '/' + max;
-    notesEl.querySelector('.n-next').innerHTML = step < max
+    notesEl.querySelector('.n-pos').textContent = 'Slide ' + (cur + 1) + '/' + total + '  ·  click ' + step + '/' + max + (zq ? '  ·  ZOOM ' + (zq.i + 1) + '/' + zq.list.length : '') + (zoomOn ? '' : '  ·  zoom off');
+    notesEl.querySelector('.n-next').innerHTML = zq ? (zq.i + 1 < zq.list.length ? 'Next click: zoom the next photo/clip' : 'Next click: settle the photo/clip back into place') : step < max
       ? 'Next click: ' + (cues[step] || 'build ' + (step + 1))
       : (cur < total - 1 ? 'Next click: next slide' : 'End of deck');
     const body = notesEl.querySelector('.n-body');
@@ -398,6 +523,7 @@ const CHARTS = {
       case 'g': case 'G': gotoStart(); break;
       case 'b': case 'B': case '.': document.body.classList.toggle('blank'); break;   // many clickers have a "blank screen" button
       case 'f': case 'F': toggleFullscreen(); break;
+      case 'z': case 'Z': toggleZoom(); break;
       case 'Escape': gotoCancel(); break;
     }
   });
@@ -476,5 +602,5 @@ const CHARTS = {
   const m = /^#(\d+)(?:\.(\d+))?$/.exec(location.hash || '');
   show(m ? parseInt(m[1], 10) - 1 : 0, m && m[2] ? parseInt(m[2], 10) : 0, { instant: true });
   // expose a tiny API for testing
-  window.deck = { next, prev, show, get state() { return { slide: cur + 1, step, builds: buildsOf(cur) }; } };
+  window.deck = { next, prev, show, get state() { return { slide: cur + 1, step, builds: buildsOf(cur), zoom: zq ? zq.i + 1 : 0 }; } };
 })();

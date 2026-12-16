@@ -121,13 +121,13 @@ body.idle{cursor:none}
 .s4.b2 .seg2,.s4.b3 .seg3,.s4.b4 .seg4,.s4.b5 .seg5{stroke-dashoffset:0}
 .s4.b1 .p1,.s4.b2 .p2,.s4.b3 .p3,.s4.b4 .p4,.s4.b5 .p5{opacity:1;transform:none;transition-delay:.32s}
 .s4.b1 .p1{transition-delay:.05s}
-.s4.b9 .plateau{stroke-dashoffset:0}
-.s4.b9 .plummet{stroke-dashoffset:0;transition-delay:.4s}
-.s4.b9 .splat{transform:scale(1);transition-delay:.9s}
-.s4.b9 .pb{opacity:1;transform:none;transition-delay:1.15s}
-.s4.b9 .pointer{opacity:1;stroke-dashoffset:0;transition-delay:1.35s}
-.s4.b9 .annot{opacity:1;transition-delay:1.6s}
-.s4.b9{animation:shake .4s .9s both}
+.s4.b11 .plateau{stroke-dashoffset:0}
+.s4.b11 .plummet{stroke-dashoffset:0;transition-delay:.4s}
+.s4.b11 .splat{transform:scale(1);transition-delay:.9s}
+.s4.b11 .pb{opacity:1;transform:none;transition-delay:1.15s}
+.s4.b11 .pointer{opacity:1;stroke-dashoffset:0;transition-delay:1.35s}
+.s4.b11 .annot{opacity:1;transition-delay:1.6s}
+.s4.b11{animation:shake .4s .9s both}
 
 /* ======================= SLIDE 5 — admin ======================= */
 .s5 .ai-msg{position:absolute;left:200px;width:1520px;top:540px;transform:translateY(-50%);text-align:center;
