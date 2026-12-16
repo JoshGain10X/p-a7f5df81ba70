@@ -439,3 +439,45 @@
 .s4 .n5-clip{transform:scale(.94)}
 .s4.b9:not(.b10) .n5-dim,.s4.b9:not(.b10) .n5-clip,.s4.b9:not(.b10) .n5-cap{opacity:1}
 .s4.b9:not(.b10) .n5-clip{transform:none}
+/* ===== v12: the churros sequence (slide 11) ===== */
+.churros .credit{position:absolute;left:130px;top:790px;font-size:20px;color:#8a857b;transition:opacity .3s}
+.churros .cq{position:absolute;left:980px;top:220px;width:820px;font-size:50px;font-weight:900;line-height:1.05;letter-spacing:-.01em}
+.churros .ph1 .photo,.churros .ph2{transition:opacity .35s}
+.churros.b10 .ph1 .photo{opacity:0 !important;pointer-events:none}
+.churros .ph2.off{opacity:0}
+.churros .sc{position:absolute;left:var(--gx);top:var(--gy);display:flex;align-items:center;gap:18px;font-size:40px;font-weight:800;white-space:nowrap;
+  transition:left .8s var(--ease),top .8s var(--ease),opacity .35s ease,transform .5s var(--ease) !important;--from:scale(.4);--to:none}
+.churros .sc i{width:46px;height:46px;border-radius:50%;background:var(--c);box-shadow:0 0 0 4px #fff,0 3px 10px rgba(0,0,0,.25);flex:none}
+.churros.b10:not(.b12) .sc{opacity:0 !important}
+.churros.b12 .sc{left:var(--ox);top:var(--oy)}
+.churros.b12:not(.b14) .sc.ch{opacity:0 !important}
+.churros.b12:not(.b13) .sc.fudge{opacity:0 !important}
+.churros.b13:not(.b14) .sc.fudge{transform-origin:0 50%;transform:scale(1.3) !important;color:var(--red)}
+.churros.b14 .sc{left:var(--vx);top:var(--vy);font-size:34px}
+.churros.b14 .sc i{width:38px;height:38px}
+.churros.b17 .sc.fudge{left:1000px;top:800px;color:var(--red)}
+.churros .story{position:absolute;left:120px;top:250px;width:840px;font-size:44px;font-weight:800;line-height:1.15}
+.churros .story p{margin:0 0 26px}
+.churros .this{position:absolute;left:1560px;top:800px;font-size:96px;color:var(--red);transform:rotate(-4deg)}
+.churros .ct{position:absolute;left:120px;top:250px;width:1700px;font-size:58px;font-weight:900;letter-spacing:-.01em;line-height:1.05}
+.churros .vcirc{position:absolute;top:290px;width:640px;height:640px;border-radius:50%;--from:scale(.6);--to:none;transition:opacity .4s, transform .6s var(--ease), left .9s var(--ease)}
+.churros .vcirc b{position:absolute;top:-58px;width:100%;text-align:center;font-size:40px;font-weight:900}
+.churros .va{left:290px;background:rgba(90,47,18,.18);border:5px solid #5a2f12}
+.churros .vb{left:830px;background:rgba(224,166,58,.2);border:5px solid #b07a14}
+.churros.b17 .va{left:230px}
+.churros .kq{position:absolute;left:1500px;top:300px;width:360px;font-size:38px;font-weight:800;line-height:1.1;background:#fff;padding:22px 24px;border-radius:18px;box-shadow:0 6px 20px rgba(0,0,0,.14)}
+.churros .kq small{display:block;font-size:22px;font-weight:600;color:var(--muted);margin-top:12px;line-height:1.2}
+.churros .kq.ia{top:560px;background:#fff3d6}
+.churros.b17 .kq{opacity:.35 !important}
+.churros .vcap{position:absolute;left:1440px;top:880px;font-size:72px;color:var(--red);transform:rotate(-4deg);--from:scale(.6) rotate(-4deg);--to:rotate(-4deg)}
+
+/* ===== v12: "In all seriousness" snap-back to the prime suspect (slide 12, click 3) ===== */
+.s-nice .snap{--from:none;--to:none;position:absolute;inset:0;z-index:20;background:var(--paper);transition:opacity .08s linear !important}
+.s-nice .snap .sq{position:absolute;left:120px;top:480px;width:940px;font-size:46px;font-weight:900;line-height:1.08;letter-spacing:-.01em}
+.s-nice .snap .sq p{margin:0 0 16px}
+.s-nice .snap .sq .fault{font-size:58px;margin-top:34px}
+.s-nice .snap .sq .exam{font-size:38px;font-weight:700}
+/* v12: the evidence folder slams up */
+@keyframes slamUp{0%{opacity:0;transform:scale(2.2) rotate(-6deg)}70%{opacity:1;transform:scale(.97) rotate(1deg)}100%{opacity:1;transform:none}}
+.s-index.active .exh{animation:slamUp .42s cubic-bezier(.2,1.3,.4,1) .05s both}
+.s-index.active .stmt{animation:slamUp .42s cubic-bezier(.2,1.3,.4,1) .15s both}
