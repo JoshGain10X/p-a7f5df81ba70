@@ -1,4 +1,4 @@
-MASON: MY LITTLE BROTHER — best man deck v12 (full speech, 50 slides, 270 clicks incl. 44 zoom clicks; closes on Mason's letter + the toast)
+MASON: MY LITTLE BROTHER — best man deck v13 (full speech, 50 slides, 269 clicks incl. 43 zoom clicks; closes on Mason's letter + the toast)
 
 RUN LOCALLY: double-click index.html (Chrome recommended), press F for fullscreen. Works fully offline.
 LIVE LINK (once published): https://joshgain10x.github.io/p-a7f5df81ba70/   (unlisted, no password)
@@ -31,7 +31,7 @@ sound on the click that reveals them; the rest play muted and loop.
   assets/photos/da-nams-bed.jpg            slide 2        portrait 3:4     SUPPLIED: toddler Mason upside down mid-laugh - "Da nams on the bed" (deliberately upside down)
   assets/photos/drop-ball.jpg              slide 2        landscape 5:4    WA: kids in the garden (childhood) - illustrates "Drop ball in the garden"
   assets/photos/moon-stomp.jpg             slide 2        portrait 3:4     WA: childhood hug, one in a dinosaur costume - illustrates "The skinhead moon stomp"
-  assets/photos/ballet-britain-card.jpg    slide 2        landscape 4:3    SUPPLIED: Ballet Britain logo (the ballet school)
+  assets/photos/ballet-britain-card.jpg    slide 2, 3     landscape 4:3    SUPPLIED: Ballet Britain logo (the ballet school)
   assets/videos/moon-stomp.mp4             slide 2        landscape        The skinhead moon stomp in action (optional)
   assets/photos/water-polo.jpg             slide 3, 26    portrait (card crops to face + ball) SUPPLIED: Mason, water polo (mid-throw)
   assets/photos/tennis-card.jpg            slide 3        portrait (card crops) SUPPLIED: Mason, tennis forehand (cropped from tennis.jpg)
@@ -41,13 +41,12 @@ sound on the click that reveals them; the rest play muted and loop.
   assets/photos/chart-ice-hockey.jpg       slide 3, 26    landscape 4:3    Mason, ice hockey kit
   assets/photos/chart-wwe.jpg              slide 3, 26    landscape 4:3    Mason, WWE wrestler outfit
   assets/photos/surrey-bike.jpg            slide 3, 26    landscape 4:3    SUPPLIED: the Surrey Bike Empire (Florida surrey bike, Mason steering)
-  assets/photos/chart-ballet.jpg           slide 3, 26    portrait (cropped to the shoes) WA: Mason in shorts trying on pointe shoes
   assets/photos/nine-to-five.jpg           slide 3        landscape 16:9   Still: the 9 to 5 performance
-  assets/videos/nine-to-five.mp4           slide 3        landscape 16:9   SUPPLIED: Mason, his sister and Dad sing Dolly Parton's 9 to 5 (trimmed 33.5-57 s, sound) [SOUND]
+  assets/videos/nine-to-five.mp4           slide 3        landscape 16:9   SUPPLIED: Mason, his sister and Dad sing Dolly Parton's 9 to 5 (full clip from 0:00, 57 s, sound) [SOUND]
   assets/photos/voice-trumpets.jpg         slide 4        portrait 9:16    Still: Mason & Immie, voice trumpets
   assets/videos/voice-trumpets.mp4         slide 4        portrait 9:16    WA clip 40: Mason & Immie's voice-trumpet bugle call, the mock memorial (sound, 24 s) [SOUND]
-  assets/photos/heartfelt.jpg              slide 6        portrait 3:4     SUPPLIED: festive family photo (portrait frame) (in place)
-  assets/photos/mugshot.jpg                slide 8        portrait 5:6     Immie mugshot-style photo (straight to camera)
+  assets/photos/heartfelt.jpg              slide 5        portrait 3:4     SUPPLIED: festive family photo (portrait frame) (in place)
+  assets/photos/mugshot.jpg                slide 6, 8, 12 portrait 5:6     Immie mugshot-style photo (straight to camera)
   assets/photos/immie.jpg                  slide 9        portrait 4:5     Immie looking stunning
   assets/photos/crazy-golf.jpg             slide 10       landscape 4:3    Mason at crazy golf (Florida)
   assets/photos/churros.jpg                slide 11       landscape 3:2    Churros with chocolate sauce. Photo: Christ.boogaerts, Wikimedia Commons, CC BY-SA 4.0
@@ -82,6 +81,7 @@ sound on the click that reveals them; the rest play muted and loop.
   assets/videos/high-heels.mp4             slide 24       portrait 9:16    SUPPLIED: Mason in a floral dress and heels, walking up to the house (trimmed 3-15 s, muted)
   assets/photos/dreads-1.jpg               slide 25       portrait 4:5     The dreadlocks look #1
   assets/photos/dreads-2.jpg               slide 25       portrait 4:5     The dreadlocks look #2
+  assets/photos/chart-ballet.jpg           slide 26       portrait (cropped to the shoes) WA: Mason in shorts trying on pointe shoes
   assets/photos/costume-detective.jpg      slide 27       portrait 9:16    WA: detective costume (deerstalker, pipe, moustache)
   assets/photos/costume-horse.jpg          slide 27       portrait 3:4     WA: inflatable horse costume
   assets/photos/costume-beard.jpg          slide 27       portrait 9:16    WA: wig and beard
@@ -137,7 +137,7 @@ deck-src/script.py. After editing it run:
   Photos with class "opt" (e.g. lipstick-2.jpg) are hidden when the file is missing.
 
 
-9 TO 5 VIDEO: now on the careers chart (slide 3, click 9): full-screen clip with sound, click 10 back to the graph,
+9 TO 5 VIDEO: now on the careers chart (slide 3, click 9): full-screen clip with sound (v13: the whole clip from 0:00, 57 s), click 10 back to the graph,
   click 11 the plummet to ballet. (WhatsApp clip 40 is Mason & Immie's voice-trumpet bugle call: slide 4, the mock memorial.)
 
 CLOSING SLIDE (50) ORDER
@@ -191,3 +191,18 @@ v12 NOTES
   Family photo: assets/photos/family-seriousness.jpg, cropped to the people (original kept outside the deck in
   incoming/family-seriousness-original.jpg), 1600x1200, ~290 KB.
   Exhibit letters closed up after A (old D-N are now B-L; Exhibit T unchanged).
+
+v13 NOTES
+  9 to 5 clip (slide 3, click 9) now plays the whole original from 0:00 to the end (57 s), sound on, re-encoded
+  H.264/AAC with faststart (~7.5 MB). The old 33.5-57 s trim is kept in incoming/old-trims/.
+  Careers chart ballet point now shows the Ballet Britain logo (ballet-britain-card.jpg) and does not zoom
+  (data-nozoom). The pointe-shoes photo stays on the twist slide (26) and the Santa exhibit (17).
+  OPENING ORDER: 4 memorial -> 5 title "Mason: My Little Brother… What Went Wrong?" ("So I opened an investigation.")
+  -> 6 PRIME SUSPECT: IMMIE (lineup, mugshot slot assets/photos/mugshot.jpg, placard "IMMIE · SUSPECT No. 1")
+  -> 7 admin -> 8 THE PRIME SUSPECT: A PROFILE -> 9 character reference -> 10 Florida -> 11 churros
+  -> 12 In all seriousness + snap-back to the same Immie lineup -> 13 evidence folder.
+  Immie (not Ballet Britain) is the prime suspect again. Ballet Britain stays as the ballet school: slide 2 card,
+  the chart's ballet point, the memorial ("Survived by: one ballet school. Ballet Britain.") and the verdict.
+  Immie-section headers now read THE PRIME SUSPECT (were PERSON OF INTEREST). Exhibit letters restart at A in the
+  evidence (TikToks = Exhibit A ... dreadlocks = Exhibit K; Exhibit T unchanged).
+  The mugshot slot is still a grey placeholder: add a real photo of Immie as assets/photos/mugshot.jpg (portrait ~4:5).
