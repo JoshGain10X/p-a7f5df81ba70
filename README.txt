@@ -1,4 +1,4 @@
-MASON: MY LITTLE BROTHER — best man deck v9 (full speech, 51 slides, 204 clicks; closes on Mason's letter + the toast)
+MASON: MY LITTLE BROTHER — best man deck v10 (full speech, 51 slides, 206 clicks; closes on Mason's letter + the toast)
 
 RUN LOCALLY: double-click index.html (Chrome recommended), press F for fullscreen. Works fully offline.
 LIVE LINK (once published): https://joshgain10x.github.io/p-a7f5df81ba70/   (unlisted, no password)
@@ -30,36 +30,36 @@ sound on the click that reveals them; the rest play muted and loop.
   assets/photos/da-nams-bed.jpg            slide 2        portrait 3:4     SUPPLIED: toddler Mason upside down mid-laugh - "Da nams on the bed" (deliberately upside down)
   assets/photos/drop-ball.jpg              slide 2        landscape 5:4    WA: kids in the garden (childhood) - illustrates "Drop ball in the garden"
   assets/photos/moon-stomp.jpg             slide 2        portrait 3:4     WA: childhood hug, one in a dinosaur costume - illustrates "The skinhead moon stomp"
-  assets/photos/ballet-school.jpg          slide 2        landscape 5:4    The ballet school
+  assets/photos/ballet-britain-card.jpg    slide 2        landscape 4:3    SUPPLIED: Ballet Britain logo (the ballet school)
   assets/videos/moon-stomp.mp4             slide 2        landscape        The skinhead moon stomp in action (optional)
-  assets/photos/santa-delivered.jpg        slide 3        portrait 3:4     SUPPLIED: little Mason, eyes shut, beaming, holding a boxed Charmander (Santa delivered)
-  assets/photos/dear-santa.jpg             slide 3        portrait 3:4     SUPPLIED: Mason's letter to Santa (WA photo 03)
-  assets/photos/water-polo.jpg             slide 4, 34    portrait (card crops to face + ball) SUPPLIED: Mason, water polo (mid-throw)
-  assets/photos/tennis-card.jpg            slide 4        portrait (card crops) SUPPLIED: Mason, tennis forehand (cropped from tennis.jpg)
-  assets/photos/chart-astronaut.jpg        slide 4, 34    landscape 4:3    Little Mason, astronaut (costume)
-  assets/photos/race-car.jpg               slide 4, 34    portrait 3:4     SUPPLIED: toddler Mason at the wheel of a toy car (race car driver)
-  assets/photos/chart-ice-hockey.jpg       slide 4, 34    landscape 4:3    Mason, ice hockey kit
-  assets/photos/chart-wwe.jpg              slide 4, 34    landscape 4:3    Mason, WWE wrestler outfit
-  assets/photos/surrey-bike.jpg            slide 4, 34    landscape 4:3    SUPPLIED: the Surrey Bike Empire (Florida surrey bike, Mason steering)
-  assets/photos/chart-ballet.jpg           slide 4, 34    portrait (cropped to the shoes) WA: Mason in shorts trying on pointe shoes
-  assets/photos/voice-trumpets.jpg         slide 5        portrait 9:16    Still: Mason & Immie, voice trumpets
-  assets/videos/voice-trumpets.mp4         slide 5        portrait 9:16    WA clip 40: Mason & Immie's voice-trumpet bugle call, the mock memorial (sound, 24 s) [SOUND]
-  assets/photos/heartfelt.jpg              slide 6        portrait 3:4     SUPPLIED: festive family photo (portrait frame) (in place)
-  assets/photos/mugshot.jpg                slide 8        portrait 5:6     Immie mugshot-style photo (straight to camera)
-  assets/photos/immie.jpg                  slide 9        portrait 4:5     Immie looking stunning
-  assets/photos/crazy-golf.jpg             slide 10       landscape 4:3    Mason at crazy golf (Florida)
-  assets/photos/immie-nice.jpg             slide 12       landscape 4:3    A lovely photo of Immie (dancing, or at the school)
-  assets/photos/immie-suspect.jpg          slide 13       portrait 4:5     Immie, for the PRIME SUSPECT slam
-  assets/photos/tiktok-early.jpg           slide 23       portrait 9:16    Still: early TikTok, Mason in the back row
-  assets/photos/tiktok-mid.jpg             slide 23       portrait 9:16    Still: Mason in the 80s aerobics leotard
-  assets/photos/tiktok-now.jpg             slide 23       portrait 9:16    Still: Mason & Immie sunglasses routine
-  assets/videos/tiktok-early.mp4           slide 23       portrait 9:16    WA clip 34: TikTok, Mason dancing in the back row (muted)
-  assets/videos/tiktok-mid.mp4             slide 23       portrait 9:16    WA clip 36: Mason in a full 80s aerobics leotard (muted, editor UI cropped)
-  assets/videos/tiktok-now.mp4             slide 23       portrait 9:16    WA clip 41: Mason & Immie, the sunglasses routine
-  assets/photos/age4-chair.jpg             slide 24       landscape 4:3    Mason aged 4, white briefs, on a chair, singing
-  assets/videos/age4-song.mp4              slide 24       landscape 4:3    Mason aged 4 singing "dan nam dan nam..." (optional; photo used if missing) [SOUND]
-  assets/photos/choc-advert.jpg            slide 25       landscape 16:9   Still from the early-2000s chocolate bar advert
-  assets/videos/choc-advert.mp4            slide 25       landscape 16:9   The early-2000s chocolate bar advert the song came from [SOUND]
+  assets/photos/water-polo.jpg             slide 3, 34    portrait (card crops to face + ball) SUPPLIED: Mason, water polo (mid-throw)
+  assets/photos/tennis-card.jpg            slide 3        portrait (card crops) SUPPLIED: Mason, tennis forehand (cropped from tennis.jpg)
+  assets/photos/santa-delivered.jpg        slide 3, 34    portrait 3:4     SUPPLIED: little Mason in a Buzz Lightyear space-ranger top (astronaut)
+  assets/photos/footballer-card.jpg        slide 3, 34    portrait ~4:5    SUPPLIED: three little ones in claret-and-blue kits (footballer; phone icon + top bars removed)
+  assets/photos/race-car.jpg               slide 3, 34    portrait 3:4     SUPPLIED: toddler Mason at the wheel of a toy car (race car driver)
+  assets/photos/chart-ice-hockey.jpg       slide 3, 34    landscape 4:3    Mason, ice hockey kit
+  assets/photos/chart-wwe.jpg              slide 3, 34    landscape 4:3    Mason, WWE wrestler outfit
+  assets/photos/surrey-bike.jpg            slide 3, 34    landscape 4:3    SUPPLIED: the Surrey Bike Empire (Florida surrey bike, Mason steering)
+  assets/photos/chart-ballet.jpg           slide 3, 34    portrait (cropped to the shoes) WA: Mason in shorts trying on pointe shoes
+  assets/photos/voice-trumpets.jpg         slide 4        portrait 9:16    Still: Mason & Immie, voice trumpets
+  assets/videos/voice-trumpets.mp4         slide 4        portrait 9:16    WA clip 40: Mason & Immie's voice-trumpet bugle call, the mock memorial (sound, 24 s) [SOUND]
+  assets/photos/heartfelt.jpg              slide 5        portrait 3:4     SUPPLIED: festive family photo (portrait frame) (in place)
+  assets/photos/mugshot.jpg                slide 7        portrait 5:6     Immie mugshot-style photo (straight to camera)
+  assets/photos/immie.jpg                  slide 8        portrait 4:5     Immie looking stunning
+  assets/photos/crazy-golf.jpg             slide 9        landscape 4:3    Mason at crazy golf (Florida)
+  assets/photos/immie-nice.jpg             slide 11       landscape 4:3    A lovely photo of Immie (dancing, or at the school)
+  assets/photos/tiktok-early.jpg           slide 22       portrait 9:16    Still: early TikTok, Mason in the back row
+  assets/photos/tiktok-mid.jpg             slide 22       portrait 9:16    Still: Mason in the 80s aerobics leotard
+  assets/photos/tiktok-now.jpg             slide 22       portrait 9:16    Still: Mason & Immie sunglasses routine
+  assets/videos/tiktok-early.mp4           slide 22       portrait 9:16    WA clip 34: TikTok, Mason dancing in the back row (muted)
+  assets/videos/tiktok-mid.mp4             slide 22       portrait 9:16    WA clip 36: Mason in a full 80s aerobics leotard (muted, editor UI cropped)
+  assets/videos/tiktok-now.mp4             slide 22       portrait 9:16    WA clip 41: Mason & Immie, the sunglasses routine
+  assets/photos/age4-chair.jpg             slide 23       landscape 4:3    Mason aged 4, white briefs, on a chair, singing
+  assets/videos/age4-song.mp4              slide 23       landscape 4:3    Mason aged 4 singing "dan nam dan nam..." (optional; photo used if missing) [SOUND]
+  assets/photos/choc-advert.jpg            slide 24       landscape 16:9   Still from the early-2000s chocolate bar advert
+  assets/videos/choc-advert.mp4            slide 24       landscape 16:9   The early-2000s chocolate bar advert the song came from [SOUND]
+  assets/photos/chart-ballet.jpg           slide 25       portrait 5:7     WA: Mason in shorts trying on pointe shoes (full frame, Santa payoff)
+  assets/photos/dear-santa.jpg             slide 25       portrait 3:4     SUPPLIED: Mason's letter to Santa (WA photo 03)
   assets/photos/show-costume-1.jpg         slide 26       portrait 4:5     Annual show costume #1
   assets/photos/show-costume-2.jpg         slide 26       portrait 4:5     Annual show costume #2
   assets/photos/show-costume-3.jpg         slide 26       portrait 4:5     Annual show costume #3
@@ -85,7 +85,7 @@ sound on the click that reveals them; the rest play muted and loop.
   assets/photos/nine-to-five.jpg           slide 37       landscape 16:9   Still: the 9 to 5 performance
   assets/videos/nine-to-five.mp4           slide 37       landscape 16:9   SUPPLIED: Mason, his sister and Dad sing Dolly Parton's 9 to 5 (trimmed 33.5-57 s, sound) [SOUND]
   assets/photos/verdict-stage.jpg          slide 39       landscape 4:3    Mason on stage
-  assets/photos/verdict-school.jpg         slide 39       landscape 4:3    Mason & Immie at their ballet school
+  assets/photos/ballet-britain-card.jpg    slide 39       landscape 4:3    SUPPLIED: Ballet Britain logo (swap for a photo of Mason & Immie at Ballet Britain if you have one)
   assets/photos/verdict-partner.jpg        slide 39       landscape 4:3    Mason & Immie together
   assets/photos/google-criteria.png        slide 42       landscape ~16:9  Screenshot: Google results for "most powerful man in ballet" (the criteria)
   assets/photos/solo-choreographing.jpg    slide 47       portrait 9:16    Still: Mason choreographing a solo in the kitchen
@@ -148,4 +148,11 @@ CLOSING SLIDE (51) ORDER
 SLIDE 50 CALLBACK ("IN MEMORIAM · A RESPONSE")
   Calls back to the slide 5 memorial. Clicks: He's heard about it -> And he'd like to respond ->
   Waterloo voice-trumpet clip (sound) -> "Not gone. Not forgotten. Just… rehearsing." -> Waterloo lyric bridge to Immie.
+
+v10 NOTES
+  Ballet Britain (Mason & Immie's ballet school) is now the PRIME SUSPECT (slide 12 case-file lineup).
+  Immie is Exhibit A as a "person of interest" (slide 7) and the co-owner who gives the witness statements.
+  Logo files: assets/photos/ballet-britain-navy.png (light slides), ballet-britain-cream.png (dark slides),
+  ballet-britain-card.jpg (photo slots: slide 2 memory card, slide 39 verdict).
+  Letter to Santa moved from the opening to slide 25 (supplementary exhibit, pre-Immie evidence).
 
