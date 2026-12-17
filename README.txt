@@ -293,3 +293,6 @@ v22 NOTES
   Slide 9 (character reference): the on-screen clean-pants quote is removed (now 4 clicks). The line "Mason wouldn't
   have any clean pants if it wasn't for you." is spoken only, in the script, notes and cue sheet (slide 9, click 3).
   Slide 9's photo (assets/photos/immie.jpg) is still a grey placeholder.
+  Slide 12 (In all seriousness): Josh's line added to the talk track only (not on the slide), in place of the old
+  optional personal-line placeholder: "You are crazy… but just the right level of crazy to fit right in."
+
