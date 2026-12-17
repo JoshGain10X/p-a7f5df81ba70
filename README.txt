@@ -1,4 +1,4 @@
-MASON: MY LITTLE BROTHER — best man deck v24 (full speech, 50 slides, 279 clicks incl. 43 zoom clicks; closes on Mason's letter + the toast)
+MASON: MY LITTLE BROTHER — best man deck v25 (full speech, 50 slides, 286 clicks incl. 44 zoom clicks; closes on Mason's letter + the toast)
 
 RUN LOCALLY: double-click index.html (Chrome recommended), press F for fullscreen. Works fully offline.
 LIVE LINK (once published): https://joshgain10x.github.io/p-a7f5df81ba70/   (unlisted, no password)
@@ -52,16 +52,14 @@ sound on the click that reveals them; the rest play muted and loop.
   assets/photos/churros-plain.jpg          slide 11       landscape 3:2    Plain sugared churros, no sauce. Photo: Mark Mitchell, Wikimedia Commons, CC BY 2.0
   assets/photos/family-seriousness.jpg     slide 12       landscape 4:3    SUPPLIED: family photo in the cafe mirror (cropped to the people)
   assets/photos/dear-santa.jpg             slide 14       portrait 3:4     SUPPLIED: Mason's letter to Santa (WA photo 03)
-  assets/photos/jack-frost.jpg             slide 18       portrait 3:4     SUPPLIED: Jack Frost - silver zigzag costume, crown and wand (in place)
+  assets/photos/jack-frost.jpg             slide 17       portrait 3:4     SUPPLIED: Jack Frost - silver zigzag costume, crown and wand (in place)
   assets/photos/tiktok-early.jpg           slide 15       portrait 9:16    Still: early TikTok, Mason in the back row
   assets/photos/tiktok-mid.jpg             slide 15       portrait 9:16    Still: Mason in the 80s aerobics leotard
   assets/photos/tiktok-now.jpg             slide 15       portrait 9:16    Still: Mason & Immie sunglasses routine
   assets/videos/tiktok-early.mp4           slide 15       portrait 9:16    WA clip 34: TikTok, Mason dancing in the back row (sound on while zoomed) [SOUND]
   assets/videos/tiktok-mid.mp4             slide 15       portrait 9:16    WA clip 36: Mason in a full 80s aerobics leotard (sound on while zoomed, editor UI cropped) [SOUND]
   assets/videos/tiktok-now.mp4             slide 15       portrait 9:16    WA clip 41: Mason & Immie, the sunglasses routine (sound on while zoomed) [SOUND]
-  assets/photos/age4-chair.jpg             slide 17       landscape 4:3    Mason aged 4, white briefs, on a chair, singing
-  assets/videos/age4-song.mp4              slide 17       landscape 4:3    Mason aged 4 singing "dan nam dan nam..." (optional; photo used if missing) [SOUND]
-  assets/audio/nanny-glor.m4a              slide 17       audio            Nanny Glor voice note, the dan nam song from memory (12 s; plays once on its click, sound on) [SUPPLIED]
+  assets/audio/nanny-glor.m4a              slide          audio            Nanny Glor voice note, the dan nam song from memory (12 s; plays once on its click, sound on) [SUPPLIED]
   assets/photos/oxford-gown.jpg            slide 19       portrait 3:4     SUPPLIED: Mason in full academic gown between ivy walls (robes get zoomed) (in place)
   assets/photos/oxford-dinner.jpg          slide 19       portrait 3:4     SUPPLIED: formal dinner in the college dining hall (Hogwarts vibes) (in place)
   assets/photos/oxford-arrival.jpg         slide 19       portrait 3:4     SUPPLIED: Mason and Mum on the lawn, arriving at Oxford (in place)
@@ -108,6 +106,7 @@ sound on the click that reveals them; the rest play muted and loop.
   assets/photos/show-costume-3.jpg         slide          portrait 4:5     Annual show costume #3
   assets/photos/chart-ballet.jpg           slide          portrait 5:7     WA: Mason in shorts trying on pointe shoes (full frame, Santa payoff)
   assets/videos/choc-advert.mp4            slide          landscape 16:9   The early-2000s chocolate bar advert the song came from [SOUND]
+  assets/videos/dan-nam-reconstruction.mp4 slide 18       landscape 4:3    SUPPLIED: Cartoon crime-reconstruction clip synced to Nanny Glor audio (12 s, sound on while zoomed) [SOUND]
   (Slide 34 "A pattern emerges" reuses the six chart-*.jpg photos from slide 4.)
   (Radar chart values/criteria on slide 45 are placeholders: edit CHARTS at the top of assets/js/deck.js.)
 
@@ -326,3 +325,14 @@ v24 NOTES
   Slide 15 (THE TIKTOKS): real stereo AAC audio restored from the three original WhatsApp clips for tiktok-early.mp4,
   tiktok-now.mp4 and tiktok-mid.mp4. Sound plays automatically while each clip is zoomed and mutes cleanly the instant
   it settles or when moving on, so audio never overlaps.
+
+v25 NOTES
+  Slides 17 and 18 swapped so Section 1 (Mason the Performer) ends on The Original Performance (slide 18) and flows
+  directly into Section 2 (Mason the Scholar, slide 19). Slide 17 is now Jack Frost.
+  Slide 18 (THE ORIGINAL PERFORMANCE, 10 clicks + 1 zoom): missing video evidence + family theories (Josh: chocolate,
+  Dad: cereal, Lily: soap) -> 5 corroborated details (conservatory, standing on a chair, wiggling his hips, swinging
+  his arm, most importantly in his white pants) -> cover-up conspiracy (Shazam: 0, AI search: 0, Nanny Glor audio,
+  "but that is for another day") -> "we pulled together a recreation" (spoken joke about registers and negotiating to
+  a crime-reconstruction cartoon) -> cartoon crime-reconstruction video (assets/videos/dan-nam-reconstruction.mp4,
+  synced to Nanny Glor's 12 s audio, zooms near full screen with sound on, mutes cleanly on settle) -> first doubts
+  about Immie -> NEXT: SECTION 2: MASON THE SCHOLAR.

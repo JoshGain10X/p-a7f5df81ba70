@@ -628,3 +628,32 @@
 .s-santa .santa-open .sq1{font-size:74px;font-weight:900;line-height:1.08;letter-spacing:-.02em}
 .s-santa .santa-open .sq2{font-size:60px;font-weight:900;line-height:1.12;letter-spacing:-.015em;margin-top:54px;color:var(--ink)}
 .s-santa .santa-open .sq2 span{display:block;color:var(--red);margin-top:12px}
+
+/* v25: slide 18 Original Performance (missing evidence, 5 details, cover-up, cartoon reconstruction) */
+.s-age4 .a4-miss{position:absolute;left:120px;top:250px;width:800px;transition:opacity .3s}
+.s-age4 .a4-miss.off,.s-age4 .a4-det.off,.s-age4 .a4-cov.off,.s-age4 .a4-good.off{opacity:0;pointer-events:none}
+.s-age4 .a4-badge{display:inline-block;font-family:'Special Elite',monospace;font-size:26px;letter-spacing:.12em;color:#fff;background:var(--red);padding:10px 18px;border-radius:6px;margin-bottom:24px}
+.s-age4 .a4-h{font-size:58px;font-weight:900;line-height:1.08;letter-spacing:-.015em}
+.s-age4 .a4-h span{color:var(--red)}
+.s-age4 .a4-th{margin-top:44px;background:#fff;border-left:8px solid var(--ink);padding:24px 30px;border-radius:0 14px 14px 0;box-shadow:0 8px 24px rgba(0,0,0,.09);font-size:34px;line-height:1.45;font-weight:700}
+.s-age4 .a4-th .k,.s-age4 .a4-det .k,.s-age4 .a4-cov .k,.s-age4 .a4-good .k{font-family:'Special Elite',monospace;font-size:26px;letter-spacing:.12em;color:var(--red);margin-bottom:14px}
+.s-age4 .a4-det{position:absolute;left:990px;top:250px;width:810px;transition:opacity .3s}
+.s-age4 .a4-det .d{display:flex;align-items:center;gap:18px;font-size:40px;font-weight:800;line-height:1.15;padding:14px 0;border-bottom:2px dashed rgba(0,0,0,.15)}
+.s-age4 .a4-det .d b{width:46px;height:46px;border-radius:50%;background:var(--ink);color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:26px;flex:none}
+.s-age4 .a4-det .d.d5{border-bottom:0;margin-top:6px}
+.s-age4 .a4-det .d.d5 b{background:var(--red)}
+.s-age4 .a4-det .d.d5 span{color:var(--red);font-weight:900}
+.s-age4 .a4-cov{position:absolute;left:120px;top:250px;width:960px;transition:opacity .3s}
+.s-age4 .a4-z{font-size:46px;font-weight:900;margin-bottom:18px}.s-age4 .a4-z b{color:var(--red)}
+.s-age4 .a4-cov p{font-size:38px;font-weight:700;line-height:1.25;margin:0 0 22px}
+.s-age4 .a4-cov .a4-sin{color:var(--muted);font-size:34px}
+.s-age4 .a4-day{font-size:44px;font-weight:900;line-height:1.15;margin-top:26px}
+.s-age4 .a4-day span{display:block;color:var(--red);margin-top:8px}
+.s-age4 .a4-good{position:absolute;left:1140px;top:250px;width:660px;background:#fff;padding:34px 36px;border-radius:18px;box-shadow:0 10px 28px rgba(0,0,0,.11);border-top:8px solid var(--red);transition:opacity .3s}
+.s-age4 .a4-good p{font-size:42px;font-weight:900;line-height:1.15;margin:0}
+.s-age4 .a4-good span{display:block;color:var(--red);margin-top:16px}
+.s-age4 .a4-close{position:absolute;left:1080px;top:290px;width:720px}
+.s-age4 .a4-close p{font-size:48px;font-weight:900;line-height:1.14;margin:0 0 32px}
+.s-age4 .a4-close p span{color:var(--red)}
+.s-age4 .a4-close p.muted{font-size:38px;font-weight:700}
+.s-age4 .a4-next{display:inline-block;margin-top:14px;font-family:'Special Elite',monospace;font-size:28px;letter-spacing:.08em;color:#fff;background:var(--red);padding:14px 22px;border-radius:8px}

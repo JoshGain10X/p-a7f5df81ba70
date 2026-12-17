@@ -40,12 +40,12 @@ const PHOTOS = {
   tiktokEarly:    'assets/photos/tiktok-early.jpg',            // slide 15 - Still: early TikTok, Mason in the back row (portrait 9:16)
   tiktokMid:      'assets/photos/tiktok-mid.jpg',              // slide 15 - Still: Mason in the 80s aerobics leotard (portrait 9:16)
   tiktokNow:      'assets/photos/tiktok-now.jpg',              // slide 15 - Still: Mason & Immie sunglasses routine (portrait 9:16)
-  age4Chair:      'assets/photos/age4-chair.jpg',              // slide 17 - Mason aged 4, white briefs, on a chair, singing (landscape 4:3)
+  age4Chair:      'assets/photos/age4-chair.jpg',              // slide  - Mason aged 4, white briefs, on a chair, singing (landscape 4:3)
   chocAdvert:     'assets/photos/choc-advert.jpg',             // slide  - Still from the early-2000s chocolate bar advert (landscape 16:9)
   showCostume1:   'assets/photos/show-costume-1.jpg',          // slide  - Annual show costume #1 (portrait 4:5)
   showCostume2:   'assets/photos/show-costume-2.jpg',          // slide  - Annual show costume #2 (portrait 4:5)
   showCostume3:   'assets/photos/show-costume-3.jpg',          // slide  - Annual show costume #3 (portrait 4:5)
-  jackFrost:      'assets/photos/jack-frost.jpg',              // slide 18 - SUPPLIED: Jack Frost - silver zigzag costume, crown and wand (in place) (portrait 3:4)
+  jackFrost:      'assets/photos/jack-frost.jpg',              // slide 17 - SUPPLIED: Jack Frost - silver zigzag costume, crown and wand (in place) (portrait 3:4)
   cricket:        'assets/photos/cricket.jpg',                 // slide 21 - Mason in full cricket whites (landscape 4:3)
   cricketTour:    'assets/photos/cricket-australia.jpg',       // slide 21 - Cricket tour of Australia (landscape 4:3)
   oxfordGown:     'assets/photos/oxford-gown.jpg',             // slide 19 - SUPPLIED: Mason in full academic gown between ivy walls (robes get zoomed) (in place) (portrait 3:4)
@@ -85,7 +85,7 @@ const VIDEOS = {
   tiktokNow:      { src: 'assets/videos/tiktok-now.mp4', sound: true }, // slide 15 - WA clip 41: Mason & Immie, the sunglasses routine (sound on while zoomed) (portrait 9:16)
   voiceTrumpets:  { src: 'assets/videos/voice-trumpets.mp4', sound: true, loop: false }, // slide 4 - WA clip 40: Mason & Immie's voice-trumpet bugle call, the mock memorial (sound, 24 s) (portrait 9:16)
   hyroxSled:      'assets/videos/hyrox-sled.mp4',              // slide 27 - WA clip 18: Mason on the Hyrox sled pull (portrait 9:16)
-  age4Song:       { src: 'assets/videos/age4-song.mp4', sound: true, loop: false }, // slide 17 - Mason aged 4 singing "dan nam dan nam..." (optional; photo used if missing) (landscape 4:3)
+  danNamRecon:    { src: 'assets/videos/dan-nam-reconstruction.mp4', sound: true, loop: false }, // slide 18 - SUPPLIED: Cartoon crime-reconstruction clip synced to Nanny Glor audio (12 s, sound on while zoomed) (landscape 4:3)
   chocAdvert:     { src: 'assets/videos/choc-advert.mp4', sound: true, loop: false }, // slide  - The early-2000s chocolate bar advert the song came from (landscape 16:9)
   hyroxDress:     { src: 'assets/videos/hyrox-dress.mp4', sound: true, loop: false }, // slide 28 - LOCKED: Mason Hyrox dress clip with song (supplied, already in place) (portrait 384x736)
   nineToFive:     { src: 'assets/videos/nine-to-five.mp4', sound: true, loop: false }, // slide 3 - SUPPLIED: Mason, Lily and Dad sing Dolly Parton's 9 to 5 (full clip from 0:00, 57 s, sound) (landscape 16:9)
@@ -99,7 +99,7 @@ const VIDEOS = {
 };
 
 const AUDIO = {
-  nannyGlor:      { src: 'assets/audio/nanny-glor.m4a', loop: false }, // slide 17 - Nanny Glor voice note, the dan nam song from memory (12 s; plays once on its click, sound on)
+  nannyGlor:      { src: 'assets/audio/nanny-glor.m4a', loop: false }, // slide  - Nanny Glor voice note, the dan nam song from memory (12 s; plays once on its click, sound on)
   walkUp:         { src: 'assets/audio/walk-up.m4a', loop: true }, // slide 47 - Walk-up song: "6 In the Morning" (the Hyrox Instagram song). Starts on the confetti click, loops, fades out on leaving
 };
 
@@ -127,7 +127,7 @@ const CHARTS = {
   const buildsOf = (i) => parseInt(slides[i].dataset.builds || '0', 10);
   const cuesOf = (i) => (slides[i].dataset.cues || '').split('|').filter(Boolean);
   // v15: ASSET_V cache-busts every media URL so a phone never pairs a new page with old cached files
-  const ASSET_V = '24';
+  const ASSET_V = '25';
   const entry = (v) => {
     if (v == null) return null;
     const o = Object.assign({}, typeof v === 'string' ? { src: v } : v);
