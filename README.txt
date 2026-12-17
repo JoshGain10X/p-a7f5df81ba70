@@ -1,4 +1,4 @@
-MASON: MY LITTLE BROTHER — best man deck v16 (full speech, 50 slides, 277 clicks incl. 39 zoom clicks; closes on Mason's letter + the toast)
+MASON: MY LITTLE BROTHER — best man deck v17 (full speech, 50 slides, 278 clicks incl. 39 zoom clicks; closes on Mason's letter + the toast)
 
 RUN LOCALLY: double-click index.html (Chrome recommended), press F for fullscreen. Works fully offline.
 LIVE LINK (once published): https://joshgain10x.github.io/p-a7f5df81ba70/   (unlisted, no password)
@@ -248,3 +248,9 @@ v16 NOTES
   on its reveal on slide 6 and on arrival at slide 8; the slide 12 snap-back stays a quick non-zoom callback.
   Admin slide: 'Tell the bridal party they look stunning'; parents line now thanks the Ash and Gain parents
   (hosting, support, organising, and raising the bride and groom into two genuinely great people).
+
+v17 NOTES
+  Slide 9 character reference now uses Josh's four points (5 clicks): Life of the party, and always brings a smile
+  to everyone's face / Never takes herself too seriously / Looks after Mason + (own click) the clean-pants quote /
+  Most importantly... makes Mason really happy (red, larger: the warm final beat). The old Stunning / Kind /
+  Brilliant dancer / Co-owner of Ballet Britain points are gone. Slide 9 photo is still a placeholder.

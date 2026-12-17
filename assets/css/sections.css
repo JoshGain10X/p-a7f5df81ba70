@@ -598,3 +598,11 @@
 .s-suspect .bb-lineup{overflow:visible}   /* v16: lets the suspect photo itself zoom */
 .s6 .lineup{overflow:visible}   /* v16: profile photo zooms on its own */
 .photo.zoomed{z-index:30 !important}   /* v16: a zoomed photo sits above its own captions/placards */
+
+/* v17: character reference, Josh wording (5 builds) */
+.charref.cr17{top:250px;width:1000px}
+.charref.cr17 .it{font-size:54px;line-height:1.08;margin:0 0 26px}
+.charref.cr17 .it::before{width:24px;height:24px;transform:translateY(-4px)}
+.charref.cr17 .cr-q{display:block;margin-top:12px;font-family:'Caveat',cursive;font-weight:700;font-size:58px;line-height:1.05;color:var(--red);letter-spacing:0;transform:rotate(-1.5deg);transform-origin:0 50%}
+.charref.cr17 .cr-last{font-size:66px;color:var(--red);margin-top:34px}
+.charref.cr17 .cr-last small{display:block;font-size:38px;font-weight:700;color:var(--ink);margin-bottom:6px}
