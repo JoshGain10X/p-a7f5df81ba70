@@ -1,4 +1,4 @@
-MASON: MY LITTLE BROTHER — best man deck v14 (full speech, 50 slides, 275 clicks incl. 37 zoom clicks; closes on Mason's letter + the toast)
+MASON: MY LITTLE BROTHER — best man deck v15 (full speech, 50 slides, 275 clicks incl. 37 zoom clicks; closes on Mason's letter + the toast)
 
 RUN LOCALLY: double-click index.html (Chrome recommended), press F for fullscreen. Works fully offline.
 LIVE LINK (once published): https://joshgain10x.github.io/p-a7f5df81ba70/   (unlisted, no password)
@@ -61,7 +61,7 @@ sound on the click that reveals them; the rest play muted and loop.
   assets/videos/tiktok-now.mp4             slide 16       portrait 9:16    WA clip 41: Mason & Immie, the sunglasses routine
   assets/photos/age4-chair.jpg             slide 18       landscape 4:3    Mason aged 4, white briefs, on a chair, singing
   assets/videos/age4-song.mp4              slide 18       landscape 4:3    Mason aged 4 singing "dan nam dan nam..." (optional; photo used if missing) [SOUND]
-  assets/audio/nanny-glor.m4a              slide 18       audio            PENDING: voice note of Nanny Glor singing the dan nam song from memory (plays once on its click, sound on)
+  assets/audio/nanny-glor.m4a              slide 18       audio            Nanny Glor voice note, the dan nam song from memory (12 s; plays once on its click, sound on) [SUPPLIED]
   assets/photos/oxford-gown.jpg            slide 19       portrait 3:4     SUPPLIED: Mason in full academic gown between ivy walls (robes get zoomed) (in place)
   assets/photos/oxford-dinner.jpg          slide 19       portrait 3:4     SUPPLIED: formal dinner in the college dining hall (Hogwarts vibes) (in place)
   assets/photos/oxford-arrival.jpg         slide 19       portrait 3:4     SUPPLIED: Mason and Mum on the lawn, arriving at Oxford (in place)
@@ -79,6 +79,7 @@ sound on the click that reveals them; the rest play muted and loop.
   assets/photos/dreads-2.jpg               slide 26       portrait 4:5     The dreadlocks look #2
   assets/photos/hyrox-sled.jpg             slide 27       portrait 9:16    Still: Mason on the Hyrox sled pull
   assets/videos/hyrox-sled.mp4             slide 27       portrait 9:16    WA clip 18: Mason on the Hyrox sled pull
+  assets/photos/hyrox-dress.jpg            slide 28       portrait 9:16    Still: first frame of the Hyrox dress clip (shows until the clip plays)
   assets/videos/hyrox-dress.mp4            slide 28       portrait 384x736 LOCKED: Mason Hyrox dress clip with song (supplied, already in place) [SOUND]
   assets/photos/jg-jumper.jpg              slide 29       portrait 3:4     SUPPLIED: Mason in Josh's school quarter-zip, initials J.G. (in place)
   assets/photos/verdict-stage.jpg          slide 38       landscape 4:3    Mason on stage
@@ -217,7 +218,7 @@ v14 NOTES — THE EVIDENCE as four lines of enquiry (slides 13-29)
      -> 17 THE SUSPECT RESPONDS: iMessage-style mock-up (not a real screenshot) of Josh's question + Immie's
      verbatim reply in three grey bubbles -> 18 The original performance (aged four, chair, "dan nam…")
      + RECOVERED AUDIO card: Nanny Glor voice note, plays on click 3 with sound
-     (assets/audio/nanny-glor.m4a, NOT YET SUPPLIED; the card shows, the click is silent until the file is added)
+     (assets/audio/nanny-glor.m4a, supplied in v15, 12 s)
      -> "The performance did start earlier."
   3  MASON THE SCHOLAR: 19 "Did pretty well in the IB." [IB SCORE / DETAIL] -> Oxford robes / Hogwarts.
   4  MASON THE SPORTSMAN: 20 Ice hockey -> 21 Cricket (facts + chart "Time spent batting vs time spent explaining
@@ -228,3 +229,13 @@ v14 NOTES — THE EVIDENCE as four lines of enquiry (slides 13-29)
   30-36 witness statements (7; the old "When did you realise he was a showman?" is gone: the text exchange answers it).
   Cut: the "source material" advert, the annual-show placeholders, the "Be careful what you wish for" slam,
   witness Q2, exhibit letters (Exhibit T kept). The old twist slide became the payoff.
+
+v15 NOTES — photo loading fix (no content changes)
+  Problem: on an iPhone, photos went grey (on a fresh link such as ?v=14b, all of them). The deck fired every photo
+  and clip request at once when the page opened and, if a photo request failed even once, gave up on it for good
+  and showed the grey placeholder. Nothing was missing from the website itself: every supplied file was online.
+  Fix: photos now load through a queue (nearest slides first, 4 at a time), every failure is retried (up to 6 times,
+  and again when its slide comes up), clips show their still until the phone has actually loaded them (phones
+  only fetch clips for the current and next slide), and every file URL carries ?v=15 so a phone can't mix old
+  and new files. New still for the Hyrox dress clip (assets/photos/hyrox-dress.jpg).
+  Nanny Glor voice note added (slide 18, click 3).

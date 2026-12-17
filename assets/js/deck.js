@@ -56,6 +56,7 @@ const PHOTOS = {
   dreads1:        'assets/photos/dreads-1.jpg',                // slide 26 - The dreadlocks look #1 (portrait 4:5)
   dreads2:        'assets/photos/dreads-2.jpg',                // slide 26 - The dreadlocks look #2 (portrait 4:5)
   nineToFive:     'assets/photos/nine-to-five.jpg',            // slide 3 - Still: the 9 to 5 performance (landscape 16:9)
+  hyroxDress:     'assets/photos/hyrox-dress.jpg',             // slide 28 - Still: first frame of the Hyrox dress clip (shows until the clip plays) (portrait 9:16)
   verdictStage:   'assets/photos/verdict-stage.jpg',           // slide 38 - Mason on stage (landscape 4:3)
   verdictSchool:  'assets/photos/ballet-britain-card.jpg',     // slide 38 - SUPPLIED: Ballet Britain logo (swap for a photo of Mason & Immie at Ballet Britain if you have one) (landscape 4:3)
   verdictPartner: 'assets/photos/verdict-partner.jpg',         // slide 38 - Mason & Immie together (landscape 4:3)
@@ -98,7 +99,7 @@ const VIDEOS = {
 };
 
 const AUDIO = {
-  nannyGlor:      { src: 'assets/audio/nanny-glor.m4a', loop: false }, // slide 18 - PENDING: voice note of Nanny Glor singing the dan nam song from memory (plays once on its click, sound on)
+  nannyGlor:      { src: 'assets/audio/nanny-glor.m4a', loop: false }, // slide 18 - Nanny Glor voice note, the dan nam song from memory (12 s; plays once on its click, sound on)
   walkUp:         { src: 'assets/audio/walk-up.m4a', loop: true }, // slide 47 - Walk-up song: "6 In the Morning" (the Hyrox Instagram song). Starts on the confetti click, loops, fades out on leaving
 };
 
@@ -125,7 +126,14 @@ const CHARTS = {
 
   const buildsOf = (i) => parseInt(slides[i].dataset.builds || '0', 10);
   const cuesOf = (i) => (slides[i].dataset.cues || '').split('|').filter(Boolean);
-  const entry = (v) => (v == null ? null : (typeof v === 'string' ? { src: v } : v));
+  // v15: ASSET_V cache-busts every media URL so a phone never pairs a new page with old cached files
+  const ASSET_V = '15';
+  const entry = (v) => {
+    if (v == null) return null;
+    const o = Object.assign({}, typeof v === 'string' ? { src: v } : v);
+    if (o.src && !/^(data:|blob:|https?:)/.test(o.src)) o.src += (o.src.indexOf('?') < 0 ? '?' : '&') + 'v=' + ASSET_V;
+    return o;
+  };
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
   /* ---------- scale the 1920x1080 stage to the window ---------- */
@@ -145,6 +153,43 @@ const CHARTS = {
   if (isTouch) document.body.classList.add('touch');
 
   /* ---------- photos / videos with placeholder fallback ---------- */
+  /* ---------- v15 photo loader: queued, nearest-first, with retries ---------- */
+  const photoQueue = []; let photoActive = 0;
+  const slideOf = (el) => slides.indexOf(el.closest('.slide'));
+  function pumpPhotos() {
+    while (photoActive < 4 && photoQueue.length) {
+      photoQueue.sort((x, y) => Math.abs(slideOf(x.fig) - cur) - Math.abs(slideOf(y.fig) - cur));
+      const job = photoQueue.shift(); photoActive++;
+      const img = new Image();
+      img.alt = job.fig.dataset.label || '';
+      if (job.p.pos) img.style.objectPosition = job.p.pos;
+      let done = false;
+      const finish = (ok) => {
+        if (done) return; done = true; clearTimeout(job.t); photoActive--;
+        if (ok) { job.fig.classList.add('loaded'); job.fig.classList.remove('img-failed'); }
+        else {
+          img.remove();
+          if (job.n < 6) { job.n++; setTimeout(() => { photoQueue.push(job); pumpPhotos(); }, 600 * job.n); }
+          else job.fig.classList.add('img-failed');
+        }
+        pumpPhotos();
+      };
+      img.onload = () => finish(true);
+      img.onerror = () => finish(false);
+      job.t = setTimeout(() => { if (!img.complete) { img.src = ''; finish(false); } }, 20000);   // stalled request
+      img.src = job.p.src + (job.n ? '&r=' + job.n : '');
+      job.media.insertBefore(img, job.media.querySelector('video'));
+    }
+  }
+  function retryFailedPhotos() {   // when a slide comes up, give any photo that gave up one more go
+    slides[cur] && slides[cur].querySelectorAll('figure.img-failed').forEach((fig) => {
+      fig.classList.remove('img-failed');
+      const pk = fig.dataset.photo; const p = entry(pk ? PHOTOS[pk] : null);
+      if (p && p.src) { photoQueue.push({ fig, media: fig.querySelector('.media'), p, n: 3 }); }
+    });
+    pumpPhotos();
+  }
+
   function initMedia() {
     document.querySelectorAll('figure[data-photo],figure[data-video]').forEach((fig) => {
       const pk = fig.dataset.photo, vk = fig.dataset.video;
@@ -159,31 +204,22 @@ const CHARTS = {
       media.appendChild(ph);
       fig.insertBefore(media, fig.firstChild);
 
-      const tryPhoto = () => {
-        if (!p || !p.src) return;
-        const img = new Image();
-        img.alt = fig.dataset.label || '';
-        img.decoding = 'async';
-        if (p.pos) img.style.objectPosition = p.pos;
-        img.onload = () => fig.classList.add('loaded');
-        img.onerror = () => img.remove();
-        img.src = p.src;
-        media.appendChild(img);
-      };
+      // v15: photos load through a small queue (nearest slides first, 4 at a time) and a failed request is
+      // retried. v14 fired every photo + clip request at once and dropped an image for good after one failure,
+      // so on an iPhone over mobile data a fresh load (e.g. a new ?v= link) could leave every photo grey.
+      if (p && p.src) photoQueue.push({ fig, media, p, n: 0 });
       if (v && v.src) {
         const vid = document.createElement('video');
         vid.muted = !v.sound; vid.loop = v.loop !== false;
-        if (v.sound) vid.dataset.sound = '1'; vid.playsInline = true; vid.preload = 'auto';
+        if (v.sound) vid.dataset.sound = '1'; vid.playsInline = true; vid.preload = isTouch ? 'metadata' : 'auto';
         // iOS Safari: inline playback + muted attribute are required for autoplay; anything else starts on the next tap
         vid.setAttribute('playsinline', ''); vid.setAttribute('webkit-playsinline', '');
         if (!v.sound) vid.setAttribute('muted', '');
         if (v.pos) vid.style.objectPosition = v.pos;
         vid.addEventListener('loadeddata', () => { fig.classList.add('loaded', 'has-video'); syncVideos(); }, { once: true });
-        vid.addEventListener('error', () => { vid.remove(); tryPhoto(); }, { once: true });
+        vid.addEventListener('error', () => { vid.remove(); }, { once: true });
         vid.src = v.src;
         media.appendChild(vid);
-      } else {
-        tryPhoto();
       }
     });
   }
@@ -242,7 +278,9 @@ const CHARTS = {
   }
 
   function syncVideos() {
+    if (typeof retryFailedPhotos === 'function') retryFailedPhotos();
     slides.forEach((s, i) => s.querySelectorAll('video, audio').forEach((v) => {
+      if (Math.abs(i - cur) <= 1 && v.preload !== 'auto') v.preload = 'auto';   // v15: fetch clips for this + adjacent slides
       const stopHost = v.closest('[data-stop]');
       const want = i === cur && step >= playAt(v) && !(stopHost && step >= +stopHost.dataset.stop);
       if (want) {
@@ -335,7 +373,7 @@ const CHARTS = {
     slide.querySelectorAll('figure.photo, .zm').forEach((f) => {
       if (f.closest('.notes') || f.closest('[data-nozoom]')) return;
       if (revealBuild(f, slide) !== k) return;
-      if (f.matches('figure.photo') && !f.querySelector('.media img, .media video')) return;   // grey placeholder: skip
+      if (f.matches('figure.photo') && !f.classList.contains('loaded')) return;   // grey placeholder (or not loaded yet): skip
       const bo = f.closest('[data-bout]');
       if (bo && slide.contains(bo) && k >= +bo.dataset.bout) return;
       let t = f;   // zoom the outermost clipping box so nothing gets cut off
@@ -599,7 +637,7 @@ const CHARTS = {
   });
 
   /* ---------- start (supports #slide.build in the URL, e.g. index.html#4.6) ---------- */
-  initMedia();
+  initMedia(); setTimeout(pumpPhotos, 0);
   initAudio();
   initCharts();
   const m = /^#(\d+)(?:\.(\d+))?$/.exec(location.hash || '');

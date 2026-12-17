@@ -589,3 +589,6 @@
 .im-head{padding:24px 0 14px}.im-av{width:60px;height:60px;font-size:30px}
 .im-body{padding:22px 22px;gap:14px}
 .im-b{font-size:28px;padding:14px 20px}
+
+/* v15: a clip stays invisible (its still shows underneath) until the phone has actually loaded a frame */
+.photo:not(.has-video) .media>video{opacity:0 !important}
