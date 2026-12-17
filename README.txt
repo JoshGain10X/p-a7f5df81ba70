@@ -1,4 +1,4 @@
-MASON: MY LITTLE BROTHER — best man deck v19 (full speech, 50 slides, 281 clicks incl. 42 zoom clicks; closes on Mason's letter + the toast)
+MASON: MY LITTLE BROTHER — best man deck v20 (full speech, 50 slides, 288 clicks incl. 43 zoom clicks; closes on Mason's letter + the toast)
 
 RUN LOCALLY: double-click index.html (Chrome recommended), press F for fullscreen. Works fully offline.
 LIVE LINK (once published): https://joshgain10x.github.io/p-a7f5df81ba70/   (unlisted, no password)
@@ -31,7 +31,7 @@ sound on the click that reveals them; the rest play muted and loop.
   assets/photos/da-nams-bed.jpg            slide 2        portrait 3:4     SUPPLIED: toddler Mason upside down mid-laugh - "Da nams on the bed" (deliberately upside down)
   assets/photos/drop-ball.jpg              slide 2        landscape 5:4    WA: kids in the garden (childhood) - illustrates "Drop ball in the garden"
   assets/photos/moon-stomp.jpg             slide 2        portrait 3:4     WA: childhood hug, one in a dinosaur costume - illustrates "The skinhead moon stomp"
-  assets/photos/ballet-britain-card.jpg    slide 2, 3     landscape 4:3    SUPPLIED: Ballet Britain logo (the ballet school)
+  assets/photos/ballet-britain-card.jpg    slide 38       landscape 4:3    SUPPLIED: Ballet Britain logo (swap for a photo of Mason & Immie at Ballet Britain if you have one)
   assets/videos/moon-stomp.mp4             slide 2        landscape        The skinhead moon stomp in action (optional)
   assets/photos/water-polo.jpg             slide 3, 22, 23 portrait (card crops to face + ball) SUPPLIED: Mason, water polo (mid-throw)
   assets/photos/tennis-card.jpg            slide 3        portrait (card crops) SUPPLIED: Mason, tennis forehand (cropped from tennis.jpg)
@@ -48,7 +48,7 @@ sound on the click that reveals them; the rest play muted and loop.
   assets/photos/heartfelt.jpg              slide 5        portrait 3:4     SUPPLIED: festive family photo (portrait frame) (in place)
   assets/photos/mugshot.jpg                slide 6, 8, 12 portrait 9:16 (frames crop to face + tutu) SUPPLIED: Immie in an inflatable ballerina costume in front of the Christmas tree (prime suspect photo)
   assets/photos/immie.jpg                  slide 9        portrait 4:5     Immie looking stunning
-  assets/photos/crazy-golf.jpg             slide 10       landscape 4:3    Mason at crazy golf (Florida)
+  assets/photos/crazy-golf.jpg             slide 10       landscape 4:3    Disney's Winter Summerland Miniature Golf, WDW. Photo: sanctumsolitude, Flickr, CC BY-NC 2.0
   assets/photos/churros.jpg                slide 11       landscape 3:2    Churros with chocolate sauce. Photo: Christ.boogaerts, Wikimedia Commons, CC BY-SA 4.0
   assets/photos/family-seriousness.jpg     slide 12       landscape 4:3    SUPPLIED: family photo in the cafe mirror (cropped to the people)
   assets/photos/dear-santa.jpg             slide 14       portrait 3:4     SUPPLIED: Mason's letter to Santa (WA photo 03)
@@ -67,7 +67,7 @@ sound on the click that reveals them; the rest play muted and loop.
   assets/photos/oxford-arrival.jpg         slide 19       portrait 3:4     SUPPLIED: Mason and Mum on the lawn, arriving at Oxford (in place)
   assets/photos/cricket.jpg                slide 21       landscape 4:3    Mason in full cricket whites
   assets/photos/cricket-australia.jpg      slide 21       landscape 4:3    Cricket tour of Australia
-  assets/photos/chart-ballet.jpg           slide 23       portrait (cropped to the shoes) WA: Mason in shorts trying on pointe shoes
+  assets/photos/chart-ballet.jpg           slide          portrait 5:7     WA: Mason in shorts trying on pointe shoes (full frame, Santa payoff)
   assets/photos/costume-detective.jpg      slide 24       portrait 9:16    WA: detective costume (deerstalker, pipe, moustache)
   assets/photos/costume-horse.jpg          slide 24       portrait 3:4     WA: inflatable horse costume
   assets/photos/costume-beard.jpg          slide 24       portrait 9:16    WA: wig and beard
@@ -259,3 +259,13 @@ v18/v19 NOTES
   Career photos filled: chart-ice-hockey.jpg (young Mason in a red/white/black SOLIHULL kit, Solihull Barons colours) on
   slides 3, 20 and 23, and chart-wwe.jpg (v19: young Mason at home on the sofa cushions holding a spinner-style
   championship belt aloft) on slides 3 and 23. Both cards on the chart zoom like the others. Originals in incoming/ai/.
+
+
+v20 NOTES
+  Slide 10 (Florida, aged 16) now opens with a 6-click intro before the map: "The year was 2016." -> rumblings of
+  Mason dating "an Immie girl" -> he takes his hero's lead on when to do things -> "...me." (slam) -> timeline:
+  Josh announces Kim -> shortly after, Mason announces Immie. Click 6 clears the intro and draws the map.
+  Inset distance now reads "12 miles" (villa to airport); script, notes and cue cards say twelve miles.
+  Crazy golf photo: "8th Hole with Castle in Background" (Disney's Winter Summerland Miniature Golf) by sanctumsolitude,
+  Flickr, CC BY-NC 2.0 (https://www.flickr.com/photos/9151342@N06/2562491505); credit shown on the slide.
+  It zooms in when revealed, then settles on the next click.

@@ -61,11 +61,11 @@
 .map svg{position:absolute;inset:0;width:1920px;height:1080px;overflow:visible}
 .map .land{fill:#dcd6c8;stroke:#16161a;stroke-width:4;stroke-linejoin:round}
 .map .arc{fill:none;stroke:var(--red);stroke-width:7;stroke-dasharray:1;stroke-dashoffset:1;stroke-linecap:round;transition:stroke-dashoffset 1.5s cubic-bezier(.45,0,.3,1)}
-.map.b2 .arc{stroke-dashoffset:0}
+.map.b8 .arc{stroke-dashoffset:0}
 .map .plane{position:absolute;left:0;top:0;width:64px;height:64px;margin:0;offset-path:path('M1600 410 Q1050 -60 500 650');offset-distance:0%;offset-rotate:auto 90deg;
   opacity:0;transition:offset-distance 1.5s cubic-bezier(.45,0,.3,1), opacity .2s}
-.map.b2 .plane{offset-distance:100%;opacity:1}
-.map.b3 .plane{opacity:0;transition:opacity .3s}
+.map.b8 .plane{offset-distance:100%;opacity:1}
+.map.b9 .plane{opacity:0;transition:opacity .3s}
 .map .plane svg{width:64px;height:64px;fill:var(--ink)}
 .map .pin{fill:var(--red);stroke:#fff;stroke-width:5}
 .map .pin.ink{fill:var(--ink)}
@@ -74,7 +74,7 @@
 .map .inset .mono{position:absolute;left:24px;top:16px;font-size:24px;color:#55514a}
 .map .route-plan{fill:none;stroke:#8d887e;stroke-width:5;stroke-dasharray:14 12}
 .map .route-act{fill:none;stroke:var(--red);stroke-width:7;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .8s ease}
-.map.b5 .route-act{stroke-dashoffset:0}
+.map.b11 .route-act{stroke-dashoffset:0}
 .map .tally{position:absolute;left:120px;top:930px;font-size:46px;font-weight:800}
 
 /* ---- venn ---- */
@@ -607,3 +607,25 @@
 .charref.cr17 .cr-last{font-size:66px;color:var(--red);margin-top:34px}
 .charref.cr17 .cr-last small{display:block;font-size:38px;font-weight:700;color:var(--ink);margin-bottom:6px}
 
+
+/* v20: Florida intro (2016 / rumblings / ...me. / Kim -> Immie), map appears at click 6 */
+.map:not(.b6) > svg,.map:not(.b6) .plane{opacity:0}
+.map > svg{transition:opacity .4s ease}
+.fl-intro{position:absolute;inset:0;z-index:6;pointer-events:none;transition:opacity .35s ease}
+.fl-intro.off{opacity:0}
+.fl-year{position:absolute;left:120px;top:250px;font-size:150px;font-weight:900;letter-spacing:-.04em;line-height:.9}
+.fl-year span{display:block;font-family:'Special Elite',monospace;font-weight:400;font-size:34px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
+.fl-l{position:absolute;left:120px;top:520px;width:860px}
+.fl-l p{margin:0 0 22px;font-size:46px;font-weight:800;line-height:1.12}
+.fl-me{display:inline-block;margin-top:6px;font-size:130px;font-weight:900;color:var(--red);letter-spacing:-.03em;line-height:1}
+.fl-tl{position:absolute;left:1120px;top:330px;width:680px;padding-left:46px;border-left:6px solid var(--ink)}
+.fl-ev{position:relative;margin:0 0 70px;--from:translateX(30px)}
+.fl-ev::before{content:"";position:absolute;left:-64px;top:14px;width:30px;height:30px;border-radius:50%;background:var(--ink);border:5px solid var(--bg,#f4f1ea)}
+.fl-ev2::before{background:var(--red)}
+.fl-ev .mono{display:block;font-size:26px;letter-spacing:.12em;color:var(--muted);margin-bottom:10px}
+.fl-ev b{display:block;font-size:64px;font-weight:900;line-height:1.02;letter-spacing:-.02em}
+.fl-ev2 b em{font-style:normal;color:var(--red)}
+.fl-ev2{transition-delay:.15s}
+.fl-tl{border-left-color:transparent;transition:border-color .3s ease}
+.map.b4 .fl-tl{border-left-color:var(--ink)}
+.map .credit{position:absolute;left:735px;top:884px;width:330px;font-size:16px;color:#8a857b}
