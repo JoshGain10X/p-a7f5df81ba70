@@ -1,4 +1,4 @@
-MASON: MY LITTLE BROTHER — best man deck v21 (full speech, 50 slides, 276 clicks incl. 42 zoom clicks; closes on Mason's letter + the toast)
+MASON: MY LITTLE BROTHER — best man deck v22 (full speech, 50 slides, 275 clicks incl. 42 zoom clicks; closes on Mason's letter + the toast)
 
 RUN LOCALLY: double-click index.html (Chrome recommended), press F for fullscreen. Works fully offline.
 LIVE LINK (once published): https://joshgain10x.github.io/p-a7f5df81ba70/   (unlisted, no password)
@@ -46,7 +46,8 @@ sound on the click that reveals them; the rest play muted and loop.
   assets/photos/voice-trumpets.jpg         slide 4        portrait 9:16    Still: Mason & Immie, voice trumpets
   assets/videos/voice-trumpets.mp4         slide 4        portrait 9:16    WA clip 40: Mason & Immie's voice-trumpet bugle call, the mock memorial (sound, 24 s) [SOUND]
   assets/photos/heartfelt.jpg              slide 5        portrait 3:4     SUPPLIED: festive family photo (portrait frame) (in place)
-  assets/photos/mugshot.jpg                slide 6, 8, 12 portrait 9:16 (frames crop to face + tutu) SUPPLIED: Immie in an inflatable ballerina costume in front of the Christmas tree (prime suspect photo)
+  assets/photos/mugshot.jpg                slide 6, 12    portrait 9:16 (frames crop to face + tutu) SUPPLIED: Immie in an inflatable ballerina costume in front of the Christmas tree (prime suspect photo)
+  assets/photos/immie-profile.jpg          slide 8        portrait 3:4     SUPPLIED: Immie showing off her engagement ring, with Mason (profile photo)
   assets/photos/immie.jpg                  slide 9        portrait 4:5     Immie looking stunning
   assets/photos/crazy-golf.jpg             slide 10       landscape 4:3    Disney's Winter Summerland Miniature Golf, WDW. Photo: sanctumsolitude, Flickr, CC BY-NC 2.0
   assets/photos/churros-plain.jpg          slide 11       landscape 3:2    Plain sugared churros, no sauce. Photo: Mark Mitchell, Wikimedia Commons, CC BY 2.0
@@ -283,3 +284,12 @@ v21 NOTES
   Prime suspect question (slides 6 and 12) is now: "Did Immie pull Mason from being the cool little brother he could
   have been, and draw him into the world of dance?" Slide 12 shows it in three clicks.
   The old chocolate-sauce churros photo is no longer used.
+
+v22 NOTES
+  Slide 8 (THE PRIME SUSPECT: A PROFILE) now uses Josh's photo of Immie showing off her engagement ring, with Mason
+  (assets/photos/immie-profile.jpg, from incoming/immie-profile-ring.jpg; object-position 50% 40% keeps both faces and
+  the ring in frame). It zooms near full screen on arrival, then settles on the next click. The inflatable ballerina
+  mugshot.jpg stays on slides 6 and 12.
+  Slide 9 (character reference): the on-screen clean-pants quote is removed (now 4 clicks). The line "Mason wouldn't
+  have any clean pants if it wasn't for you." is spoken only, in the script, notes and cue sheet (slide 9, click 3).
+  Slide 9's photo (assets/photos/immie.jpg) is still a grey placeholder.

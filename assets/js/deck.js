@@ -31,7 +31,8 @@ const PHOTOS = {
   wwe:            { src: 'assets/photos/chart-wwe.jpg', pos: '50% 30%' }, // slide 3, 23 - Young Mason at home with a toy spinner championship belt (landscape 4:3)
   bikeEmpire:     { src: 'assets/photos/surrey-bike.jpg', pos: '62% 45%' }, // slide 3, 23 - SUPPLIED: the Surrey Bike Empire (Florida surrey bike, Mason steering) (landscape 4:3)
   ballet:         { src: 'assets/photos/chart-ballet.jpg', pos: '50% 82%' }, // slide 23 - WA: Mason in shorts trying on pointe shoes (portrait (cropped to the shoes))
-  mugshot:        { src: 'assets/photos/mugshot.jpg', pos: '50% 6%' }, // slide 6, 8, 12 - SUPPLIED: Immie in an inflatable ballerina costume in front of the Christmas tree (prime suspect photo) (portrait 9:16 (frames crop to face + tutu))
+  mugshot:        { src: 'assets/photos/mugshot.jpg', pos: '50% 6%' }, // slide 6, 12 - SUPPLIED: Immie in an inflatable ballerina costume in front of the Christmas tree (prime suspect photo) (portrait 9:16 (frames crop to face + tutu))
+  immieProfile:   { src: 'assets/photos/immie-profile.jpg', pos: '50% 40%' }, // slide 8 - SUPPLIED: Immie showing off her engagement ring, with Mason (profile photo) (portrait 3:4)
   immieHero:      'assets/photos/immie.jpg',                   // slide 9 - Immie looking stunning (portrait 4:5)
   crazyGolf:      'assets/photos/crazy-golf.jpg',              // slide 10 - Disney's Winter Summerland Miniature Golf, WDW. Photo: sanctumsolitude, Flickr, CC BY-NC 2.0 (landscape 4:3)
   churrosPlain:   'assets/photos/churros-plain.jpg',           // slide 11 - Plain sugared churros, no sauce. Photo: Mark Mitchell, Wikimedia Commons, CC BY 2.0 (landscape 3:2)
@@ -127,7 +128,7 @@ const CHARTS = {
   const buildsOf = (i) => parseInt(slides[i].dataset.builds || '0', 10);
   const cuesOf = (i) => (slides[i].dataset.cues || '').split('|').filter(Boolean);
   // v15: ASSET_V cache-busts every media URL so a phone never pairs a new page with old cached files
-  const ASSET_V = '21';
+  const ASSET_V = '22';
   const entry = (v) => {
     if (v == null) return null;
     const o = Object.assign({}, typeof v === 'string' ? { src: v } : v);
