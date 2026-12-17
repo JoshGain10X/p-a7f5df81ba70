@@ -80,9 +80,9 @@ const VIDEOS = {
   // A video takes priority over the photo with the same key, if the file exists.
   // sound: true = plays with sound (starts on the click that reveals it); loop: false = plays once.
   moonStomp:      'assets/videos/moon-stomp.mp4',              // slide 2 - The skinhead moon stomp in action (optional) (landscape)
-  tiktokEarly:    'assets/videos/tiktok-early.mp4',            // slide 15 - WA clip 34: TikTok, Mason dancing in the back row (muted) (portrait 9:16)
-  tiktokMid:      'assets/videos/tiktok-mid.mp4',              // slide 15 - WA clip 36: Mason in a full 80s aerobics leotard (muted, editor UI cropped) (portrait 9:16)
-  tiktokNow:      'assets/videos/tiktok-now.mp4',              // slide 15 - WA clip 41: Mason & Immie, the sunglasses routine (portrait 9:16)
+  tiktokEarly:    { src: 'assets/videos/tiktok-early.mp4', sound: true }, // slide 15 - WA clip 34: TikTok, Mason dancing in the back row (sound on while zoomed) (portrait 9:16)
+  tiktokMid:      { src: 'assets/videos/tiktok-mid.mp4', sound: true }, // slide 15 - WA clip 36: Mason in a full 80s aerobics leotard (sound on while zoomed, editor UI cropped) (portrait 9:16)
+  tiktokNow:      { src: 'assets/videos/tiktok-now.mp4', sound: true }, // slide 15 - WA clip 41: Mason & Immie, the sunglasses routine (sound on while zoomed) (portrait 9:16)
   voiceTrumpets:  { src: 'assets/videos/voice-trumpets.mp4', sound: true, loop: false }, // slide 4 - WA clip 40: Mason & Immie's voice-trumpet bugle call, the mock memorial (sound, 24 s) (portrait 9:16)
   hyroxSled:      'assets/videos/hyrox-sled.mp4',              // slide 27 - WA clip 18: Mason on the Hyrox sled pull (portrait 9:16)
   age4Song:       { src: 'assets/videos/age4-song.mp4', sound: true, loop: false }, // slide 17 - Mason aged 4 singing "dan nam dan nam..." (optional; photo used if missing) (landscape 4:3)
@@ -285,6 +285,8 @@ const CHARTS = {
       const want = i === cur && step >= playAt(v) && !(stopHost && step >= +stopHost.dataset.stop);
       if (want) {
         if (v._fade) { cancelAnimationFrame(v._fade); v._fade = null; v.volume = 1; }
+        const fig = v.closest('figure.mute-settled');
+        if (fig && v.tagName === 'VIDEO') v.muted = !(zq ? zq.list[zq.i] === fig : playAt(v) === step);
         if (v.paused && !v.ended) {
           const pr = v.play();
           if (pr && pr.catch) pr.catch(() => {
@@ -408,6 +410,7 @@ const CHARTS = {
     t.style.setProperty('transition', ZT, 'important');
     t.style.setProperty('transform-origin', '50% 50%', 'important');
     t.classList.add('zoomed');
+    if (t.classList.contains('mute-settled')) t.querySelectorAll('video').forEach((v) => { v.muted = false; v.play().catch(() => {}); });
     t.style.translate = (960 - (x + w / 2)) + 'px ' + (540 - (y + h / 2)) + 'px';
     t.style.scale = String(k);
     dimOf(slide).classList.add('on');
@@ -420,6 +423,7 @@ const CHARTS = {
       top.style.removeProperty('z-index'); t.classList.remove('zoomed');
     };
     if (instant) t.style.setProperty('transition', 'none', 'important');
+    if (t.classList.contains('mute-settled')) t.querySelectorAll('video').forEach((v) => { v.muted = true; });
     t.style.translate = ''; t.style.scale = '';
     if (instant) done(); else { top.style.setProperty('z-index', '92', 'important'); t._zt = setTimeout(done, 650); }
   }

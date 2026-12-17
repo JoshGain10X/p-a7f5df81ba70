@@ -1,4 +1,4 @@
-MASON: MY LITTLE BROTHER — best man deck v24 (full speech, 50 slides, 277 clicks incl. 43 zoom clicks; closes on Mason's letter + the toast)
+MASON: MY LITTLE BROTHER — best man deck v24 (full speech, 50 slides, 279 clicks incl. 43 zoom clicks; closes on Mason's letter + the toast)
 
 RUN LOCALLY: double-click index.html (Chrome recommended), press F for fullscreen. Works fully offline.
 LIVE LINK (once published): https://joshgain10x.github.io/p-a7f5df81ba70/   (unlisted, no password)
@@ -56,9 +56,9 @@ sound on the click that reveals them; the rest play muted and loop.
   assets/photos/tiktok-early.jpg           slide 15       portrait 9:16    Still: early TikTok, Mason in the back row
   assets/photos/tiktok-mid.jpg             slide 15       portrait 9:16    Still: Mason in the 80s aerobics leotard
   assets/photos/tiktok-now.jpg             slide 15       portrait 9:16    Still: Mason & Immie sunglasses routine
-  assets/videos/tiktok-early.mp4           slide 15       portrait 9:16    WA clip 34: TikTok, Mason dancing in the back row (muted)
-  assets/videos/tiktok-mid.mp4             slide 15       portrait 9:16    WA clip 36: Mason in a full 80s aerobics leotard (muted, editor UI cropped)
-  assets/videos/tiktok-now.mp4             slide 15       portrait 9:16    WA clip 41: Mason & Immie, the sunglasses routine
+  assets/videos/tiktok-early.mp4           slide 15       portrait 9:16    WA clip 34: TikTok, Mason dancing in the back row (sound on while zoomed) [SOUND]
+  assets/videos/tiktok-mid.mp4             slide 15       portrait 9:16    WA clip 36: Mason in a full 80s aerobics leotard (sound on while zoomed, editor UI cropped) [SOUND]
+  assets/videos/tiktok-now.mp4             slide 15       portrait 9:16    WA clip 41: Mason & Immie, the sunglasses routine (sound on while zoomed) [SOUND]
   assets/photos/age4-chair.jpg             slide 17       landscape 4:3    Mason aged 4, white briefs, on a chair, singing
   assets/videos/age4-song.mp4              slide 17       landscape 4:3    Mason aged 4 singing "dan nam dan nam..." (optional; photo used if missing) [SOUND]
   assets/audio/nanny-glor.m4a              slide 17       audio            Nanny Glor voice note, the dan nam song from memory (12 s; plays once on its click, sound on) [SUPPLIED]
@@ -319,3 +319,10 @@ v24 NOTES
   same as slides 6 and 12). Slide 9 (character reference) now uses the engagement ring photo of Immie and Mason
   (assets/photos/immie.jpg, from incoming/immie-profile-ring.jpg; object-position 50% 40%). It zooms near full screen
   on arrival and settles on the next click.
+  Slide 14 (EARLY SIGNS? / age-6 Santa list): rebuilt with a suspense opening (6 clicks). Click 0 shows only the
+  question ("Were there any early signs of Mason showing an interest in dance… or ballet?", no photo yet) -> click 1
+  ("So I dug deep into the archives… and retrieved Mason's age-6 Santa list.") -> click 2 reveals and zooms the Santa
+  list photo, next click settles it -> clicks 3-6 run the analysis, stamp and "imported initiative" line.
+  Slide 15 (THE TIKTOKS): real stereo AAC audio restored from the three original WhatsApp clips for tiktok-early.mp4,
+  tiktok-now.mp4 and tiktok-mid.mp4. Sound plays automatically while each clip is zoomed and mutes cleanly the instant
+  it settles or when moving on, so audio never overlaps.

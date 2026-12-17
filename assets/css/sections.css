@@ -397,7 +397,7 @@
 .s-santa .santa-list .r{font-size:44px;font-weight:800;line-height:1.1;padding:8px 0;border-bottom:2px dashed rgba(0,0,0,.16);opacity:0;transform:translateX(-16px);transition:opacity .3s ease,transform .4s ease}
 .s-santa .santa-list .r span{font-weight:500;color:var(--muted)}
 .s-santa .santa-list .tz{border-bottom:0;margin-top:10px;color:var(--red);font-weight:900}
-.s-santa.b2 .santa-list .r,.s-santa.b3 .santa-list .r,.s-santa.b4 .santa-list .r{opacity:1;transform:none}
+.s-santa.b4 .santa-list .r,.s-santa.b5 .santa-list .r,.s-santa.b6 .santa-list .r{opacity:1;transform:none}
 .s-santa .santa-list .d1{transition-delay:.1s}.s-santa .santa-list .d2{transition-delay:.45s}.s-santa .santa-list .d3{transition-delay:.8s}.s-santa .santa-list .d4{transition-delay:1.15s}.s-santa .santa-list .tz{transition-delay:2s}
 .s-santa .santa-cap{position:absolute;left:1100px;top:955px;width:600px;text-align:center;font-family:'Caveat',cursive;font-weight:700;font-size:62px;line-height:.95;color:var(--ink);--from:translateY(10px)}
 .s-santa.b4 .photo[data-photo="santaDelivered"]{opacity:0 !important;transition:opacity .25s ease !important}
@@ -621,3 +621,10 @@
 .s-santa .santa-imp{position:absolute;left:980px;top:330px;width:840px;font-size:64px;font-weight:900;line-height:1.08;letter-spacing:-.015em}
 .s-santa .santa-imp span{display:block;color:var(--red);margin-top:18px}
 .s-index .stmt .sm .red{display:block;margin-top:8px}
+
+/* v24: slide 14 Santa list suspense opening */
+.s-santa .santa-open{position:absolute;left:120px;top:300px;width:1620px;transition:opacity .3s}
+.s-santa .santa-open.off{opacity:0}
+.s-santa .santa-open .sq1{font-size:74px;font-weight:900;line-height:1.08;letter-spacing:-.02em}
+.s-santa .santa-open .sq2{font-size:60px;font-weight:900;line-height:1.12;letter-spacing:-.015em;margin-top:54px;color:var(--ink)}
+.s-santa .santa-open .sq2 span{display:block;color:var(--red);margin-top:12px}
