@@ -1,4 +1,4 @@
-MASON: MY LITTLE BROTHER — best man deck v22 (full speech, 50 slides, 275 clicks incl. 42 zoom clicks; closes on Mason's letter + the toast)
+MASON: MY LITTLE BROTHER — best man deck v23 (full speech, 50 slides, 276 clicks incl. 42 zoom clicks; closes on Mason's letter + the toast)
 
 RUN LOCALLY: double-click index.html (Chrome recommended), press F for fullscreen. Works fully offline.
 LIVE LINK (once published): https://joshgain10x.github.io/p-a7f5df81ba70/   (unlisted, no password)
@@ -210,7 +210,7 @@ v13 NOTES
   evidence (TikToks = Exhibit A ... dreadlocks = Exhibit K; Exhibit T unchanged).
   The mugshot slot is still a grey placeholder: add a real photo of Immie as assets/photos/mugshot.jpg (portrait ~4:5).
 
-v14 NOTES — THE EVIDENCE as four lines of enquiry (slides 13-29)
+v14 NOTES — THE EVIDENCE as four lines of enquiry (slides 13-29; SUPERSEDED by v23: three sections, see v23 NOTES)
   13 evidence folder + case index: 1 The Early Days, 2 The TikTok Progression, 3 Mason the Scholar,
      4 Mason the Sportsman (a tracker top-right ticks off each line as you reach it).
   1  THE EARLY DAYS: 14 Letter to Santa (question -> 'I think' -> list, Tutus/Ballet shoes/Outfits requested: 0 ->
@@ -296,3 +296,18 @@ v22 NOTES
   Slide 12 (In all seriousness): Josh's line added to the talk track only (not on the slide), in place of the old
   optional personal-line placeholder: "You are crazy… but just the right level of crazy to fit right in."
 
+v23 NOTES — THE EVIDENCE in three sections, all evidence ballet wasn't in Mason's DNA (slides 13-22)
+  13 THE EVIDENCE: "Three sections of evidence… that ballet wasn't in Mason's DNA." Folders: SECTION 1 Mason the Performer,
+     SECTION 2 Mason the Scholar, SECTION 3 Mason the Sportsman (3 clicks). The top-right tracker now has 3 steps.
+  1  MASON THE PERFORMER (slides 14-18):
+     14 Christmas list (letter to Santa): "Did Mason show any early signs of ballet… or dance? Deep in the archives:
+        Mason's Christmas list." -> 'I think' -> items requested, tutus/ballet shoes/outfits: 0 -> stamp BALLET INTEREST:
+        NONE DETECTED -> NEW click 4: "A clear indication… this is an imported initiative."
+     15 THE TIKTOKS: early days (in the background, uncomfortable) -> collaboration (confidence in the limelight; the
+        Mason & Immie sunglasses clip) -> soloist (solo performances; the leotard clip) -> NEW click 4: "Conclusion:
+        Imogen is to blame." The collaboration and solo clips swapped places so the clips match the captions.
+     16 THE SUSPECT RESPONDS (texts) -> 17 the original performance, aged four ("dan nam…", Nanny Glor voice note on
+        click 3) -> 18 Jack Frost (moved here from straight after the Christmas list; now "And while we're in the archives…").
+  2  MASON THE SCHOLAR: 19 (was section 3).
+  3  MASON THE SPORTSMAN: 20 ice hockey -> 21 cricket -> 22 water polo (was section 4).
+  23 payoff (HE WAS A PERFORMER!) and everything after is unchanged.

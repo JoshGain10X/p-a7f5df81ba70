@@ -617,3 +617,7 @@
 .fl-tl{border-left-color:transparent;transition:border-color .3s ease}
 .map.b4 .fl-tl{border-left-color:var(--ink)}
 .map .credit{position:absolute;left:735px;top:884px;width:330px;font-size:16px;color:#8a857b}
+/* v23: Mason the Performer - Christmas list conclusion */
+.s-santa .santa-imp{position:absolute;left:980px;top:330px;width:840px;font-size:64px;font-weight:900;line-height:1.08;letter-spacing:-.015em}
+.s-santa .santa-imp span{display:block;color:var(--red);margin-top:18px}
+.s-index .stmt .sm .red{display:block;margin-top:8px}
