@@ -1,4 +1,4 @@
-MASON: MY LITTLE BROTHER — best man deck v25 (full speech, 50 slides, 286 clicks incl. 44 zoom clicks; closes on Mason's letter + the toast)
+MASON: MY LITTLE BROTHER — best man deck v26 (full speech, 50 slides, 286 clicks incl. 44 zoom clicks; closes on Mason's letter + the toast)
 
 RUN LOCALLY: double-click index.html (Chrome recommended), press F for fullscreen. Works fully offline.
 LIVE LINK (once published): https://joshgain10x.github.io/p-a7f5df81ba70/   (unlisted, no password)
@@ -336,3 +336,9 @@ v25 NOTES
   a crime-reconstruction cartoon) -> cartoon crime-reconstruction video (assets/videos/dan-nam-reconstruction.mp4,
   synced to Nanny Glor's 12 s audio, zooms near full screen with sound on, mutes cleanly on settle) -> first doubts
   about Immie -> NEXT: SECTION 2: MASON THE SCHOLAR.
+
+v26 NOTES
+  Slide 18 (THE ORIGINAL PERFORMANCE): updated dan-nam-reconstruction.mp4 and poster dan-nam-reconstruction.jpg to
+  an adult cartoon Mason in white cotton briefs with double navy-blue waistband stripes and white socks, dancing on
+  the chair in the conservatory, synced to Nanny Glor's 12 s audio. Talk track updated to "an adult cartoon crime
+  reconstruction."
