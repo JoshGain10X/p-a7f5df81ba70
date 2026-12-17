@@ -27,8 +27,8 @@ const PHOTOS = {
   astronaut:      { src: 'assets/photos/santa-delivered.jpg', pos: '50% 18%' }, // slide 3, 23 - SUPPLIED: little Mason in a Buzz Lightyear space-ranger top (astronaut) (portrait 3:4)
   footballer:     { src: 'assets/photos/footballer-card.jpg', pos: '50% 8%' }, // slide 3, 23 - SUPPLIED: three little ones in claret-and-blue kits (footballer; phone icon + top bars removed) (portrait ~4:5)
   nascar:         { src: 'assets/photos/race-car.jpg', pos: '50% 38%' }, // slide 3, 23 - SUPPLIED: toddler Mason at the wheel of a toy car (race car driver) (portrait 3:4)
-  iceHockey:      { src: 'assets/photos/chart-ice-hockey.jpg', pos: '50% 28%' }, // slide 3, 20, 23 - AI RECREATION: young Mason in a Solihull (Barons-style red/white/black) ice hockey kit (landscape 4:3)
-  wwe:            { src: 'assets/photos/chart-wwe.jpg', pos: '50% 22%' }, // slide 3, 23 - AI RECREATION: young Mason as a kid pro wrestler with cape and toy title belt (landscape 4:3)
+  iceHockey:      { src: 'assets/photos/chart-ice-hockey.jpg', pos: '50% 28%' }, // slide 3, 20, 23 - Young Mason in a Solihull (Barons red/white/black) ice hockey kit (landscape 4:3)
+  wwe:            { src: 'assets/photos/chart-wwe.jpg', pos: '50% 30%' }, // slide 3, 23 - Young Mason at home with a toy spinner championship belt (landscape 4:3)
   bikeEmpire:     { src: 'assets/photos/surrey-bike.jpg', pos: '62% 45%' }, // slide 3, 23 - SUPPLIED: the Surrey Bike Empire (Florida surrey bike, Mason steering) (landscape 4:3)
   ballet:         { src: 'assets/photos/chart-ballet.jpg', pos: '50% 82%' }, // slide 23 - WA: Mason in shorts trying on pointe shoes (portrait (cropped to the shoes))
   mugshot:        { src: 'assets/photos/mugshot.jpg', pos: '50% 6%' }, // slide 6, 8, 12 - SUPPLIED: Immie in an inflatable ballerina costume in front of the Christmas tree (prime suspect photo) (portrait 9:16 (frames crop to face + tutu))
@@ -127,7 +127,7 @@ const CHARTS = {
   const buildsOf = (i) => parseInt(slides[i].dataset.builds || '0', 10);
   const cuesOf = (i) => (slides[i].dataset.cues || '').split('|').filter(Boolean);
   // v15: ASSET_V cache-busts every media URL so a phone never pairs a new page with old cached files
-  const ASSET_V = '18';
+  const ASSET_V = '19';
   const entry = (v) => {
     if (v == null) return null;
     const o = Object.assign({}, typeof v === 'string' ? { src: v } : v);
