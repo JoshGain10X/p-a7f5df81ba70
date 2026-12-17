@@ -1,4 +1,4 @@
-MASON: MY LITTLE BROTHER — best man deck v20 (full speech, 50 slides, 288 clicks incl. 43 zoom clicks; closes on Mason's letter + the toast)
+MASON: MY LITTLE BROTHER — best man deck v21 (full speech, 50 slides, 276 clicks incl. 42 zoom clicks; closes on Mason's letter + the toast)
 
 RUN LOCALLY: double-click index.html (Chrome recommended), press F for fullscreen. Works fully offline.
 LIVE LINK (once published): https://joshgain10x.github.io/p-a7f5df81ba70/   (unlisted, no password)
@@ -49,7 +49,7 @@ sound on the click that reveals them; the rest play muted and loop.
   assets/photos/mugshot.jpg                slide 6, 8, 12 portrait 9:16 (frames crop to face + tutu) SUPPLIED: Immie in an inflatable ballerina costume in front of the Christmas tree (prime suspect photo)
   assets/photos/immie.jpg                  slide 9        portrait 4:5     Immie looking stunning
   assets/photos/crazy-golf.jpg             slide 10       landscape 4:3    Disney's Winter Summerland Miniature Golf, WDW. Photo: sanctumsolitude, Flickr, CC BY-NC 2.0
-  assets/photos/churros.jpg                slide 11       landscape 3:2    Churros with chocolate sauce. Photo: Christ.boogaerts, Wikimedia Commons, CC BY-SA 4.0
+  assets/photos/churros-plain.jpg          slide 11       landscape 3:2    Plain sugared churros, no sauce. Photo: Mark Mitchell, Wikimedia Commons, CC BY 2.0
   assets/photos/family-seriousness.jpg     slide 12       landscape 4:3    SUPPLIED: family photo in the cafe mirror (cropped to the people)
   assets/photos/dear-santa.jpg             slide 14       portrait 3:4     SUPPLIED: Mason's letter to Santa (WA photo 03)
   assets/photos/jack-frost.jpg             slide 15       portrait 3:4     SUPPLIED: Jack Frost - silver zigzag costume, crown and wand (in place)
@@ -184,12 +184,12 @@ v12 NOTES
   Florida -> 11 PERSON OF INTEREST: the churros -> 12 In all seriousness (+ family photo) -> click 3 SLAM back to the
   PRIME SUSPECT lineup, the question in chunks, "it's Immie's fault", "examine the evidence" -> 13 THE EVIDENCE folder
   slams up -> case files 14-28 -> witness statements 29-36 (moved to just before the verdict) -> 37 verdict.
-  Churros (slide 11, 17 clicks): photo zooms ("What do you see?") -> sauces question -> 8 sauce dots -> story ->
-  "…this." (photo zooms again) -> non-chocolate options -> fudge -> Venn (Chocolate / Sauces Immie can have) ->
-  Kim + Josh's question -> "it's fudge sauce… so it doesn't count" -> fudge slides into Immie's circle
-  ("Immie's Venn diagram"). Dots and diagram are graphics (not zoomed).
-  Churros photo: "Churros met Chocoladesaus" by Christ.boogaerts, Wikimedia Commons, CC BY-SA 4.0
-  (https://commons.wikimedia.org/wiki/File:Churros_met_Chocoladesaus.jpg); credit shown on the slide.
+  Churros (slide 11, 6 clicks + 1 zoom; rebuilt in v21, see v21 NOTES): plain churros photo (no sauce) zooms on arrival
+  -> settles -> "Doesn't eat chocolate. Orders churros." -> all the sauces -> CHOCOLATE / NOT CHOCOLATE separation ->
+  fudge slides across to NOT CHOCOLATE ("Immie's version") -> "I thought you didn't eat chocolate, Immie?" ->
+  "Well, it's fudge sauce… so it doesn't count." Sauces and panels are graphics (not zoomed).
+  Churros photo: "Churros" by Mark Mitchell (Boulder, CO), Wikimedia Commons, CC BY 2.0
+  (https://commons.wikimedia.org/wiki/File:Churros_(4272590459).jpg); credit shown on the slide.
   Family photo: assets/photos/family-seriousness.jpg, cropped to the people (original kept outside the deck in
   incoming/family-seriousness-original.jpg), 1600x1200, ~290 KB.
   Exhibit letters closed up after A (old D-N are now B-L; Exhibit T unchanged).
@@ -269,3 +269,17 @@ v20 NOTES
   Crazy golf photo: "8th Hole with Castle in Background" (Disney's Winter Summerland Miniature Golf) by sanctumsolitude,
   Flickr, CC BY-NC 2.0 (https://www.flickr.com/photos/9151342@N06/2562491505); credit shown on the slide.
   It zooms in when revealed, then settles on the next click.
+
+v21 NOTES
+  End of slide 10 (no click, map stays up): spoken Fantasmic lead-in. While waiting for Fantasmic we got to know Immie:
+  ballet dancer, living away from home, the sacrifices she makes, such dedication at such a young age, and she
+  didn't eat chocolate. Fantasmic is spoken only, with no Fantasmic video anywhere in the deck.
+  Slide 11 rebuilt (old 17-click churros/Venn sequence removed, not duplicated elsewhere): click into the slide =
+  plain churros, no sauce (zooms near full screen, next click settles) -> "A dedicated professional. Doesn't eat
+  chocolate. Orders churros." -> all the sauces -> separation: CHOCOLATE (fudge, chocolate, Nutella) vs NOT CHOCOLATE,
+  safe for Immie (caramel, butterscotch, dulce de leche, strawberry, cinnamon sugar): "This is how I'd probably
+  categorise that list. Anyone disagree? Immie?" -> chocolate fudge slides across to NOT CHOCOLATE ("Immie's version")
+  -> Josh's question -> "it's fudge sauce… so it doesn't count." Slide 34's fudge-sauce callback still works.
+  Prime suspect question (slides 6 and 12) is now: "Did Immie pull Mason from being the cool little brother he could
+  have been, and draw him into the world of dance?" Slide 12 shows it in three clicks.
+  The old chocolate-sauce churros photo is no longer used.

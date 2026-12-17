@@ -34,7 +34,7 @@ const PHOTOS = {
   mugshot:        { src: 'assets/photos/mugshot.jpg', pos: '50% 6%' }, // slide 6, 8, 12 - SUPPLIED: Immie in an inflatable ballerina costume in front of the Christmas tree (prime suspect photo) (portrait 9:16 (frames crop to face + tutu))
   immieHero:      'assets/photos/immie.jpg',                   // slide 9 - Immie looking stunning (portrait 4:5)
   crazyGolf:      'assets/photos/crazy-golf.jpg',              // slide 10 - Disney's Winter Summerland Miniature Golf, WDW. Photo: sanctumsolitude, Flickr, CC BY-NC 2.0 (landscape 4:3)
-  churros:        'assets/photos/churros.jpg',                 // slide 11 - Churros with chocolate sauce. Photo: Christ.boogaerts, Wikimedia Commons, CC BY-SA 4.0 (landscape 3:2)
+  churrosPlain:   'assets/photos/churros-plain.jpg',           // slide 11 - Plain sugared churros, no sauce. Photo: Mark Mitchell, Wikimedia Commons, CC BY 2.0 (landscape 3:2)
   familySeriousness:'assets/photos/family-seriousness.jpg',      // slide 12 - SUPPLIED: family photo in the cafe mirror (cropped to the people) (landscape 4:3)
   immieNice:      'assets/photos/immie-nice.jpg',              // slide  - A lovely photo of Immie (dancing, or at the school) (landscape 4:3)
   tiktokEarly:    'assets/photos/tiktok-early.jpg',            // slide 16 - Still: early TikTok, Mason in the back row (portrait 9:16)
@@ -127,7 +127,7 @@ const CHARTS = {
   const buildsOf = (i) => parseInt(slides[i].dataset.builds || '0', 10);
   const cuesOf = (i) => (slides[i].dataset.cues || '').split('|').filter(Boolean);
   // v15: ASSET_V cache-busts every media URL so a phone never pairs a new page with old cached files
-  const ASSET_V = '20';
+  const ASSET_V = '21';
   const entry = (v) => {
     if (v == null) return null;
     const o = Object.assign({}, typeof v === 'string' ? { src: v } : v);
