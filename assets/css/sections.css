@@ -606,3 +606,6 @@
 .charref.cr17 .cr-q{display:block;margin-top:12px;font-family:'Caveat',cursive;font-weight:700;font-size:58px;line-height:1.05;color:var(--red);letter-spacing:0;transform:rotate(-1.5deg);transform-origin:0 50%}
 .charref.cr17 .cr-last{font-size:66px;color:var(--red);margin-top:34px}
 .charref.cr17 .cr-last small{display:block;font-size:38px;font-weight:700;color:var(--ink);margin-bottom:6px}
+
+/* v18: AI image note (slide 20) */
+.s-hockey .ai-note{position:absolute;left:140px;top:830px;font-family:'Special Elite',monospace;font-size:22px;letter-spacing:.08em;color:var(--muted);text-transform:uppercase}

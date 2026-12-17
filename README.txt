@@ -1,4 +1,4 @@
-MASON: MY LITTLE BROTHER — best man deck v17 (full speech, 50 slides, 278 clicks incl. 39 zoom clicks; closes on Mason's letter + the toast)
+MASON: MY LITTLE BROTHER — best man deck v18 (full speech, 50 slides, 281 clicks incl. 42 zoom clicks; closes on Mason's letter + the toast)
 
 RUN LOCALLY: double-click index.html (Chrome recommended), press F for fullscreen. Works fully offline.
 LIVE LINK (once published): https://joshgain10x.github.io/p-a7f5df81ba70/   (unlisted, no password)
@@ -38,8 +38,8 @@ sound on the click that reveals them; the rest play muted and loop.
   assets/photos/santa-delivered.jpg        slide 3, 23    portrait 3:4     SUPPLIED: little Mason in a Buzz Lightyear space-ranger top (astronaut)
   assets/photos/footballer-card.jpg        slide 3, 23    portrait ~4:5    SUPPLIED: three little ones in claret-and-blue kits (footballer; phone icon + top bars removed)
   assets/photos/race-car.jpg               slide 3, 23    portrait 3:4     SUPPLIED: toddler Mason at the wheel of a toy car (race car driver)
-  assets/photos/chart-ice-hockey.jpg       slide 3, 20, 23 landscape 4:3    Mason, ice hockey kit
-  assets/photos/chart-wwe.jpg              slide 3, 23    landscape 4:3    Mason, WWE wrestler outfit
+  assets/photos/chart-ice-hockey.jpg       slide 3, 20, 23 landscape 4:3    AI RECREATION: young Mason in a Solihull (Barons-style red/white/black) ice hockey kit
+  assets/photos/chart-wwe.jpg              slide 3, 23    landscape 4:3    AI RECREATION: young Mason as a kid pro wrestler with cape and toy title belt
   assets/photos/surrey-bike.jpg            slide 3, 23    landscape 4:3    SUPPLIED: the Surrey Bike Empire (Florida surrey bike, Mason steering)
   assets/photos/nine-to-five.jpg           slide 3        landscape 16:9   Still: the 9 to 5 performance
   assets/videos/nine-to-five.mp4           slide 3        landscape 16:9   SUPPLIED: Mason, Lily and Dad sing Dolly Parton's 9 to 5 (full clip from 0:00, 57 s, sound) [SOUND]
@@ -254,3 +254,9 @@ v17 NOTES
   to everyone's face / Never takes herself too seriously / Looks after Mason + (own click) the clean-pants quote /
   Most importantly... makes Mason really happy (red, larger: the warm final beat). The old Stunning / Kind /
   Brilliant dancer / Co-owner of Ballet Britain points are gone. Slide 9 photo is still a placeholder.
+
+v18 NOTES
+  AI recreations (Josh's request) fill the two empty career photos: chart-ice-hockey.jpg (young Mason in a red/white/black
+  SOLIHULL kit, Solihull Barons colours) and chart-wwe.jpg (kid wrestler, purple/gold singlet, cape, generic toy belt).
+  Used on the careers chart (slide 3, both now zoom like the other cards), ice hockey (slide 20, with a small
+  "Artist's impression (AI)" note) and the payoff (slide 23). Originals kept in incoming/ai/.
