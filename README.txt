@@ -1,4 +1,4 @@
-MASON: MY LITTLE BROTHER — best man deck v24 (full speech, 50 slides, 276 clicks incl. 42 zoom clicks; closes on Mason's letter + the toast)
+MASON: MY LITTLE BROTHER — best man deck v24 (full speech, 50 slides, 277 clicks incl. 43 zoom clicks; closes on Mason's letter + the toast)
 
 RUN LOCALLY: double-click index.html (Chrome recommended), press F for fullscreen. Works fully offline.
 LIVE LINK (once published): https://joshgain10x.github.io/p-a7f5df81ba70/   (unlisted, no password)
@@ -46,9 +46,8 @@ sound on the click that reveals them; the rest play muted and loop.
   assets/photos/voice-trumpets.jpg         slide 4        portrait 9:16    Still: Mason & Immie, voice trumpets
   assets/videos/voice-trumpets.mp4         slide 4        portrait 9:16    WA clip 40: Mason & Immie's voice-trumpet bugle call, the mock memorial (sound, 24 s) [SOUND]
   assets/photos/heartfelt.jpg              slide 5        portrait 3:4     SUPPLIED: festive family photo (portrait frame) (in place)
-  assets/photos/mugshot.jpg                slide 6, 12    portrait 9:16 (frames crop to face + tutu) SUPPLIED: Immie in an inflatable ballerina costume in front of the Christmas tree (prime suspect photo)
-  assets/photos/immie-profile.jpg          slide 8        portrait 3:4     SUPPLIED: Immie showing off her engagement ring, with Mason (profile photo)
-  assets/photos/immie.jpg                  slide 9        portrait 4:5     Immie looking stunning
+  assets/photos/mugshot.jpg                slide 6, 8, 12 portrait 9:16 (frames crop to face + tutu) SUPPLIED: Immie in an inflatable ballerina costume in front of the Christmas tree (prime suspect photo)
+  assets/photos/immie.jpg                  slide 9        portrait 4:5     SUPPLIED: Immie showing off her engagement ring, with Mason (character reference)
   assets/photos/crazy-golf.jpg             slide 10       landscape 4:3    Disney's Winter Summerland Miniature Golf, WDW. Photo: sanctumsolitude, Flickr, CC BY-NC 2.0
   assets/photos/churros-plain.jpg          slide 11       landscape 3:2    Plain sugared churros, no sauce. Photo: Mark Mitchell, Wikimedia Commons, CC BY 2.0
   assets/photos/family-seriousness.jpg     slide 12       landscape 4:3    SUPPLIED: family photo in the cafe mirror (cropped to the people)
@@ -316,3 +315,7 @@ v24 NOTES
   Slide 2 ("Drop ball in the garden"): replaced the photo in assets/photos/drop-ball.jpg with a British back garden
   showing a single washing line and a football on the grass. Caption and spoken line stay "Drop ball in the garden";
   the photo zooms near full screen on click 2 and settles on the next click.
+  Slide 8 (THE PRIME SUSPECT: A PROFILE) reverted to the original inflatable ballerina photo (assets/photos/mugshot.jpg,
+  same as slides 6 and 12). Slide 9 (character reference) now uses the engagement ring photo of Immie and Mason
+  (assets/photos/immie.jpg, from incoming/immie-profile-ring.jpg; object-position 50% 40%). It zooms near full screen
+  on arrival and settles on the next click.
