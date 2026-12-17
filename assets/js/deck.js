@@ -31,7 +31,7 @@ const PHOTOS = {
   wwe:            'assets/photos/chart-wwe.jpg',               // slide 3, 23 - Mason, WWE wrestler outfit (landscape 4:3)
   bikeEmpire:     { src: 'assets/photos/surrey-bike.jpg', pos: '62% 45%' }, // slide 3, 23 - SUPPLIED: the Surrey Bike Empire (Florida surrey bike, Mason steering) (landscape 4:3)
   ballet:         { src: 'assets/photos/chart-ballet.jpg', pos: '50% 82%' }, // slide 23 - WA: Mason in shorts trying on pointe shoes (portrait (cropped to the shoes))
-  mugshot:        'assets/photos/mugshot.jpg',                 // slide 6, 8, 12 - Immie mugshot-style photo (straight to camera) (portrait 5:6)
+  mugshot:        { src: 'assets/photos/mugshot.jpg', pos: '50% 6%' }, // slide 6, 8, 12 - SUPPLIED: Immie in an inflatable ballerina costume in front of the Christmas tree (prime suspect photo) (portrait 9:16 (frames crop to face + tutu))
   immieHero:      'assets/photos/immie.jpg',                   // slide 9 - Immie looking stunning (portrait 4:5)
   crazyGolf:      'assets/photos/crazy-golf.jpg',              // slide 10 - Mason at crazy golf (Florida) (landscape 4:3)
   churros:        'assets/photos/churros.jpg',                 // slide 11 - Churros with chocolate sauce. Photo: Christ.boogaerts, Wikimedia Commons, CC BY-SA 4.0 (landscape 3:2)

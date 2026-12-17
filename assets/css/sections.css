@@ -592,3 +592,9 @@
 
 /* v15: a clip stays invisible (its still shows underneath) until the phone has actually loaded a frame */
 .photo:not(.has-video) .media>video{opacity:0 !important}
+
+/* v16: Immie prime-suspect photo is a tall portrait: narrower profile frame so face + tutu both stay in */
+.s6 .mug{left:185px;width:460px;--kbo:50% 22%}
+.s-suspect .bb-lineup{overflow:visible}   /* v16: lets the suspect photo itself zoom */
+.s6 .lineup{overflow:visible}   /* v16: profile photo zooms on its own */
+.photo.zoomed{z-index:30 !important}   /* v16: a zoomed photo sits above its own captions/placards */
