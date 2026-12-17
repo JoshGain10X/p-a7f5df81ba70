@@ -21,7 +21,7 @@ const PHOTOS = {
   waterloo:       'assets/photos/waterloo-trumpet.jpg',        // slide 49 - Still: Mason, solo voice trumpet (portrait 9:16)
   soloChoreo:     'assets/photos/solo-choreographing.jpg',     // slide 46 - Still: Mason choreographing a solo in the kitchen (portrait 9:16)
   danceInstruction:'assets/photos/dance-instruction.jpg',       // slide 46 - Still: Mason taking dance instruction in the kitchen (portrait 9:16)
-  dropBall:       'assets/photos/drop-ball.jpg',               // slide 2 - WA: kids in the garden (childhood) - illustrates "Drop ball in the garden" (landscape 5:4)
+  dropBall:       'assets/photos/drop-ball.jpg',               // slide 2 - British back garden with a single washing line and a football ("Drop ball in the garden") (landscape 5:4)
   moonStomp:      { src: 'assets/photos/moon-stomp.jpg', pos: '50% 30%' }, // slide 2 - WA: childhood hug, one in a dinosaur costume - illustrates "The skinhead moon stomp" (portrait 3:4)
   balletSchool:   'assets/photos/ballet-britain-card.jpg',     // slide 2, 3 - SUPPLIED: Ballet Britain logo (the ballet school) (landscape 4:3)
   astronaut:      { src: 'assets/photos/santa-delivered.jpg', pos: '50% 18%' }, // slide 3, 23 - SUPPLIED: little Mason in a Buzz Lightyear space-ranger top (astronaut) (portrait 3:4)
@@ -128,7 +128,7 @@ const CHARTS = {
   const buildsOf = (i) => parseInt(slides[i].dataset.builds || '0', 10);
   const cuesOf = (i) => (slides[i].dataset.cues || '').split('|').filter(Boolean);
   // v15: ASSET_V cache-busts every media URL so a phone never pairs a new page with old cached files
-  const ASSET_V = '23';
+  const ASSET_V = '24';
   const entry = (v) => {
     if (v == null) return null;
     const o = Object.assign({}, typeof v === 'string' ? { src: v } : v);

@@ -1,4 +1,4 @@
-MASON: MY LITTLE BROTHER — best man deck v23 (full speech, 50 slides, 276 clicks incl. 42 zoom clicks; closes on Mason's letter + the toast)
+MASON: MY LITTLE BROTHER — best man deck v24 (full speech, 50 slides, 276 clicks incl. 42 zoom clicks; closes on Mason's letter + the toast)
 
 RUN LOCALLY: double-click index.html (Chrome recommended), press F for fullscreen. Works fully offline.
 LIVE LINK (once published): https://joshgain10x.github.io/p-a7f5df81ba70/   (unlisted, no password)
@@ -29,7 +29,7 @@ sound on the click that reveals them; the rest play muted and loop.
 
   assets/photos/title-kids.jpg             slide 1        landscape ~6:5   SUPPLIED: three kids on the stairs (title photo)
   assets/photos/da-nams-bed.jpg            slide 2        portrait 3:4     SUPPLIED: toddler Mason upside down mid-laugh - "Da nams on the bed" (deliberately upside down)
-  assets/photos/drop-ball.jpg              slide 2        landscape 5:4    WA: kids in the garden (childhood) - illustrates "Drop ball in the garden"
+  assets/photos/drop-ball.jpg              slide 2        landscape 5:4    British back garden with a single washing line and a football ("Drop ball in the garden")
   assets/photos/moon-stomp.jpg             slide 2        portrait 3:4     WA: childhood hug, one in a dinosaur costume - illustrates "The skinhead moon stomp"
   assets/photos/ballet-britain-card.jpg    slide 38       landscape 4:3    SUPPLIED: Ballet Britain logo (swap for a photo of Mason & Immie at Ballet Britain if you have one)
   assets/videos/moon-stomp.mp4             slide 2        landscape        The skinhead moon stomp in action (optional)
@@ -53,16 +53,16 @@ sound on the click that reveals them; the rest play muted and loop.
   assets/photos/churros-plain.jpg          slide 11       landscape 3:2    Plain sugared churros, no sauce. Photo: Mark Mitchell, Wikimedia Commons, CC BY 2.0
   assets/photos/family-seriousness.jpg     slide 12       landscape 4:3    SUPPLIED: family photo in the cafe mirror (cropped to the people)
   assets/photos/dear-santa.jpg             slide 14       portrait 3:4     SUPPLIED: Mason's letter to Santa (WA photo 03)
-  assets/photos/jack-frost.jpg             slide 15       portrait 3:4     SUPPLIED: Jack Frost - silver zigzag costume, crown and wand (in place)
-  assets/photos/tiktok-early.jpg           slide 16       portrait 9:16    Still: early TikTok, Mason in the back row
-  assets/photos/tiktok-mid.jpg             slide 16       portrait 9:16    Still: Mason in the 80s aerobics leotard
-  assets/photos/tiktok-now.jpg             slide 16       portrait 9:16    Still: Mason & Immie sunglasses routine
-  assets/videos/tiktok-early.mp4           slide 16       portrait 9:16    WA clip 34: TikTok, Mason dancing in the back row (muted)
-  assets/videos/tiktok-mid.mp4             slide 16       portrait 9:16    WA clip 36: Mason in a full 80s aerobics leotard (muted, editor UI cropped)
-  assets/videos/tiktok-now.mp4             slide 16       portrait 9:16    WA clip 41: Mason & Immie, the sunglasses routine
-  assets/photos/age4-chair.jpg             slide 18       landscape 4:3    Mason aged 4, white briefs, on a chair, singing
-  assets/videos/age4-song.mp4              slide 18       landscape 4:3    Mason aged 4 singing "dan nam dan nam..." (optional; photo used if missing) [SOUND]
-  assets/audio/nanny-glor.m4a              slide 18       audio            Nanny Glor voice note, the dan nam song from memory (12 s; plays once on its click, sound on) [SUPPLIED]
+  assets/photos/jack-frost.jpg             slide 18       portrait 3:4     SUPPLIED: Jack Frost - silver zigzag costume, crown and wand (in place)
+  assets/photos/tiktok-early.jpg           slide 15       portrait 9:16    Still: early TikTok, Mason in the back row
+  assets/photos/tiktok-mid.jpg             slide 15       portrait 9:16    Still: Mason in the 80s aerobics leotard
+  assets/photos/tiktok-now.jpg             slide 15       portrait 9:16    Still: Mason & Immie sunglasses routine
+  assets/videos/tiktok-early.mp4           slide 15       portrait 9:16    WA clip 34: TikTok, Mason dancing in the back row (muted)
+  assets/videos/tiktok-mid.mp4             slide 15       portrait 9:16    WA clip 36: Mason in a full 80s aerobics leotard (muted, editor UI cropped)
+  assets/videos/tiktok-now.mp4             slide 15       portrait 9:16    WA clip 41: Mason & Immie, the sunglasses routine
+  assets/photos/age4-chair.jpg             slide 17       landscape 4:3    Mason aged 4, white briefs, on a chair, singing
+  assets/videos/age4-song.mp4              slide 17       landscape 4:3    Mason aged 4 singing "dan nam dan nam..." (optional; photo used if missing) [SOUND]
+  assets/audio/nanny-glor.m4a              slide 17       audio            Nanny Glor voice note, the dan nam song from memory (12 s; plays once on its click, sound on) [SUPPLIED]
   assets/photos/oxford-gown.jpg            slide 19       portrait 3:4     SUPPLIED: Mason in full academic gown between ivy walls (robes get zoomed) (in place)
   assets/photos/oxford-dinner.jpg          slide 19       portrait 3:4     SUPPLIED: formal dinner in the college dining hall (Hogwarts vibes) (in place)
   assets/photos/oxford-arrival.jpg         slide 19       portrait 3:4     SUPPLIED: Mason and Mum on the lawn, arriving at Oxford (in place)
@@ -311,3 +311,8 @@ v23 NOTES — THE EVIDENCE in three sections, all evidence ballet wasn't in Maso
   2  MASON THE SCHOLAR: 19 (was section 3).
   3  MASON THE SPORTSMAN: 20 ice hockey -> 21 cricket -> 22 water polo (was section 4).
   23 payoff (HE WAS A PERFORMER!) and everything after is unchanged.
+
+v24 NOTES
+  Slide 2 ("Drop ball in the garden"): replaced the photo in assets/photos/drop-ball.jpg with a British back garden
+  showing a single washing line and a football on the grass. Caption and spoken line stay "Drop ball in the garden";
+  the photo zooms near full screen on click 2 and settles on the next click.
