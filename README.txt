@@ -1,4 +1,4 @@
-MASON: MY LITTLE BROTHER — best man deck v15 (full speech, 50 slides, 275 clicks incl. 37 zoom clicks; closes on Mason's letter + the toast)
+MASON: MY LITTLE BROTHER — best man deck v16 (full speech, 50 slides, 275 clicks incl. 37 zoom clicks; closes on Mason's letter + the toast)
 
 RUN LOCALLY: double-click index.html (Chrome recommended), press F for fullscreen. Works fully offline.
 LIVE LINK (once published): https://joshgain10x.github.io/p-a7f5df81ba70/   (unlisted, no password)
@@ -42,7 +42,7 @@ sound on the click that reveals them; the rest play muted and loop.
   assets/photos/chart-wwe.jpg              slide 3, 23    landscape 4:3    Mason, WWE wrestler outfit
   assets/photos/surrey-bike.jpg            slide 3, 23    landscape 4:3    SUPPLIED: the Surrey Bike Empire (Florida surrey bike, Mason steering)
   assets/photos/nine-to-five.jpg           slide 3        landscape 16:9   Still: the 9 to 5 performance
-  assets/videos/nine-to-five.mp4           slide 3        landscape 16:9   SUPPLIED: Mason, his sister and Dad sing Dolly Parton's 9 to 5 (full clip from 0:00, 57 s, sound) [SOUND]
+  assets/videos/nine-to-five.mp4           slide 3        landscape 16:9   SUPPLIED: Mason, Lily and Dad sing Dolly Parton's 9 to 5 (full clip from 0:00, 57 s, sound) [SOUND]
   assets/photos/voice-trumpets.jpg         slide 4        portrait 9:16    Still: Mason & Immie, voice trumpets
   assets/videos/voice-trumpets.mp4         slide 4        portrait 9:16    WA clip 40: Mason & Immie's voice-trumpet bugle call, the mock memorial (sound, 24 s) [SOUND]
   assets/photos/heartfelt.jpg              slide 5        portrait 3:4     SUPPLIED: festive family photo (portrait frame) (in place)
@@ -239,3 +239,7 @@ v15 NOTES — photo loading fix (no content changes)
   only fetch clips for the current and next slide), and every file URL carries ?v=15 so a phone can't mix old
   and new files. New still for the Hyrox dress clip (assets/photos/hyrox-dress.jpg).
   Nanny Glor voice note added (slide 18, click 3).
+
+v16 NOTES
+  Sister's name filled in: Lily. The 9 to 5 caption (slide 3, click 9) now reads 'feat. Lily & Dad'; the clip label,
+  asset notes and the script stage direction say 'Mason, Lily and Dad'. File links now carry ?v=16.

@@ -88,7 +88,7 @@ const VIDEOS = {
   age4Song:       { src: 'assets/videos/age4-song.mp4', sound: true, loop: false }, // slide 18 - Mason aged 4 singing "dan nam dan nam..." (optional; photo used if missing) (landscape 4:3)
   chocAdvert:     { src: 'assets/videos/choc-advert.mp4', sound: true, loop: false }, // slide  - The early-2000s chocolate bar advert the song came from (landscape 16:9)
   hyroxDress:     { src: 'assets/videos/hyrox-dress.mp4', sound: true, loop: false }, // slide 28 - LOCKED: Mason Hyrox dress clip with song (supplied, already in place) (portrait 384x736)
-  nineToFive:     { src: 'assets/videos/nine-to-five.mp4', sound: true, loop: false }, // slide 3 - SUPPLIED: Mason, his sister and Dad sing Dolly Parton's 9 to 5 (full clip from 0:00, 57 s, sound) (landscape 16:9)
+  nineToFive:     { src: 'assets/videos/nine-to-five.mp4', sound: true, loop: false }, // slide 3 - SUPPLIED: Mason, Lily and Dad sing Dolly Parton's 9 to 5 (full clip from 0:00, 57 s, sound) (landscape 16:9)
   highHeels:      'assets/videos/high-heels.mp4',              // slide 25 - SUPPLIED: Mason in a floral dress and heels, walking up to the house (trimmed 3-15 s, muted) (portrait 9:16)
   waterloo:       { src: 'assets/videos/waterloo-trumpet.mp4', sound: true, loop: false }, // slide 49 - SUPPLIED: Mason solo voice-trumpets ABBA's Waterloo (callback to slide 5, 19.6 s, sound) (portrait 9:16)
   soloChoreo:     { src: 'assets/videos/solo-choreographing.mp4', sound: true, loop: false }, // slide 46 - SUPPLIED: Mason choreographing his own solo dance (trimmed 4-31.6 s, sound) (portrait 9:16)
@@ -127,7 +127,7 @@ const CHARTS = {
   const buildsOf = (i) => parseInt(slides[i].dataset.builds || '0', 10);
   const cuesOf = (i) => (slides[i].dataset.cues || '').split('|').filter(Boolean);
   // v15: ASSET_V cache-busts every media URL so a phone never pairs a new page with old cached files
-  const ASSET_V = '15';
+  const ASSET_V = '16';
   const entry = (v) => {
     if (v == null) return null;
     const o = Object.assign({}, typeof v === 'string' ? { src: v } : v);
