@@ -157,7 +157,7 @@
         body: JSON.stringify({ action: 'state', ...st }),
       }).catch(() => {});
     } else if (mode === 'online' && room && (phoneConnected || ov.classList.contains('open'))) {
-      fetch(`https://ntfy.sh/${room}-state/publish?message=${encodeURIComponent(JSON.stringify({ type: 'state', ...st, ts: Date.now() }))}`, { cache: 'no-store' }).catch(() => {});
+      fetch(`https://ntfy.sh/${room}-state/publish?message=${encodeURIComponent(JSON.stringify({ type: 'state', ...st, ts: Date.now() }))}`, { cache: 'no-store', mode: 'no-cors', referrerPolicy: 'no-referrer' }).catch(() => {});
     }
   }
 

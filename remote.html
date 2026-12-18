@@ -176,7 +176,7 @@
         body: JSON.stringify(payload),
       }).catch(() => setConn(false));
     } else {
-      fetch(`https://ntfy.sh/${room}-cmd/publish?message=${encodeURIComponent(JSON.stringify({ type: 'cmd', ...payload, ts: Date.now() }))}`, { cache: 'no-store' }).catch(() => setConn(false));
+      fetch(`https://ntfy.sh/${room}-cmd/publish?message=${encodeURIComponent(JSON.stringify({ type: 'cmd', ...payload, ts: Date.now() }))}`, { cache: 'no-store', mode: 'no-cors', referrerPolicy: 'no-referrer' }).catch(() => setConn(false));
     }
   }
 
@@ -215,7 +215,7 @@
   document.addEventListener('visibilitychange', () => {
     if (document.visibilityState === 'visible') {
       keepAwake();
-      if (mode === 'local') fetch('/api/state', { cache: 'no-store' }).then(r => r.json()).then(st => { state = st; render(); }).catch(() => {});
+      if (mode === 'local') fetch('/api/state', { cache: 'no-store', mode: 'no-cors', referrerPolicy: 'no-referrer' }).then(r => r.json()).then(st => { state = st; render(); }).catch(() => {});
     }
   });
   keepAwake();
@@ -246,7 +246,7 @@
     // Fallback state poll ONLY if SSE is down (covers iOS Safari sleep/wake)
     setInterval(() => {
       if (!sseOk) {
-        fetch('/api/state', { cache: 'no-store' }).then(r => r.json()).then(st => { state = st; render(); }).catch(() => {});
+        fetch('/api/state', { cache: 'no-store', mode: 'no-cors', referrerPolicy: 'no-referrer' }).then(r => r.json()).then(st => { state = st; render(); }).catch(() => {});
       }
     }, 1500);
   }
@@ -257,7 +257,7 @@
       sse = new EventSource(`https://ntfy.sh/${room}-state/sse`);
       sse.onopen = () => {
         setConn(true, 'Live · Connected');
-        fetch(`https://ntfy.sh/${room}-cmd/publish?message=${encodeURIComponent(JSON.stringify({ type: 'hello', ts: Date.now() }))}`, { cache: 'no-store' }).catch(() => {});
+        fetch(`https://ntfy.sh/${room}-cmd/publish?message=${encodeURIComponent(JSON.stringify({ type: 'hello', ts: Date.now() }))}`, { cache: 'no-store', mode: 'no-cors', referrerPolicy: 'no-referrer' }).catch(() => {});
       };
       sse.onmessage = (ev) => {
         try {
@@ -281,7 +281,7 @@
   }
 
   // Load local offline notes-data.json first
-  fetch('./assets/notes-data.json?v=34', { cache: 'no-store' })
+  fetch('./assets/notes-data.json?v=34', { cache: 'no-store', mode: 'no-cors', referrerPolicy: 'no-referrer' })
     .then((r) => r.json())
     .then((data) => {
       slides = data;
