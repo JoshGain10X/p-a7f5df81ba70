@@ -713,3 +713,15 @@
 .s-puddle .pd-l2{font-size:92px;font-weight:900;line-height:1.02;color:var(--red);margin-top:18px}
 .s-puddle .pd-l3{font-size:44px;line-height:1.28;color:var(--ink);margin-top:38px}
 .s-puddle .pd-l3 strong{font-weight:900;color:var(--red)}
+
+/* v32: Santa list split (b4 = 4 requested items, b5 = 3 ballet-zero lines) + expanded iMessage thread */
+.s-santa.b4 .santa-list .r.tz{opacity:0 !important;transform:translateX(-16px) !important}
+.s-santa.b5 .santa-list .r.tz,.s-santa.b6 .santa-list .r.tz,.s-santa.b7 .santa-list .r.tz{opacity:1 !important;transform:none !important}
+.s-santa .santa-list .tz{transition-delay:.05s !important}
+.s-santa .santa-list .tz.z2{transition-delay:.3s !important}
+.s-santa .santa-list .tz.z3{transition-delay:.55s !important}
+.s-texts .im{top:185px;height:875px}
+.s-texts .im-head{padding:18px 0 12px}
+.s-texts .im-av{width:54px;height:54px;font-size:26px}
+.s-texts .im-body{padding:18px 20px;gap:10px}
+.s-texts .im-b{font-size:23px;line-height:1.24;padding:12px 18px;border-radius:24px;max-width:84%}
