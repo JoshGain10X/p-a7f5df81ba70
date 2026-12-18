@@ -660,3 +660,15 @@
 .s-age4 .a4-close p span{color:var(--red)}
 .s-age4 .a4-close p.muted{font-size:38px;font-weight:700}
 .s-age4 .a4-next{display:inline-block;margin-top:14px;font-family:'Special Elite',monospace;font-size:28px;letter-spacing:.08em;color:#fff;background:var(--red);padding:14px 22px;border-radius:8px}
+
+/* v30: slide 11 Getting to know Immie (Gorman hub-and-spoke diagram) */
+.s-gorman .gm-svg{position:absolute;inset:0;width:1920px;height:1080px;pointer-events:none}
+.s-gorman .gm-ln{stroke:var(--ink);stroke-width:8;stroke-linecap:round}
+.s-gorman .gm-ln.gm-red{stroke:var(--red);stroke-width:10}
+.s-gorman .gm-arr{fill:var(--red)}
+.s-gorman .gm-hub{position:absolute;left:740px;top:415px;width:440px;height:220px;border-radius:110px;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;font-size:58px;font-weight:900;line-height:1.02;letter-spacing:.02em;box-shadow:0 16px 36px rgba(0,0,0,.22)}
+.s-gorman .gm-node{position:absolute;background:#fff;border:6px solid var(--ink);border-radius:20px;padding:28px 36px;font-size:44px;font-weight:900;line-height:1.08;text-align:center;box-shadow:0 10px 26px rgba(0,0,0,.11)}
+.s-gorman .n1{left:140px;top:295px;width:420px}
+.s-gorman .n2{left:1360px;top:295px;width:440px}
+.s-gorman .n3{left:360px;top:775px;width:420px}
+.s-gorman .n4{left:1080px;top:745px;width:540px;background:var(--red);border-color:var(--red);color:#fff;font-size:54px;padding:30px 36px}
