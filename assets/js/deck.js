@@ -134,7 +134,7 @@ const CHARTS = {
   const buildsOf = (i) => parseInt(slides[i].dataset.builds || '0', 10);
   const cuesOf = (i) => (slides[i].dataset.cues || '').split('|').filter(Boolean);
   // v15: ASSET_V cache-busts every media URL so a phone never pairs a new page with old cached files
-  const ASSET_V = '36';
+  const ASSET_V = '37';
   const entry = (v) => {
     if (v == null) return null;
     const o = Object.assign({}, typeof v === 'string' ? { src: v } : v);
@@ -293,13 +293,25 @@ const CHARTS = {
       if (want) {
         if (v._fade) { cancelAnimationFrame(v._fade); v._fade = null; v.volume = 1; }
         const fig = v.closest('figure.mute-settled');
-        if (fig && v.tagName === 'VIDEO') v.muted = !(zq ? zq.list[zq.i] === fig : playAt(v) === step);
+        if (fig && v.tagName === 'VIDEO') {
+          v.muted = !(zq ? zq.list[zq.i] === fig : playAt(v) === step);
+          v.volume = 1;
+        } else if (v.dataset.sound && v.tagName === 'VIDEO') {
+          v.muted = false;
+          v.volume = 1;
+        }
         if (v.paused && !v.ended) {
           const pr = v.play();
           if (pr && pr.catch) pr.catch(() => {
-            // autoplay with sound refused (no tap/key yet): play muted, unmute on the next tap/key
-            if (v.dataset.sound && !v.muted && v.tagName === 'VIDEO') { v.muted = true; v.dataset.wantSound = '1'; v.play().catch(() => {}); }
-            else if (v.tagName === 'AUDIO') v.dataset.retry = '1';   // try again on the next tap/key
+            // autoplay with sound refused (no tap/key yet): play muted, show clear pill, unmute on next tap/key
+            if (v.dataset.sound && !v.muted && v.tagName === 'VIDEO') {
+              v.muted = true; v.dataset.wantSound = '1';
+              if (typeof showSoundPill === 'function') showSoundPill();
+              v.play().catch(() => {});
+            } else if (v.tagName === 'AUDIO') {
+              v.dataset.retry = '1';
+              if (typeof showSoundPill === 'function') showSoundPill();
+            }
           });
         }
       } else if (v.tagName === 'AUDIO') {
@@ -322,20 +334,59 @@ const CHARTS = {
     };
     m._fade = requestAnimationFrame(tick);
   }
-  // Autoplay unlock: on the first tap/click/key, silently prime every audio element inside that gesture
-  // (needed on iOS/Safari), so later cues can start with sound the instant their click lands.
-  let unlocked = false;
+  // Floating pill shown ONLY if browser autoplay policy blocks sound before first click
+  let soundPill = null;
+  function showSoundPill() {
+    if (!soundPill) {
+      soundPill = document.createElement('button');
+      soundPill.id = 'sound-pill';
+      soundPill.type = 'button';
+      soundPill.textContent = '🔇 Click or tap anywhere to enable sound';
+      soundPill.style.cssText = 'position:fixed;left:50%;bottom:26px;transform:translateX(-50%);z-index:9500;background:#c62828;color:#fff;border:2px solid #fff;border-radius:999px;padding:12px 24px;font:800 16px/1 system-ui,-apple-system,sans-serif;box-shadow:0 12px 32px rgba(0,0,0,.45);cursor:pointer';
+      soundPill.addEventListener('click', (ev) => { ev.stopPropagation(); unlockAudio(); });
+      document.body.appendChild(soundPill);
+    }
+    soundPill.style.display = 'block';
+  }
+  function hideSoundPill() { if (soundPill) soundPill.style.display = 'none'; }
+
+  // Autoplay unlock: prime EVERY <audio> AND <video data-sound="1"> inside a real user gesture
+  // (Mac click/key OR #rm-go "Unlock TV Sound & Go Fullscreen"), so Phone Remote SSE clicks play with full sound.
   function unlockAudio() {
-    document.querySelectorAll('video[data-want-sound]').forEach((v) => { v.muted = false; delete v.dataset.wantSound; });
-    document.querySelectorAll('audio[data-retry]').forEach((a) => { delete a.dataset.retry; a.play().catch(() => {}); });
-    if (unlocked) return;
-    unlocked = true;
-    document.querySelectorAll('audio').forEach((a) => {
-      if (!a.paused) return;
-      a.muted = true;
-      const pr = a.play();
-      const done = () => { if (!a.dataset.retry && playAt(a) > step || a.closest('.slide') !== slides[cur]) { a.pause(); try { a.currentTime = 0; } catch (e) {} } a.muted = false; };
-      if (pr && pr.then) pr.then(done, () => { a.muted = false; unlocked = false; }); else done();
+    hideSoundPill();
+    document.querySelectorAll('video[data-want-sound]').forEach((v) => {
+      v.muted = false; v.volume = 1; delete v.dataset.wantSound;
+      v.play().catch(() => {});
+    });
+    document.querySelectorAll('audio[data-retry]').forEach((a) => {
+      delete a.dataset.retry; a.muted = false; a.volume = 1;
+      a.play().catch(() => {});
+    });
+    document.querySelectorAll('audio, video[data-sound="1"]').forEach((el) => {
+      if (el.dataset.unlocked === '1') return;
+      const onCur = el.closest('.slide') === slides[cur];
+      const stopHost = el.closest('[data-stop]');
+      const wantNow = onCur && step >= playAt(el) && !(stopHost && step >= +stopHost.dataset.stop);
+      if (wantNow) {
+        const fig = el.closest('figure.mute-settled');
+        if (!fig || (zq ? zq.list[zq.i] === fig : playAt(el) === step)) {
+          el.muted = false; el.volume = 1;
+        }
+        el.dataset.unlocked = '1';
+        el.play().catch(() => { delete el.dataset.unlocked; });
+        return;
+      }
+      if (!el.paused) { el.dataset.unlocked = '1'; return; }
+      el.muted = true;
+      const pr = el.play();
+      const done = () => {
+        el.pause();
+        try { el.currentTime = 0; } catch (e) {}
+        el.muted = false;
+        el.volume = 1;
+        el.dataset.unlocked = '1';
+      };
+      if (pr && pr.then) pr.then(done, () => { el.muted = false; el.volume = 1; }); else done();
     });
   }
   ['pointerdown', 'touchend', 'keydown', 'click'].forEach((ev) => document.addEventListener(ev, unlockAudio, true));
@@ -724,5 +775,5 @@ const CHARTS = {
   const m = /^#(\d+)(?:\.(\d+))?$/.exec(location.hash || '');
   show(m ? parseInt(m[1], 10) - 1 : 0, m && m[2] ? parseInt(m[2], 10) : 0, { instant: true });
   // expose a tiny API for testing
-  window.deck = { next, prev, show, get state() { return { slide: cur + 1, step, builds: buildsOf(cur), zoom: zq ? zq.i + 1 : 0 }; } };
+  window.deck = { next, prev, show, unlockAudio, get state() { return { slide: cur + 1, step, builds: buildsOf(cur), zoom: zq ? zq.i + 1 : 0 }; } };
 })();

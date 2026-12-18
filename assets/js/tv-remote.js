@@ -59,7 +59,7 @@
         <button class="rm-btn" id="rm-go" type="button">Unlock TV Sound &amp; Go Fullscreen</button>
         <div class="rm-sub">
           <span>Press <b>R</b> any time to toggle · <b>Esc</b> to close</span>
-          <button class="rm-close" id="rm-close" type="button">Dismiss</button>
+          <div style="display:flex;gap:8px"><button class="rm-close" id="rm-snd" type="button">🔊 Test Sound</button><button class="rm-close" id="rm-close" type="button">Dismiss</button></div>
         </div>
       </div>
     </div>
@@ -95,20 +95,38 @@
 
   fab.addEventListener('click', (e) => { e.stopPropagation(); toggleOverlay(); });
   document.getElementById('rm-close').addEventListener('click', (e) => { e.stopPropagation(); closeOverlay(); });
-  document.getElementById('rm-go').addEventListener('click', (e) => {
-    e.stopPropagation();
-    // 1. Unlock WebAudio + HTMLMedia audio cleanly
+  function playTestChime() {
     try {
       const AC = window.AudioContext || window.webkitAudioContext;
-      if (AC) {
-        const ctx = new AC();
+      if (!AC) return;
+      const ctx = new AC();
+      const now = ctx.currentTime;
+      [523.25, 659.25].forEach((freq, idx) => {
         const osc = ctx.createOscillator();
         const g = ctx.createGain();
-        g.gain.value = 0.0001;
+        osc.type = 'sine';
+        osc.frequency.value = freq;
+        g.gain.setValueAtTime(0.001, now + idx * 0.09);
+        g.gain.exponentialRampToValueAtTime(0.14, now + idx * 0.09 + 0.02);
+        g.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.09 + 0.14);
         osc.connect(g); g.connect(ctx.destination);
-        osc.start(); osc.stop(ctx.currentTime + 0.02);
-      }
+        osc.start(now + idx * 0.09);
+        osc.stop(now + idx * 0.09 + 0.15);
+      });
     } catch (_) {}
+  }
+
+  document.getElementById('rm-snd').addEventListener('click', (e) => {
+    e.stopPropagation();
+    if (window.deck && window.deck.unlockAudio) window.deck.unlockAudio();
+    playTestChime();
+  });
+
+  document.getElementById('rm-go').addEventListener('click', (e) => {
+    e.stopPropagation();
+    // 1. Unlock EVERY <video data-sound="1"> and <audio> element + play audible confirmation chime
+    if (window.deck && window.deck.unlockAudio) window.deck.unlockAudio();
+    playTestChime();
     // 2. Request fullscreen on TV
     try {
       if (!document.fullscreenElement && document.documentElement.requestFullscreen) {
