@@ -1,6 +1,7 @@
 /* TV Remote Sync + Offline QR Pairing Overlay (local server.py OR online ntfy.sh relay). */
 (function () {
   'use strict';
+  if (location.protocol === 'file:') return;
 
   const qs = new URLSearchParams(location.search);
   let mode = 'offline-checking'; // 'local' | 'online'
@@ -155,7 +156,7 @@
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ action: 'state', ...st }),
       }).catch(() => {});
-    } else if (mode === 'online' && room) {
+    } else if (mode === 'online' && room && (phoneConnected || ov.classList.contains('open'))) {
       fetch(`https://ntfy.sh/${room}-state`, {
         method: 'POST',
         body: JSON.stringify({ type: 'state', ...st, ts: Date.now() }),
