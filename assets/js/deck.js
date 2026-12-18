@@ -12,6 +12,7 @@
    .jpg / .jpeg / .png / .webp all work — just make the path match.
    ========================================================================== */
 const PHOTOS = {
+  danNamRecon:    { src: 'assets/photos/dan-nam-reconstruction.jpg', pos: '50% 50%' },
   heartfelt:      { src: 'assets/photos/heartfelt.jpg', pos: '50% 45%' }, // slide 5 - SUPPLIED: festive family photo (portrait frame) (in place) (portrait 3:4)
   daNams:         { src: 'assets/photos/da-nams-bed.jpg', pos: '50% 55%' }, // slide 2 - SUPPLIED: toddler Mason upside down mid-laugh - "Da nams on the bed" (deliberately upside down) (portrait 3:4)
   titleKids:      { src: 'assets/photos/title-kids.jpg', pos: '50% 45%' }, // slide 1 - SUPPLIED: three kids on the stairs (title photo) (landscape ~6:5)
@@ -136,7 +137,7 @@ const CHARTS = {
   const buildsOf = (i) => parseInt(slides[i].dataset.builds || '0', 10);
   const cuesOf = (i) => (slides[i].dataset.cues || '').split('|').filter(Boolean);
   // v15: ASSET_V cache-busts every media URL so a phone never pairs a new page with old cached files
-  const ASSET_V = '44';
+  const ASSET_V = '45';
   const entry = (v) => {
     if (v == null) return null;
     const o = Object.assign({}, typeof v === 'string' ? { src: v } : v);

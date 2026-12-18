@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en-GB">
 <head>
+<link rel="icon" href="data:,">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -419,7 +420,7 @@
     setConn(true, 'Live · Online');
   }
 
-  fetch('./assets/notes-data.json?v=44', { cache: 'no-store' })
+  fetch('./assets/notes-data.json?v=45', { cache: 'no-store' })
     .then((r) => r.json())
     .then((data) => {
       slides = data;
