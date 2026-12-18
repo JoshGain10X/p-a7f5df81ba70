@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>Speech Remote — Mason's Best Man</title>
+<style>
+  :root{--bg:#0c0e13;--card:#151822;--card2:#1c202d;--ink:#f5f6fa;--muted:#9aa1b2;--red:#d32f2f;--amber:#ffca28;--green:#4caf50;--border:rgba(255,255,255,.1)}
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0;height:100%;height:100dvh;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,sans-serif;overflow:hidden;touch-action:manipulation}
+  .app{display:flex;flex-direction:column;height:100%;height:100dvh;padding-top:env(safe-area-inset-top)}
+
+  /* Top bar */
+  .top{flex:none;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 14px;background:var(--card);border-bottom:1px solid var(--border)}
+  .conn{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--muted)}
+  .dot{width:9px;height:9px;border-radius:50%;background:var(--amber)}
+  .conn.ok{color:#81c784}.conn.ok .dot{background:var(--green)}
+  .pos{font-size:14px;font-weight:800;letter-spacing:.01em;color:#fff;text-align:center}
+  .pos small{display:block;font-size:11px;font-weight:600;color:var(--muted)}
+  .top-r{display:flex;align-items:center;gap:6px}
+  .tmr{background:var(--card2);border:1px solid var(--border);color:#fff;border-radius:9px;padding:6px 10px;font:700 13px/1 ui-monospace,SFMono-Regular,Menlo,monospace;cursor:pointer}
+  .tmr.run{border-color:rgba(76,175,80,.6);color:#a5d6a7}
+  .jmp-btn{background:var(--card2);border:1px solid var(--border);color:#fff;border-radius:9px;padding:6px 10px;font-size:12px;font-weight:700;cursor:pointer}
+
+  /* Slide title + NEXT CLICK preview */
+  .meta{flex:none;padding:10px 14px 8px;background:#11141d;border-bottom:1px solid var(--border)}
+  .stitle{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:#90caf9;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-bottom:7px}
+  .next-box{background:rgba(255,202,40,.11);border:1px solid rgba(255,202,40,.35);border-left:4px solid var(--amber);border-radius:10px;padding:8px 11px;font-size:14px;line-height:1.25;color:#fff3cd}
+  .next-box b{color:var(--amber);font-size:11px;letter-spacing:.1em;text-transform:uppercase;display:block;margin-bottom:2px}
+
+  /* Speaker notes */
+  .notes{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:14px 16px 20px;font-size:18px;line-height:1.5;color:#cfd4e0}
+  .notes p{margin:0 0 12px;padding:10px 12px;border-radius:10px;background:rgba(255,255,255,.025);border-left:3px solid transparent;transition:background .15s,border-color .15s}
+  .notes p.active{background:rgba(211,47,47,.16);border-left-color:#ff5252;color:#fff;font-weight:500}
+  .notes p.past{opacity:.48}
+  .notes b.ck{display:inline-block;min-width:22px;text-align:center;background:#262b3b;color:#ff8a80;font-size:12px;font-weight:800;border-radius:6px;padding:1px 6px;margin-right:6px;vertical-align:1px}
+  .notes p.active b.ck{background:#d32f2f;color:#fff}
+  .notes em{color:#ffd54f;font-style:italic}
+
+  /* Bottom thumb bar */
+  .bar{flex:none;display:flex;gap:10px;padding:10px 12px calc(12px + env(safe-area-inset-bottom));background:var(--card);border-top:1px solid var(--border)}
+  .btn{border:0;border-radius:16px;height:70px;font-size:20px;font-weight:900;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;user-select:none;transition:transform .08s,filter .08s}
+  .btn:active{transform:scale(.97);filter:brightness(1.12)}
+  .btn-back{flex:0 0 31%;background:#232838;color:#e0e4f0;border:1px solid rgba(255,255,255,.14);font-size:17px}
+  .btn-next{flex:1;background:var(--red);color:#fff;box-shadow:0 8px 24px rgba(211,47,47,.42);font-size:22px;letter-spacing:.03em}
+
+  /* Jump drawer */
+  .drawer{position:fixed;inset:0;z-index:50;background:rgba(8,10,14,.85);display:none;flex-direction:column;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+  .drawer.open{display:flex}
+  .dr-head{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;background:var(--card);border-bottom:1px solid var(--border);font-weight:800;font-size:16px}
+  .dr-list{flex:1;overflow-y:auto;padding:8px 12px}
+  .dr-item{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:var(--card);border:1px solid var(--border);color:#fff;border-radius:12px;padding:12px 14px;margin-bottom:8px;font-size:15px;font-weight:700;cursor:pointer}
+  .dr-item.cur{border-color:#ff5252;background:rgba(211,47,47,.2)}
+  .dr-n{flex:none;width:30px;height:30px;border-radius:8px;background:#262b3b;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:900;color:#ff8a80}
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="top">
+    <div class="conn" id="conn"><span class="dot"></span><span id="ctxt">Connecting…</span></div>
+    <div class="pos" id="pos">Slide 1 / 53<small id="cpos">Click 0 / 0</small></div>
+    <div class="top-r">
+      <button class="tmr" id="tmr" type="button" title="Tap to start/pause, double-tap to reset">00:00</button>
+      <button class="jmp-btn" id="jmp" type="button">Jump</button>
+    </div>
+  </div>
+  <div class="meta">
+    <div class="stitle" id="stitle">Loading slide…</div>
+    <div class="next-box" id="nextbox"><b>NEXT CLICK →</b><span id="nexttxt">—</span></div>
+  </div>
+  <div class="notes" id="notes">Loading speaker notes…</div>
+  <div class="bar">
+    <button class="btn btn-back" id="b-prev" type="button">← BACK</button>
+    <button class="btn btn-next" id="b-next" type="button">NEXT →</button>
+  </div>
+</div>
+
+<div class="drawer" id="drawer">
+  <div class="dr-head">
+    <span>Jump to Slide</span>
+    <button class="jmp-btn" id="dr-close" type="button">Close</button>
+  </div>
+  <div class="dr-list" id="dr-list"></div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+  const qs = new URLSearchParams(location.search);
+  const room = qs.get('room') || '';
+  const mode = room ? 'online' : 'local';
+
+  let slides = [];
+  let state = { slide: 1, step: 0, builds: 0, zoom: 0 };
+  let sse = null;
+  let sseOk = false;
+
+  const connEl = document.getElementById('conn');
+  const ctxtEl = document.getElementById('ctxt');
+  const posEl = document.getElementById('pos');
+  const stitleEl = document.getElementById('stitle');
+  const nexttxtEl = document.getElementById('nexttxt');
+  const notesEl = document.getElementById('notes');
+  const drawerEl = document.getElementById('drawer');
+  const drListEl = document.getElementById('dr-list');
+
+  function setConn(ok, label) {
+    sseOk = !!ok;
+    connEl.classList.toggle('ok', sseOk);
+    ctxtEl.textContent = label || (sseOk ? (mode === 'local' ? 'Local · Connected' : 'Live · Connected') : 'Reconnecting…');
+  }
+
+  function render() {
+    const total = slides.length || 53;
+    const s = slides[state.slide - 1] || { slide: state.slide, title: `Slide ${state.slide}`, builds: state.builds || 0, cues: [], notes: '' };
+    const totalBuilds = s.builds || state.builds || 0;
+    posEl.innerHTML = `Slide ${state.slide} / ${total}<small>Click ${state.step} / ${totalBuilds}${state.zoom ? ' · Zoomed' : ''}</small>`;
+    stitleEl.textContent = `${state.slide}. ${s.title}`;
+
+    // Next click preview
+    let nxt = '';
+    if (state.zoom) {
+      nxt = 'Settle photo into frame';
+    } else if (state.step < totalBuilds) {
+      const label = (s.cues && s.cues[state.step]) ? s.cues[state.step] : `Build ${state.step + 1}`;
+      nxt = `Click ${state.step + 1}: ${label}`;
+    } else {
+      const ns = slides[state.slide];
+      nxt = ns ? `Next slide → ${ns.slide}. ${ns.title}` : 'End of speech';
+    }
+    nexttxtEl.textContent = nxt;
+
+    // Speaker notes with active click highlight
+    if (notesEl.dataset.slide !== String(state.slide)) {
+      notesEl.dataset.slide = String(state.slide);
+      notesEl.innerHTML = s.notes || '<p><em>No speaker notes for this slide.</em></p>';
+    }
+    let activeP = null;
+    notesEl.querySelectorAll('p').forEach((p) => {
+      const b = p.querySelector('b.ck');
+      const n = b ? parseInt(b.textContent.trim(), 10) : -1;
+      p.classList.toggle('active', n === state.step);
+      p.classList.toggle('past', n >= 0 && n < state.step);
+      if (n === state.step) activeP = p;
+    });
+    if (activeP) {
+      try { activeP.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); } catch (_) {}
+    }
+
+    // Highlight active slide in jump drawer
+    drListEl.querySelectorAll('.dr-item').forEach((el, idx) => el.classList.toggle('cur', idx === state.slide - 1));
+  }
+
+  function buildDrawer() {
+    drListEl.innerHTML = slides.map((s) =>
+      `<button class="dr-item" data-s="${s.slide}" type="button"><span class="dr-n">${s.slide}</span><span>${s.title}</span></button>`
+    ).join('');
+    drListEl.querySelectorAll('.dr-item').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const target = parseInt(btn.dataset.s, 10);
+        sendCmd('goto', { slide: target, step: 0 });
+        drawerEl.classList.remove('open');
+      });
+    });
+  }
+
+  function sendCmd(action, extra) {
+    if (navigator.vibrate) try { navigator.vibrate(14); } catch (_) {}
+    const payload = Object.assign({ action }, extra || {});
+    if (mode === 'local') {
+      fetch('/api/cmd', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload),
+      }).catch(() => setConn(false));
+    } else {
+      fetch(`https://ntfy.sh/${room}-cmd`, {
+        method: 'POST',
+        body: JSON.stringify({ type: 'cmd', ...payload, ts: Date.now() }),
+      }).catch(() => setConn(false));
+    }
+  }
+
+  document.getElementById('b-next').addEventListener('click', () => sendCmd('next'));
+  document.getElementById('b-prev').addEventListener('click', () => sendCmd('prev'));
+  document.getElementById('jmp').addEventListener('click', () => drawerEl.classList.add('open'));
+  document.getElementById('dr-close').addEventListener('click', () => drawerEl.classList.remove('open'));
+
+  // Speech timer (tap = start/pause, double-tap = reset)
+  const tmrEl = document.getElementById('tmr');
+  let sec = 0, running = false, iv = null, lastTap = 0;
+  function fmt(s) { return String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0'); }
+  tmrEl.addEventListener('click', () => {
+    const now = Date.now();
+    if (now - lastTap < 350) {
+      running = false; clearInterval(iv); sec = 0; tmrEl.textContent = '00:00'; tmrEl.classList.remove('run');
+      lastTap = 0; return;
+    }
+    lastTap = now;
+    running = !running;
+    tmrEl.classList.toggle('run', running);
+    if (running) {
+      iv = setInterval(() => { sec++; tmrEl.textContent = fmt(sec); }, 1000);
+    } else {
+      clearInterval(iv);
+    }
+  });
+
+  // Wake Lock so iPhone stays awake
+  let wl = null;
+  async function keepAwake() {
+    if ('wakeLock' in navigator) {
+      try { wl = await navigator.wakeLock.request('screen'); } catch (_) {}
+    }
+  }
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'visible') {
+      keepAwake();
+      if (mode === 'local') fetch('/api/state', { cache: 'no-store' }).then(r => r.json()).then(st => { state = st; render(); }).catch(() => {});
+    }
+  });
+  keepAwake();
+
+  // Connect real-time sync
+  function startLocal() {
+    function connect() {
+      if (sse) try { sse.close(); } catch (_) {}
+      sse = new EventSource('/api/events?role=phone');
+      sse.onopen = () => setConn(true, 'Local · Connected');
+      sse.onmessage = (ev) => {
+        try {
+          const msg = JSON.parse(ev.data);
+          if (msg.type === 'state') {
+            setConn(true, 'Local · Connected');
+            state = msg;
+            render();
+          }
+        } catch (_) {}
+      };
+      sse.onerror = () => {
+        setConn(false, 'Reconnecting…');
+        try { sse.close(); } catch (_) {}
+        setTimeout(connect, 1200);
+      };
+    }
+    connect();
+    // Fallback state poll ONLY if SSE is down (covers iOS Safari sleep/wake)
+    setInterval(() => {
+      if (!sseOk) {
+        fetch('/api/state', { cache: 'no-store' }).then(r => r.json()).then(st => { state = st; render(); }).catch(() => {});
+      }
+    }, 1500);
+  }
+
+  function startOnline() {
+    function connect() {
+      if (sse) try { sse.close(); } catch (_) {}
+      sse = new EventSource(`https://ntfy.sh/${room}-state/sse`);
+      sse.onopen = () => {
+        setConn(true, 'Live · Connected');
+        fetch(`https://ntfy.sh/${room}-cmd`, { method: 'POST', body: JSON.stringify({ type: 'hello', ts: Date.now() }) }).catch(() => {});
+      };
+      sse.onmessage = (ev) => {
+        try {
+          const outer = JSON.parse(ev.data);
+          if (outer.event !== 'message' || !outer.message) return;
+          const msg = JSON.parse(outer.message);
+          if (msg.type === 'state') {
+            setConn(true, 'Live · Connected');
+            state = msg;
+            render();
+          }
+        } catch (_) {}
+      };
+      sse.onerror = () => {
+        setConn(false, 'Reconnecting…');
+        try { sse.close(); } catch (_) {}
+        setTimeout(connect, 2000);
+      };
+    }
+    connect();
+  }
+
+  // Load local offline notes-data.json first
+  fetch('./assets/notes-data.json?v=34', { cache: 'no-store' })
+    .then((r) => r.json())
+    .then((data) => {
+      slides = data;
+      buildDrawer();
+      render();
+    })
+    .catch(() => { notesEl.innerHTML = '<p><em>Could not load notes-data.json.</em></p>'; });
+
+  if (mode === 'local') startLocal(); else startOnline();
+})();
+</script>
+</body>
+</html>

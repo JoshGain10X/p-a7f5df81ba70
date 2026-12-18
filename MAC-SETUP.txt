@@ -1,0 +1,28 @@
+MASON'S BEST MAN SPEECH — WEDDING-DAY MAC + TV + iPHONE CHECKLIST
+=================================================================
+Works 100% OFFLINE — no venue Wi-Fi and no mobile signal needed.
+
+1. CONNECT MAC TO iPHONE (DIRECT LOCAL LINK)
+   - On your iPhone: Settings -> Personal Hotspot -> Allow Others to Join: ON.
+   - On your MacBook: join your iPhone's Personal Hotspot Wi-Fi.
+   (Even with zero 4G/5G signal, this creates a direct local Wi-Fi link between iPhone and Mac!)
+
+2. PLUG MAC INTO SAMSUNG TV (HDMI + SOUND)
+   - Plug the HDMI cable from your MacBook into the Samsung Smart TV.
+   - On your Mac: System Settings -> Sound -> Output -> select the Samsung TV.
+   - Drag the browser window onto the TV screen (or mirror displays).
+
+3. START THE OFFLINE SERVER
+   - Double-click  Start-Presentation.command  inside this deck folder.
+   - First time on macOS: if Gatekeeper asks, Right-click -> Open -> Open.
+   - Leave the Terminal window running in the background; Chrome/Safari opens automatically with the QR pairing screen.
+
+4. PAIR YOUR iPHONE & UNLOCK TV SOUND
+   - Point your iPhone camera at the QR code on the TV and tap the link.
+   - Watch the TV badge turn green: "iPhone Connected ✓".
+   - On the Mac/TV, click the big red button: "Unlock TV Sound & Go Fullscreen".
+
+5. PRESENT!
+   - Hold your iPhone for Speaker Notes, NEXT CLICK preview, Speech Timer, and giant NEXT / BACK buttons.
+   - Press  R  on the Mac keyboard any time to re-show (or hide) the QR code.
+   - Backup: Mac arrow keys / Spacebar always work too.
