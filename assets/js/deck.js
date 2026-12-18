@@ -66,7 +66,7 @@ const PHOTOS = {
   hyroxOriginal:  { src: 'assets/photos/hyrox-original.jpg', pos: '50% 45%' },
   hyroxDress:     'assets/photos/hyrox-dress.jpg',             // slide 31 - Still: first frame of the Hyrox dress clip (shows until the clip plays) (portrait 9:16)
   verdictStage:   'assets/photos/verdict-stage.jpg',           // slide 41 - Mason on stage (landscape 4:3)
-  verdictSchool:  'assets/photos/ballet-britain-card.jpg',     // slide 41 - SUPPLIED: Ballet Britain logo (swap for a photo of Mason & Immie at Ballet Britain if you have one) (landscape 4:3)
+  verdictSchool:  'assets/photos/verdict-school.jpg',     // slide 41 - SUPPLIED: Ballet Britain logo (swap for a photo of Mason & Immie at Ballet Britain if you have one) (landscape 4:3)
   verdictPartner: 'assets/photos/verdict-partner.jpg',         // slide 41 - Mason & Immie together (landscape 4:3)
   googleCriteria: 'assets/photos/google-criteria.png',         // slide 44 - Screenshot: Google results for "most powerful man in ballet" (the criteria) (landscape ~16:9)
   phaseReluctant: 'assets/photos/phase-reluctant.jpg',         // slide 49 - Still: Phase 1, reluctant (video looks forced) (portrait 9:16)
