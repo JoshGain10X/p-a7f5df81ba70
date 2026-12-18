@@ -142,7 +142,7 @@
     if (!window.deck || !cmd) return;
     if (cmd.action === 'next') window.deck.next();
     else if (cmd.action === 'prev') window.deck.prev();
-    else if (cmd.action === 'goto' && cmd.slide) window.deck.show(Math.max(0, Number(cmd.slide) - 1), Number(cmd.step || 0));
+    else if (cmd.action === 'goto' && cmd.slide) { const st = getDeckState(); const ts = Math.max(1, Number(cmd.slide)), tk = Number(cmd.step || 0); if (st.slide !== ts || st.step !== tk) window.deck.show(ts - 1, tk); }
     pushState(true);
   }
 

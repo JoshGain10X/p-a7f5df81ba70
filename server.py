@@ -3,6 +3,7 @@
 import argparse
 import http.server
 import json
+import mimetypes
 import os
 import queue
 import re
@@ -17,6 +18,14 @@ import webbrowser
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
+
+mimetypes.add_type("video/mp4", ".mp4")
+mimetypes.add_type("audio/mp4", ".m4a")
+mimetypes.add_type("audio/mpeg", ".mp3")
+mimetypes.add_type("video/webm", ".webm")
+mimetypes.add_type("video/quicktime", ".mov")
+mimetypes.add_type("image/svg+xml", ".svg")
+mimetypes.add_type("application/json", ".json")
 
 
 def detect_lan_ip():
@@ -204,6 +213,92 @@ class DeckHandler(http.server.SimpleHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(data)
 
+
+    def _serve_static_with_range(self, head_only=False):
+        path_str = self.translate_path(self.path)
+        if os.path.isdir(path_str):
+            for idx in ("index.html", "index.htm"):
+                cand = os.path.join(path_str, idx)
+                if os.path.isfile(cand):
+                    path_str = cand
+                    break
+            else:
+                return super().do_HEAD() if head_only else super().do_GET()
+        if not os.path.isfile(path_str):
+            self.send_error(404, "File not found")
+            return
+
+        file_size = os.path.getsize(path_str)
+        ctype = self.guess_type(path_str)
+        ext = os.path.splitext(path_str)[1].lower()
+        if ext == ".mp4": ctype = "video/mp4"
+        elif ext == ".m4a": ctype = "audio/mp4"
+        elif ext == ".mp3": ctype = "audio/mpeg"
+        elif ext == ".webm": ctype = "video/webm"
+        elif ext == ".mov": ctype = "video/quicktime"
+
+        range_hdr = self.headers.get("Range")
+        start, end = 0, file_size - 1
+        status = 200
+
+        if range_hdr and range_hdr.startswith("bytes="):
+            spec = range_hdr[6:].split(",")[0].strip()
+            m = re.match(r"^(\d*)-(\d*)$", spec)
+            if not m or (m.group(1) == "" and m.group(2) == ""):
+                self.send_response(416)
+                self.send_header("Content-Range", f"bytes */{file_size}")
+                self.send_header("Content-Length", "0")
+                self.end_headers()
+                return
+            if m.group(1) == "":
+                suffix = int(m.group(2))
+                start = max(0, file_size - suffix)
+                end = file_size - 1
+            else:
+                start = int(m.group(1))
+                end = int(m.group(2)) if m.group(2) != "" else file_size - 1
+            if start >= file_size or end < start:
+                self.send_response(416)
+                self.send_header("Content-Range", f"bytes */{file_size}")
+                self.send_header("Content-Length", "0")
+                self.end_headers()
+                return
+            end = min(end, file_size - 1)
+            status = 206
+
+        length = max(0, end - start + 1) if file_size > 0 else 0
+        self.send_response(status)
+        self.send_header("Content-Type", ctype)
+        self.send_header("Accept-Ranges", "bytes")
+        if status == 206:
+            self.send_header("Content-Range", f"bytes {start}-{end}/{file_size}")
+        self.send_header("Content-Length", str(length))
+        self.send_header("Cache-Control", "no-cache")
+        self.end_headers()
+        if head_only or length == 0:
+            return
+        try:
+            with open(path_str, "rb") as f:
+                f.seek(start)
+                rem = length
+                while rem > 0:
+                    chunk = f.read(min(65536, rem))
+                    if not chunk:
+                        break
+                    self.wfile.write(chunk)
+                    rem -= len(chunk)
+        except (BrokenPipeError, ConnectionResetError, OSError):
+            pass
+
+    def do_HEAD(self):
+        parsed = urllib.parse.urlparse(self.path)
+        if parsed.path.startswith("/api/"):
+            self.send_response(200)
+            self.send_header("Content-Length", "0")
+            self.end_headers()
+            return
+        self._serve_static_with_range(head_only=True)
+
     def do_OPTIONS(self):
         self.send_response(204)
         self.send_header("Access-Control-Allow-Origin", "*")
@@ -254,7 +349,7 @@ class DeckHandler(http.server.SimpleHTTPRequestHandler):
             finally:
                 HUB.unsubscribe(q)
             return
-        super().do_GET()
+        self._serve_static_with_range(head_only=False)
 
     def do_POST(self):
         parsed = urllib.parse.urlparse(self.path)
