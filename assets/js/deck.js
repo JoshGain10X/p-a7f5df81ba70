@@ -99,7 +99,7 @@ const VIDEOS = {
   hyroxOriginal:  { src: 'assets/videos/hyrox-original.mp4', sound: true, loop: false },
   hyroxDress:     { src: 'assets/videos/hyrox-dress.mp4', sound: true, loop: false }, // slide 31 - LOCKED: Mason Hyrox dress clip with song (supplied, already in place) (portrait 384x736)
   nineToFive:     { src: 'assets/videos/nine-to-five.mp4', sound: true, loop: false }, // slide 3 - SUPPLIED: Mason, Lily and Dad sing Dolly Parton's 9 to 5 (full clip from 0:00, 57 s, sound) (landscape 16:9)
-  highHeels:      'assets/videos/high-heels.mp4',              // slide 28 - SUPPLIED: Mason in a floral dress and heels, walking up to the house (trimmed 3-15 s, muted) (portrait 9:16)
+  highHeels:      { src: 'assets/videos/high-heels.mp4', sound: true, loop: false },              // slide 28 - SUPPLIED: Mason in a floral dress and heels, walking up to the house (trimmed 3-15 s, muted) (portrait 9:16)
   waterloo:       { src: 'assets/videos/waterloo-trumpet.mp4', sound: true, loop: false }, // slide 52 - SUPPLIED: Mason solo voice-trumpets ABBA's Waterloo (callback to slide 5, 19.6 s, sound) (portrait 9:16)
   soloChoreo:     { src: 'assets/videos/solo-choreographing.mp4', sound: true, loop: false }, // slide 49 - SUPPLIED: Mason choreographing his own solo dance (trimmed 4-31.6 s, sound) (portrait 9:16)
   danceInstruction:{ src: 'assets/videos/dance-instruction.mp4', sound: true, loop: false }, // slide 49 - SUPPLIED: Mason taking dance instruction in the kitchen (trimmed 13-42 s, sound) (portrait 9:16)
