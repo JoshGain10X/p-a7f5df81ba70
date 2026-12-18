@@ -63,6 +63,7 @@ const PHOTOS = {
   dreads1:        'assets/photos/dreads-1.jpg',                // slide 29 - The dreadlocks look #1 (portrait 4:5)
   dreads2:        'assets/photos/dreads-2.jpg',                // slide 29 - The dreadlocks look #2 (portrait 4:5)
   nineToFive:     'assets/photos/nine-to-five.jpg',            // slide 3 - Still: the 9 to 5 performance (landscape 16:9)
+  hyroxOriginal:  { src: 'assets/photos/hyrox-original.jpg', pos: '50% 45%' },
   hyroxDress:     'assets/photos/hyrox-dress.jpg',             // slide 31 - Still: first frame of the Hyrox dress clip (shows until the clip plays) (portrait 9:16)
   verdictStage:   'assets/photos/verdict-stage.jpg',           // slide 41 - Mason on stage (landscape 4:3)
   verdictSchool:  'assets/photos/ballet-britain-card.jpg',     // slide 41 - SUPPLIED: Ballet Britain logo (swap for a photo of Mason & Immie at Ballet Britain if you have one) (landscape 4:3)
@@ -94,6 +95,7 @@ const VIDEOS = {
   hyroxSled:      'assets/videos/hyrox-sled.mp4',              // slide 30 - WA clip 18: Mason on the Hyrox sled pull (portrait 9:16)
   danNamRecon:    { src: 'assets/videos/dan-nam-reconstruction.mp4', sound: true, loop: false }, // slide 18 - SUPPLIED: Cartoon crime-reconstruction clip synced to Nanny Glor audio (12 s, sound on while zoomed) (landscape 4:3)
   chocAdvert:     { src: 'assets/videos/choc-advert.mp4', sound: true, loop: false }, // slide  - The early-2000s chocolate bar advert the song came from (landscape 16:9)
+  hyroxOriginal:  { src: 'assets/videos/hyrox-original.mp4', sound: true, loop: false },
   hyroxDress:     { src: 'assets/videos/hyrox-dress.mp4', sound: true, loop: false }, // slide 31 - LOCKED: Mason Hyrox dress clip with song (supplied, already in place) (portrait 384x736)
   nineToFive:     { src: 'assets/videos/nine-to-five.mp4', sound: true, loop: false }, // slide 3 - SUPPLIED: Mason, Lily and Dad sing Dolly Parton's 9 to 5 (full clip from 0:00, 57 s, sound) (landscape 16:9)
   highHeels:      'assets/videos/high-heels.mp4',              // slide 28 - SUPPLIED: Mason in a floral dress and heels, walking up to the house (trimmed 3-15 s, muted) (portrait 9:16)
@@ -134,7 +136,7 @@ const CHARTS = {
   const buildsOf = (i) => parseInt(slides[i].dataset.builds || '0', 10);
   const cuesOf = (i) => (slides[i].dataset.cues || '').split('|').filter(Boolean);
   // v15: ASSET_V cache-busts every media URL so a phone never pairs a new page with old cached files
-  const ASSET_V = '37';
+  const ASSET_V = '38';
   const entry = (v) => {
     if (v == null) return null;
     const o = Object.assign({}, typeof v === 'string' ? { src: v } : v);
@@ -284,12 +286,30 @@ const CHARTS = {
     });
   }
 
+  let syncGen = 0;
+  let audioCtx = null;
+
+  function isMediaWanted(v, slideIdx) {
+    if (slideIdx !== cur) return false;
+    const stopHost = v.closest('[data-stop]');
+    return step >= playAt(v) && !(stopHost && step >= +stopHost.dataset.stop);
+  }
+
+  function killMedia(v) {
+    if (v._fade) { cancelAnimationFrame(v._fade); v._fade = null; }
+    delete v.dataset.wantSound;
+    delete v.dataset.retry;
+    try { v.pause(); } catch (e) {}
+    v.muted = true;
+    try { if (v.currentTime > 0) v.currentTime = 0; } catch (e) {}
+  }
+
   function syncVideos() {
+    const gen = ++syncGen;
     if (typeof retryFailedPhotos === 'function') retryFailedPhotos();
     slides.forEach((s, i) => s.querySelectorAll('video, audio').forEach((v) => {
       if (Math.abs(i - cur) <= 1 && v.preload !== 'auto') v.preload = 'auto';   // v15: fetch clips for this + adjacent slides
-      const stopHost = v.closest('[data-stop]');
-      const want = i === cur && step >= playAt(v) && !(stopHost && step >= +stopHost.dataset.stop);
+      const want = isMediaWanted(v, i);
       if (want) {
         if (v._fade) { cancelAnimationFrame(v._fade); v._fade = null; v.volume = 1; }
         const fig = v.closest('figure.mute-settled');
@@ -299,41 +319,38 @@ const CHARTS = {
         } else if (v.dataset.sound && v.tagName === 'VIDEO') {
           v.muted = false;
           v.volume = 1;
+        } else if (v.tagName === 'AUDIO') {
+          v.muted = false;
+          v.volume = 1;
         }
         if (v.paused && !v.ended) {
           const pr = v.play();
-          if (pr && pr.catch) pr.catch(() => {
-            // autoplay with sound refused (no tap/key yet): play muted, show clear pill, unmute on next tap/key
-            if (v.dataset.sound && !v.muted && v.tagName === 'VIDEO') {
-              v.muted = true; v.dataset.wantSound = '1';
-              if (typeof showSoundPill === 'function') showSoundPill();
-              v.play().catch(() => {});
-            } else if (v.tagName === 'AUDIO') {
-              v.dataset.retry = '1';
-              if (typeof showSoundPill === 'function') showSoundPill();
-            }
-          });
+          if (pr && pr.then) {
+            pr.then(() => {
+              // Guard against in-flight play() resolving after the user moved slides/steps
+              if (syncGen !== gen || !isMediaWanted(v, i)) killMedia(v);
+            }, () => {
+              if (syncGen !== gen || !isMediaWanted(v, i)) { killMedia(v); return; }
+              // autoplay with sound refused (no tap/key yet): play muted, show clear pill, unmute on next tap/key
+              if (v.dataset.sound && !v.muted && v.tagName === 'VIDEO') {
+                v.muted = true; v.dataset.wantSound = '1';
+                if (typeof showSoundPill === 'function') showSoundPill();
+                const pr2 = v.play();
+                if (pr2 && pr2.then) pr2.then(() => { if (syncGen !== gen || !isMediaWanted(v, i)) killMedia(v); }, () => {});
+              } else if (v.tagName === 'AUDIO') {
+                v.dataset.retry = '1';
+                if (typeof showSoundPill === 'function') showSoundPill();
+              }
+            });
+          }
         }
-      } else if (v.tagName === 'AUDIO') {
-        if (!v.paused) fadeOut(v, i === cur ? 350 : 1200);   // back = quick fade; leaving the slide = 1.2 s fade
-        else { try { v.currentTime = 0; } catch (e) {} }
-      } else if (!v.paused || v.currentTime > 0) {
-        v.pause();
-        if (v.dataset.sound || i !== cur) { try { v.currentTime = 0; } catch (e) {} }
+      } else {
+        // v38: ALWAYS forcefully pause, mute, and rewind any non-wanted video or audio (zero early-audio leaks!)
+        killMedia(v);
       }
     }));
   }
-  function fadeOut(m, ms) {
-    if (m._fade) return;
-    const v0 = m.volume, t0 = performance.now();
-    const tick = (t) => {
-      const k = Math.min(1, (t - t0) / ms);
-      try { m.volume = v0 * (1 - k); } catch (e) {}          // iOS ignores volume: it just stops at the end
-      if (k < 1) m._fade = requestAnimationFrame(tick);
-      else { m._fade = null; m.pause(); try { m.currentTime = 0; } catch (e) {} m.volume = 1; }
-    };
-    m._fade = requestAnimationFrame(tick);
-  }
+
   // Floating pill shown ONLY if browser autoplay policy blocks sound before first click
   let soundPill = null;
   function showSoundPill() {
@@ -350,43 +367,40 @@ const CHARTS = {
   }
   function hideSoundPill() { if (soundPill) soundPill.style.display = 'none'; }
 
-  // Autoplay unlock: prime EVERY <audio> AND <video data-sound="1"> inside a real user gesture
-  // (Mac click/key OR #rm-go "Unlock TV Sound & Go Fullscreen"), so Phone Remote SSE clicks play with full sound.
+  // v38 Autoplay unlock: unlock document audio policy via Web Audio ONLY + resume ONLY currently-wanted media on the active slide.
+  // NEVER calls .play() on inactive/future slides (which caused preload='auto' 1-2 slides ahead to play audio prematurely!).
   function unlockAudio() {
     hideSoundPill();
-    document.querySelectorAll('video[data-want-sound]').forEach((v) => {
-      v.muted = false; v.volume = 1; delete v.dataset.wantSound;
-      v.play().catch(() => {});
-    });
-    document.querySelectorAll('audio[data-retry]').forEach((a) => {
-      delete a.dataset.retry; a.muted = false; a.volume = 1;
-      a.play().catch(() => {});
-    });
-    document.querySelectorAll('audio, video[data-sound="1"]').forEach((el) => {
-      if (el.dataset.unlocked === '1') return;
-      const onCur = el.closest('.slide') === slides[cur];
-      const stopHost = el.closest('[data-stop]');
-      const wantNow = onCur && step >= playAt(el) && !(stopHost && step >= +stopHost.dataset.stop);
-      if (wantNow) {
-        const fig = el.closest('figure.mute-settled');
-        if (!fig || (zq ? zq.list[zq.i] === fig : playAt(el) === step)) {
-          el.muted = false; el.volume = 1;
-        }
-        el.dataset.unlocked = '1';
-        el.play().catch(() => { delete el.dataset.unlocked; });
-        return;
+    try {
+      const AC = window.AudioContext || window.webkitAudioContext;
+      if (AC) {
+        if (!audioCtx) audioCtx = new AC();
+        if (audioCtx.state === 'suspended') audioCtx.resume().catch(() => {});
+        const buf = audioCtx.createBuffer(1, 1, 22050);
+        const src = audioCtx.createBufferSource();
+        src.buffer = buf;
+        src.connect(audioCtx.destination);
+        src.start(0);
       }
-      if (!el.paused) { el.dataset.unlocked = '1'; return; }
-      el.muted = true;
-      const pr = el.play();
-      const done = () => {
-        el.pause();
-        try { el.currentTime = 0; } catch (e) {}
+    } catch (e) {}
+    const activeSlide = slides[cur];
+    if (!activeSlide) return;
+    activeSlide.querySelectorAll('video, audio').forEach((el) => {
+      if (!isMediaWanted(el, cur)) return;
+      delete el.dataset.wantSound;
+      delete el.dataset.retry;
+      const fig = el.closest('figure.mute-settled');
+      if (fig && el.tagName === 'VIDEO') {
+        el.muted = !(zq ? zq.list[zq.i] === fig : playAt(el) === step);
+      } else if (el.dataset.sound || el.tagName === 'AUDIO') {
         el.muted = false;
-        el.volume = 1;
-        el.dataset.unlocked = '1';
-      };
-      if (pr && pr.then) pr.then(done, () => { el.muted = false; el.volume = 1; }); else done();
+      }
+      el.volume = 1;
+      if (el.paused && !el.ended) {
+        const gen = syncGen;
+        const pr = el.play();
+        if (pr && pr.then) pr.then(() => { if (syncGen !== gen || !isMediaWanted(el, cur)) killMedia(el); }, () => {});
+      }
     });
   }
   ['pointerdown', 'touchend', 'keydown', 'click'].forEach((ev) => document.addEventListener(ev, unlockAudio, true));
