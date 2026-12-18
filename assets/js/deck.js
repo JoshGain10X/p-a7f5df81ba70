@@ -127,7 +127,7 @@ const CHARTS = {
   const buildsOf = (i) => parseInt(slides[i].dataset.builds || '0', 10);
   const cuesOf = (i) => (slides[i].dataset.cues || '').split('|').filter(Boolean);
   // v15: ASSET_V cache-busts every media URL so a phone never pairs a new page with old cached files
-  const ASSET_V = '28';
+  const ASSET_V = '29';
   const entry = (v) => {
     if (v == null) return null;
     const o = Object.assign({}, typeof v === 'string' ? { src: v } : v);

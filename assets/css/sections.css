@@ -437,8 +437,11 @@
 /* v11: the chart is a hand-built slide (not .gen), so the 9 to 5 overlay needs its own show/hide */
 .s4 .n5-dim,.s4 .n5-clip,.s4 .n5-cap{opacity:0;pointer-events:none;transition:opacity .4s ease,transform .5s var(--ease)}
 .s4 .n5-clip{transform:scale(.94)}
-.s4.b9:not(.b10) .n5-dim,.s4.b9:not(.b10) .n5-clip,.s4.b9:not(.b10) .n5-cap{opacity:1}
-.s4.b9:not(.b10) .n5-clip{transform:none}
+.s4.b9:not(.b11) .n5-dim,.s4.b9:not(.b11) .n5-cap{opacity:1}
+.s4.b9:not(.b10) .n5-cap{top:450px}
+.s4.b9:not(.b10) .n5-cap span:first-child{font-size:74px;margin-bottom:18px}
+.s4.b10:not(.b11) .n5-clip{opacity:1;transform:none}
+.s4 .n5-cap,.s4 .n5-cap span:first-child{transition:opacity .4s ease,top .45s var(--ease),font-size .45s var(--ease)}
 /* ===== v21: the churros sequence (slide 11): plain churros -> all sauces -> categorised -> fudge moves ===== */
 .churros .credit{position:absolute;left:130px;top:790px;font-size:20px;color:#8a857b;transition:opacity .3s}
 .churros .cq{position:absolute;left:980px;top:300px;width:820px;font-size:64px;font-weight:900;line-height:1.1;letter-spacing:-.01em}

@@ -1,4 +1,4 @@
-MASON: MY LITTLE BROTHER — best man deck v28 (full speech, 50 slides, 286 clicks incl. 44 zoom clicks; closes on Mason's letter + the toast)
+MASON: MY LITTLE BROTHER — best man deck v29 (full speech, 50 slides, 287 clicks incl. 44 zoom clicks; closes on Mason's letter + the toast)
 
 RUN LOCALLY: double-click index.html (Chrome recommended), press F for fullscreen. Works fully offline.
 LIVE LINK (once published): https://joshgain10x.github.io/p-a7f5df81ba70/   (unlisted, no password)
@@ -352,3 +352,8 @@ v28 NOTES
   Slide 18 (THE ORIGINAL PERFORMANCE): updated dan-nam-reconstruction.mp4 with circular forearm-whipping motion from
   the elbow down while keeping both feet firmly planted and the camp side-to-side hip wiggle, synced to Nanny Glor's
   12 s audio.
+
+v29 NOTES
+  Slide 3 (Mason's Career Ambitions, 9 to 5 punchline): split into two clicks — click 9 shows only the centred
+  "The only 9 to 5 he ever held down" caption with the video hidden and paused; click 10 reveals the Dolly Parton
+  video near full screen and starts it with sound. Click 11 returns to the graph; click 12 is the Ballet plummet.
