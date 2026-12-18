@@ -298,6 +298,18 @@
   },
   {
     "slide": 23,
+    "title": "MY SMOKING GUN",
+    "builds": 4,
+    "cues": [
+      "Mason tried almost every sport out there…",
+      "…and none of them ever included dance or performance.",
+      "Stamp: ALL THE GEAR, NO IDEA",
+      "Let me tell you about them."
+    ],
+    "notesHtml": "<p><b class=\"ck\">0</b> Section three: Mason the Sportsman.<br>This is my most solid evidence…</p><p><b class=\"ck\">1</b> Mason tried almost every sport out there…</p><p><b class=\"ck\">2</b> …and none of them ever included dance or performance.</p><p><b class=\"ck\">3</b> In fact, he tried so many he got the tag: &ldquo;All the Gear, No Idea.&rdquo;</p><p><b class=\"ck\">4</b> Let me tell you about them.</p>"
+  },
+  {
+    "slide": 24,
     "title": "ICE HOCKEY",
     "builds": 4,
     "cues": [
@@ -306,10 +318,10 @@
       "Mum and Dad bought all the kit",
       "Never went back"
     ],
-    "notesHtml": "<p><b class=\"ck\">0</b> Well, let me move on to my smoking gun.<br>Mason the Sportsman — he has tried every sport under the sun… none of them dance.<br>Mason tried so many sports he actually started to pick up the name of &ldquo;All the Gear, No Idea&rdquo;… let me show you.<br>Starting with ice hockey.</p><p><b class=\"ck\">1</b> He did it for a few weeks.</p><p><b class=\"ck\">2</b> Loved it.</p><p><b class=\"ck\">3</b> Made Mum and Dad buy all the kit.</p><p><b class=\"ck\">4</b> And then… never went back.</p>"
+    "notesHtml": "<p><b class=\"ck\">0</b> Starting with ice hockey.</p><p><b class=\"ck\">1</b> He did it for a few weeks.</p><p><b class=\"ck\">2</b> Loved it.</p><p><b class=\"ck\">3</b> Made Mum and Dad buy all the kit.</p><p><b class=\"ck\">4</b> And then… never went back.</p>"
   },
   {
-    "slide": 24,
+    "slide": 25,
     "title": "CRICKET",
     "builds": 5,
     "cues": [
@@ -322,7 +334,7 @@
     "notesHtml": "<p><b class=\"ck\">0</b> Cricket was different, though.</p><p><b class=\"ck\">1</b> Mason was one of the four best cricketers at school…</p><p><b class=\"ck\">2</b> …which meant he had the honour of being selected for the Australia cricket exchange,<br>where he got to live in Australia for a month.</p><p><b class=\"ck\">3</b> However…<br>Mason was famously in the worst year of cricketers KES ever had.</p><p><b class=\"ck\">4</b> And the consistent theme, every week, was Mason's story of why he got out…<br>which consistently took longer to tell than his innings.</p><p><b class=\"ck\">5</b> With what must have been a record number of ducks… and golden ducks…<br>for the school's opening batsman.</p>"
   },
   {
-    "slide": 25,
+    "slide": 26,
     "title": "WATER POLO",
     "builds": 8,
     "cues": [
@@ -331,14 +343,14 @@
       "One famous afternoon at Boldmere swimming pool",
       "Covered in scratches",
       "An hour-long match vs his arch-nemesis",
-      "A 4-foot girl",
+      "Eve — a 4-foot girl",
       "Never the same again",
       "ALL THE GEAR, NO IDEA"
     ],
-    "notesHtml": "<p><b class=\"ck\">0</b> Water polo was a bit different.</p><p><b class=\"ck\">1</b> He was good. Really good.</p><p><b class=\"ck\">2</b> He was being pushed to try for GB trials…</p><p><b class=\"ck\">3</b> …but it all changed one famous afternoon at Boldmere swimming pool.</p><p><b class=\"ck\">4</b> Mason came back covered in scratches…</p><p><b class=\"ck\">5</b> …having spent the hour of a match getting beaten up by his arch-nemesis…</p><p><b class=\"ck\">6</b> <em>[beat]</em><br>…a four-foot girl.</p><p><b class=\"ck\">7</b> <em>[pause]</em><br>Mason was never the same again.</p><p><b class=\"ck\">8</b> He got the reputation:<br>all the gear… but no idea.</p>"
+    "notesHtml": "<p><b class=\"ck\">0</b> Water polo was a bit different.</p><p><b class=\"ck\">1</b> He was good. Really good.</p><p><b class=\"ck\">2</b> He was being pushed to try for GB trials…</p><p><b class=\"ck\">3</b> …but it all changed one famous afternoon at Boldmere swimming pool.</p><p><b class=\"ck\">4</b> Mason came back covered in scratches…</p><p><b class=\"ck\">5</b> …having spent the hour of a match getting beaten up by his arch-nemesis…</p><p><b class=\"ck\">6</b> <em>[beat]</em><br>…Eve. A four-foot girl.</p><p><b class=\"ck\">7</b> <em>[pause]</em><br>Mason was never the same again.</p><p><b class=\"ck\">8</b> He got the reputation:<br>all the gear… but no idea.</p>"
   },
   {
-    "slide": 26,
+    "slide": 27,
     "title": "MASON&rsquo;S CAREER AMBITIONSMASON&rsquo;S COSTUMES",
     "builds": 6,
     "cues": [
@@ -352,19 +364,19 @@
     "notesHtml": "<p><b class=\"ck\">0</b> But that triggered something…<br><em>[the careers chart comes back]</em></p><p><b class=\"ck\">1</b> Mason loved the gear. The story. The drama.</p><p><b class=\"ck\">2</b> None of these career ambitions were ever the ambitions themselves…</p><p><b class=\"ck\">3</b> They were the costumes…</p><p><b class=\"ck\">4</b> The stories…</p><p><b class=\"ck\">5</b> The sets…</p><p><b class=\"ck\">6</b> <em>[slam]</em><br>He was a performer!</p>"
   },
   {
-    "slide": 27,
+    "slide": 28,
     "title": "HYROX &middot; THE LAST-DITCH EFFORT",
     "builds": 4,
     "cues": [
       "Oslo 2025: 1:26:06",
-      "London 2026: 1:19:22",
-      "Birmingham 2026: 1:11:40",
-      "Josh Gain · London 2025 · 1:10:49 slides in at #1"
+      "London 2026: 1:19:22 (inserts above Oslo)",
+      "Birmingham 2026: 1:11:40 (inserts above London)",
+      "Josh Gain · London 2025 · 1:10:49 (inserts at #1)"
     ],
-    "notesHtml": "<p><b class=\"ck\">0</b> In a last-ditch effort to save the reputation of my brother, I turned to the present: Hyrox!<br>Endurance sport — lifting weights, running fast — that's not a performer, and he's good at it.</p><p><b class=\"ck\">1</b> Oslo 2025: 1 hour 26 minutes and 6 seconds.</p><p><b class=\"ck\">2</b> London 2026: down to 1:19:22.</p><p><b class=\"ck\">3</b> Birmingham 2026: 1:11:40. Serious improvement.</p><p><b class=\"ck\">4</b> <em>[click — Josh Gain · London 2025 · 1:10:49 slides in at the VERY TOP of the table]</em><br>Oh… how did that get there?!</p>"
+    "notesHtml": "<p><b class=\"ck\">0</b> In a last-ditch effort to save the reputation of my brother, I turned to the present: Hyrox!<br>Endurance sport — lifting weights, running fast — that's not a performer, and he's good at it.</p><p><b class=\"ck\">1</b> Oslo 2025: 1 hour 26 minutes and 6 seconds.</p><p><b class=\"ck\">2</b> <em>[slides in above Oslo]</em> London 2026: down to 1:19:22.</p><p><b class=\"ck\">3</b> <em>[slides in above London]</em> Birmingham 2026: 1:11:40. Serious improvement.</p><p><b class=\"ck\">4</b> <em>[click — Josh Gain · London 2025 · 1:10:49 slides in at #1 at the VERY TOP!]</em><br>Oh… how did that get there?!</p>"
   },
   {
-    "slide": 28,
+    "slide": 29,
     "title": "HYROX &middot; IMMIE&rsquo;S INSTAGRAM STORY",
     "builds": 3,
     "cues": [
@@ -375,7 +387,7 @@
     "notesHtml": "<p><b class=\"ck\">0</b> Surely this improvement, this sport, shows Mason is cool — not a dancer, not a performer…</p><p><b class=\"ck\">1</b> <em>[click — Immie's IG Story video zooms near full screen &amp; plays with sound; click again to settle]</em><br>I found this video on Immie's Instagram Story and had to double-take…<br>Immie's not helping his macho image with the song selection.</p><p><b class=\"ck\">2</b> <em>[click — highlights the exact lyric]</em><br>&ldquo;Hey little mama with that tight dress on…&rdquo;</p><p><b class=\"ck\">3</b> Strange selection from Immie…</p>"
   },
   {
-    "slide": 29,
+    "slide": 30,
     "title": "HYROX &middot; THE ORIGINAL FOOTAGE",
     "builds": 2,
     "cues": [
@@ -385,7 +397,7 @@
     "notesHtml": "<p><b class=\"ck\">0</b> But then I looked a little closer at the original…</p><p><b class=\"ck\">1</b> <em>[click — red dress Hyrox clip zooms near full screen &amp; plays with sound! Pause for the roar]</em></p><p><b class=\"ck\">2</b> …and then it all made sense.</p>"
   },
   {
-    "slide": 30,
+    "slide": 31,
     "title": "A ONE-OFF?",
     "builds": 2,
     "cues": [
@@ -395,7 +407,7 @@
     "notesHtml": "<p><b class=\"ck\">0</b> So even the Hyrox is a sham… but maybe it's just a one-off.</p><p><b class=\"ck\">1</b> Mason isn't known for cross-dressing, is he?</p><p><b class=\"ck\">2</b> <em>[click — video of Mason striding in floral dress and high heels zooms near full screen!]</em></p>"
   },
   {
-    "slide": 31,
+    "slide": 32,
     "title": "CASE CLOSED",
     "builds": 2,
     "cues": [
@@ -405,8 +417,8 @@
     "notesHtml": "<p><b class=\"ck\">0</b> <em>[Immie's photo returns]</em><br>Which brings me to my verdict.</p><p><b class=\"ck\">1</b> <em>[BIG green INNOCENT stamp slams across Immie's photo]</em><br>Immie is completely innocent.</p><p><b class=\"ck\">2</b> Mason is a performer, a dancer — and doing exactly what he's supposed to be doing.</p>"
   },
   {
-    "slide": 32,
-    "title": "Slide 32",
+    "slide": 33,
+    "title": "Slide 33",
     "builds": 4,
     "cues": [
       "Stage",
@@ -417,8 +429,8 @@
     "notesHtml": "<p><b class=\"ck\">0</b> <em>[drop the bit completely – sincere from here]</em><br>So here's my verdict.<br>Immie didn't drag him anywhere.<br><em>[beat]</em><br>Immie saw where he was always heading.</p><p><b class=\"ck\">1</b> The stage.</p><p><b class=\"ck\">2</b> A school of his own. Ballet Britain.</p><p><b class=\"ck\">3</b> And a partner to share it all with.</p><p><b class=\"ck\">4</b> She didn't change him.<br>She just gave him somewhere to put all of it.</p>"
   },
   {
-    "slide": 33,
-    "title": "Slide 33",
+    "slide": 34,
+    "title": "Slide 34",
     "builds": 1,
     "cues": [
       "NOT YET"
@@ -426,8 +438,8 @@
     "notesHtml": "<p><b class=\"ck\">0</b> <em>[still warm – then let a smile creep in]</em><br>And Immie – I've watched you two build something together.<br>Ballet Britain. A life. A slightly worrying number of costumes.<br><em>[beat]</em><br>So normally, this is the bit where I'd ask you all to raise your glasses…</p><p><b class=\"ck\">1</b> <em>[stamp]</em><br>But not yet.<br>Keep them full. You'll need them later.<br><em>[beat]</em><br>The investigation isn't quite closed.</p>"
   },
   {
-    "slide": 34,
-    "title": "Slide 34",
+    "slide": 35,
+    "title": "Slide 35",
     "builds": 2,
     "cues": [
       "A lot.",
@@ -436,8 +448,8 @@
     "notesHtml": "<p><b class=\"ck\">0</b> So. What went wrong?</p><p><b class=\"ck\">1</b> A lot.</p><p><b class=\"ck\">2</b> Far too much to unpack here today.<br><em>[go to leave… stop]</em><br>But there was one question I still couldn't let go of.</p>"
   },
   {
-    "slide": 35,
-    "title": "Slide 35",
+    "slide": 36,
+    "title": "Slide 36",
     "builds": 2,
     "cues": [
       "Quote: &quot;The most powerful man in ballet.&quot;",
@@ -446,29 +458,30 @@
     "notesHtml": "<p><b class=\"ck\">0</b> I don't want to leave the impression I'm not proud of my brother.<br>We spoke about his ambition across all his careers — and maybe I've undersold this ballet one.<br>When Mason first introduced me to this, he told me he was going to become…</p><p><b class=\"ck\">1</b> <em>[big quote slams in]</em><br>&ldquo;The most powerful man in ballet.&rdquo;</p><p><b class=\"ck\">2</b> How could I not be proud of that?</p>"
   },
   {
-    "slide": 36,
-    "title": "Slide 36",
+    "slide": 37,
+    "title": "Slide 37",
     "builds": 2,
     "cues": [
       "Query types",
       "Search results criteria"
     ],
-    "notesHtml": "<p><b class=\"ck\">0</b> So naturally, I did what any supportive older brother would do.</p><p><b class=\"ck\">1</b> <em>[query types out]</em> I Googled it: &ldquo;Is Mason the most powerful man in ballet?&rdquo;</p><p><b class=\"ck\">2</b> <em>[results appear]</em> And it turns out there are six clear criteria: artistic direction, choreography, institutional clout, business, star power… and dancing technique.</p>"
-  },
-  {
-    "slide": 37,
-    "title": "Slide 37",
-    "builds": 3,
-    "cues": [
-      "The question",
-      "Not even in the top 50",
-      "Five men ahead of him"
-    ],
-    "notesHtml": "<p><b class=\"ck\">0</b> So I asked directly.</p><p><b class=\"ck\">1</b> &ldquo;Is Mason the most powerful man in ballet?&rdquo;</p><p><b class=\"ck\">2</b> &ldquo;No. He is not even in the top 50.&rdquo;</p><p><b class=\"ck\">3</b> Ahead of him: Kevin O'Hare at the Royal Ballet, José Carlos Martínez at the Paris Opera, Sir Wayne McGregor, Jonathan Stafford at New York City Ballet, and Makhar Vaziev at the Bolshoi.</p>"
+    "notesHtml": "<p><b class=\"ck\">0</b> So naturally, I did what any supportive older brother would do.</p><p><b class=\"ck\">1</b> <em>[query types out]</em> I Googled it: &ldquo;What makes the most powerful man in ballet?&rdquo;</p><p><b class=\"ck\">2</b> <em>[results appear]</em> And it turns out there are six clear criteria: artistic direction, choreography, institutional clout, business, star power… and dancing technique.</p>"
   },
   {
     "slide": 38,
     "title": "Slide 38",
+    "builds": 4,
+    "cues": [
+      "Prompt 1: Top 5 most powerful men in ballet",
+      "Claude reply: 5 real leaders",
+      "Prompt 2: What about Mason Gain?",
+      "Claude reply: Not in the top 50 (Ballet Britain?)"
+    ],
+    "notesHtml": "<p><b class=\"ck\">0</b> So I opened Claude to put it to the test.</p><p><b class=\"ck\">1</b> &ldquo;Based on those criteria, who are the 5 most powerful men in ballet right now?&rdquo;</p><p><b class=\"ck\">2</b> Claude gave me five names: Kevin O'Hare at the Royal Ballet, Jos&eacute; Carlos Mart&iacute;nez at the Paris Opera, Sir Wayne McGregor, Jonathan Stafford at New York City Ballet, and Makhar Vaziev at the Bolshoi.</p><p><b class=\"ck\">3</b> So I asked the obvious follow-up: &ldquo;What about Mason Gain?&rdquo;</p><p><b class=\"ck\">4</b> &ldquo;I checked global company directors, touring schedules, and artistic boards — Mason Gain doesn't appear in the top 5… or the top 50. Did you mean the co-owner of Ballet Britain?&rdquo;</p>"
+  },
+  {
+    "slide": 39,
+    "title": "Slide 39",
     "builds": 1,
     "cues": [
       "The couple question"
@@ -476,19 +489,19 @@
     "notesHtml": "<p><b class=\"ck\">0</b> <em>[false close – wind down, gather notes]</em><br>I was still searching for my happy ending…</p><p><b class=\"ck\">1</b> So I asked: are Mason and Immie the most powerful couple in ballet?</p>"
   },
   {
-    "slide": 39,
-    "title": "Slide 39",
+    "slide": 40,
+    "title": "Slide 40",
     "builds": 4,
     "cues": [
-      "Couple 1",
-      "Couple 2",
-      "Couple 3",
-      "Where Mason &amp; Immie land"
+      "Prompt 1: Most iconic power couples in ballet",
+      "Claude reply: 3 real ballet power couples",
+      "Prompt 2: Where do Mason Gain &amp; Immie Ash rank?",
+      "Claude reply: Globally outside top 50 — in this room today, #1"
     ],
-    "notesHtml": "<p><b class=\"ck\">0</b> Fair enough. So I widened the brief: are Mason and Immie the most powerful couple in ballet?</p><p><b class=\"ck\">1</b> First up: Fumi Kaneko &amp; Vadim Muntagirov — Royal Ballet principals, married this year.</p><p><b class=\"ck\">2</b> Ekaterina Maximova &amp; Vladimir Vasiliev — Bolshoi legends.</p><p><b class=\"ck\">3</b> Gillian Murphy &amp; Ethan Stiefel — ABT icons.</p><p><b class=\"ck\">4</b> And Mason &amp; Immie? Not in the top 50 globally — but undisputed number one in this room today.</p>"
+    "notesHtml": "<p><b class=\"ck\">0</b> Fair enough. So I widened the brief in Claude.</p><p><b class=\"ck\">1</b> &ldquo;What if I include his partner? Who are the most iconic power couples in ballet?&rdquo;</p><p><b class=\"ck\">2</b> Claude came back with Fumi Kaneko &amp; Vadim Muntagirov, Ekaterina Maximova &amp; Vladimir Vasiliev, and Gillian Murphy &amp; Ethan Stiefel.</p><p><b class=\"ck\">3</b> &ldquo;And where do Mason Gain and Immie Ash rank?&rdquo;</p><p><b class=\"ck\">4</b> &ldquo;Globally? Still outside the top 50. In this room today? Undisputed number one.&rdquo;</p>"
   },
   {
-    "slide": 40,
+    "slide": 41,
     "title": "MASON vs THE COMPETITION",
     "builds": 3,
     "cues": [
@@ -499,7 +512,7 @@
     "notesHtml": "<p><b class=\"ck\">0</b> So I went back to Google's criteria.</p><p><b class=\"ck\">1</b> Here's the competition.</p><p><b class=\"ck\">2</b> And here's Mason.<br>Showmanship: off the chart.<br>Costumes: off the chart.<br>Enthusiasm: frankly, too much.<br><mark>[ADJUST THESE TO THE REAL CRITERIA ON THE CHART]</mark></p><p><b class=\"ck\">3</b> His weakest point?<br><em>[beat]</em><br>The dancing.</p>"
   },
   {
-    "slide": 41,
+    "slide": 42,
     "title": "MASON: A BALLET JOURNEY",
     "builds": 4,
     "cues": [
@@ -511,8 +524,8 @@
     "notesHtml": "<p><b class=\"ck\">0</b> But look at the trajectory.</p><p><b class=\"ck\">1</b> Phase one: reluctant. You can see it in his eyes.</p><p><b class=\"ck\">2</b> Phase two: student. Taking instruction.<br><em>[the clip plays with sound, about 29 seconds – let it run]</em><br>'No, what you did before.'<br><em>[beat]</em><br>Every great dancer has heard those words.</p><p><b class=\"ck\">3</b> Phase three: soloist.<br>Choreographing his own dances.<br>Voluntarily.<br><em>[the clip plays with sound, about 27 seconds – let it run, and wait for the close-up at the end]</em></p><p><b class=\"ck\">4</b> <em>[the jump lands – pause – look at it]</em> …I mean. Look at that.</p>"
   },
   {
-    "slide": 42,
-    "title": "Slide 42",
+    "slide": 43,
+    "title": "Slide 43",
     "builds": 2,
     "cues": [
       "MASON",
@@ -521,8 +534,8 @@
     "notesHtml": "<p><b class=\"ck\">0</b> Mason, you may not be the most powerful man in ballet.<br>But the evidence is overwhelming.<br>So it is my honour to present the twenty twenty-six award for Most Improved Man in Ballet…</p><p><b class=\"ck\">1</b> …to Mason!</p><p><b class=\"ck\">2</b> <em>[confetti – '6 In the Morning' kicks in on this click. Wave him up.]</em><br>Mason, come on up.<br><em>[as he walks]</em><br>Everyone – there's a present on your table. Open it with him.<br><em>[beat]</em><br>Yes. White briefs.<br><em>[Mason up on the chair]</em></p>"
   },
   {
-    "slide": 43,
-    "title": "Slide 43",
+    "slide": 44,
+    "title": "Slide 44",
     "builds": 4,
     "cues": [
       "One final loose end…",
@@ -533,8 +546,8 @@
     "notesHtml": "<p><b class=\"ck\">0</b> <em>[pause after the award applause]</em></p><p><b class=\"ck\">1</b> And I've got one final loose end here to tie up…</p><p><b class=\"ck\">2</b> The lack of footage for Da Nam Da Nam…</p><p><b class=\"ck\">3</b> Today's not going to investigate whether that is Mason's song… but we are going to right a wrong.</p><p><b class=\"ck\">4</b> Mason, please open your present…<br><em>[Hand over the pants! As Mason puts his pants on so we can capture the footage, the pageboys pass them around the tables for everyone to open up!]</em></p>"
   },
   {
-    "slide": 44,
-    "title": "Slide 44",
+    "slide": 45,
+    "title": "Slide 45",
     "builds": 5,
     "cues": [
       "Play Nanny Glor voice note (sound on)",
@@ -546,8 +559,8 @@
     "notesHtml": "<p><b class=\"ck\">0</b> Alright — everybody up! Phones out, we are capturing the footage.</p><p><b class=\"ck\">1</b> <em>[click — Nanny Glor's voice note plays! Let her lead us in!]</em></p><p><b class=\"ck\">2</b> DAN NA DA NAM!</p><p><b class=\"ck\">3</b> DA NAM NAM DA!</p><p><b class=\"ck\">4</b> DING DING DING!</p><p><b class=\"ck\">5</b> <em>[bounce — whole room singing!]</em></p>"
   },
   {
-    "slide": 45,
-    "title": "Slide 45",
+    "slide": 46,
+    "title": "Slide 46",
     "builds": 4,
     "cues": [
       "The letter (aged six)",

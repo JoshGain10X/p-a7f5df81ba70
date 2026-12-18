@@ -136,7 +136,7 @@ const CHARTS = {
   const buildsOf = (i) => parseInt(slides[i].dataset.builds || '0', 10);
   const cuesOf = (i) => (slides[i].dataset.cues || '').split('|').filter(Boolean);
   // v15: ASSET_V cache-busts every media URL so a phone never pairs a new page with old cached files
-  const ASSET_V = '38';
+  const ASSET_V = '44';
   const entry = (v) => {
     if (v == null) return null;
     const o = Object.assign({}, typeof v === 'string' ? { src: v } : v);
@@ -220,7 +220,7 @@ const CHARTS = {
       if (v && v.src) {
         const vid = document.createElement('video');
         vid.muted = !v.sound; vid.loop = v.loop !== false;
-        if (v.sound) vid.dataset.sound = '1'; vid.playsInline = true; vid.preload = isTouch ? 'metadata' : 'auto';
+        if (v.sound) vid.dataset.sound = '1'; vid.playsInline = true; vid.preload = 'metadata';
         // iOS Safari: inline playback + muted attribute are required for autoplay; anything else starts on the next tap
         vid.setAttribute('playsinline', ''); vid.setAttribute('webkit-playsinline', '');
         if (!v.sound) vid.setAttribute('muted', '');
@@ -308,7 +308,19 @@ const CHARTS = {
     const gen = ++syncGen;
     if (typeof retryFailedPhotos === 'function') retryFailedPhotos();
     slides.forEach((s, i) => s.querySelectorAll('video, audio').forEach((v) => {
-      if (Math.abs(i - cur) <= 1 && v.preload !== 'auto') v.preload = 'auto';   // v15: fetch clips for this + adjacent slides
+      if (v.tagName === 'VIDEO') {
+        const near = i >= cur - 1 && i <= cur + 3; // v44: warm current + next 3 slides ahead (and 1 behind)
+        if (near) {
+          if (v.preload !== 'auto') v.preload = 'auto';
+          if (v.readyState === 0 && !v.dataset.loadKick) {
+            v.dataset.loadKick = '1';
+            v.muted = true;
+            try { v.load(); } catch (e) {}
+          }
+        } else if (v.preload !== 'metadata') {
+          v.preload = 'metadata';
+        }
+      }
       const want = isMediaWanted(v, i);
       if (want) {
         if (v._fade) { cancelAnimationFrame(v._fade); v._fade = null; v.volume = 1; }

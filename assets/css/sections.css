@@ -844,3 +844,43 @@
 .s-letter .lt-waterloo figure.photo{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;margin:0;border:0;transform:none!important}
 .s-letter .lt-toast-bar{position:absolute;left:195px;width:705px;bottom:48px;text-align:center;background:rgba(12,10,8,.88);border:2px solid rgba(246,230,196,.45);border-radius:16px;padding:18px 28px;z-index:20}
 .s-letter .lt-toast-bar .hand{font-family:'Caveat',cursive;font-size:74px;line-height:1;color:#f6e6c4}
+
+/* ===== v44 STYLES ===== */
+/* 1. NEW Section 3 Intro Slide (s-sportsman-intro) */
+.s-sportsman-intro .sp-wrap{position:absolute;left:150px;right:150px;top:215px;display:flex;flex-direction:column;gap:30px}
+.s-sportsman-intro .sp-l0{font-size:50px;font-weight:800;color:var(--muted);letter-spacing:-.01em}
+.s-sportsman-intro .sp-l1{font-size:66px;font-weight:900;color:var(--ink);line-height:1.12}
+.s-sportsman-intro .sp-l2{font-size:58px;font-weight:800;color:var(--red);line-height:1.15}
+.s-sportsman-intro .sp-tagrow{display:flex;align-items:center;gap:34px;margin-top:16px}
+.s-sportsman-intro .sp-taglead{font-size:40px;font-weight:700;color:var(--ink)}
+.s-sportsman-intro .sp-stamp{display:inline-block;padding:18px 40px;border:9px solid var(--red);border-radius:16px;color:var(--red);background:rgba(255,245,245,.95);font-size:46px;font-weight:900;letter-spacing:.06em;white-space:nowrap;text-transform:uppercase;box-shadow:0 16px 38px rgba(198,40,40,.22);--to:rotate(-2.5deg);--from:scale(1.6) rotate(-7deg)}
+.s-sportsman-intro .sp-go{position:absolute;left:150px;right:150px;bottom:76px;font-family:var(--hand);font-size:62px;color:var(--ink)}
+
+/* 2. Water Polo Eve nemesis label tweak */
+.s-polo .nem-t span{display:block;font-size:24px;font-weight:700;color:var(--muted);margin-top:4px}
+
+/* 3. Hyrox Results Table: EVERY row expands cleanly AT THE TOP! */
+.s-hyrox .hx-row{max-height:0;padding-top:0;padding-bottom:0;border-top-width:0;opacity:0;overflow:hidden;transform:translateY(-10px);transition:max-height .65s cubic-bezier(.22,.9,.24,1),padding .65s cubic-bezier(.22,.9,.24,1),opacity .45s ease .12s,transform .5s cubic-bezier(.22,.9,.24,1),border-top-width .45s ease !important}
+.s-hyrox .hx-row.on{max-height:150px;padding-top:30px;padding-bottom:30px;border-top-width:3px;border-top-color:rgba(0,0,0,.1);opacity:1;transform:none}
+.s-hyrox .hx-row.hx-josh.on{max-height:156px;padding-top:32px;padding-bottom:32px;border-top-width:4px;border-top-color:#d49b17;opacity:1;transform:none}
+
+/* 6. Realistic Multi-Prompt Claude Conversation Window (s-ai1 & s-ai2) */
+.s-claude{background:#F4F2EA !important}
+.cl-win{position:absolute;left:155px;right:155px;top:48px;bottom:48px;background:#FAF9F5;border:2px solid #E5E2D6;border-radius:26px;box-shadow:0 24px 64px rgba(24,20,15,.12);display:flex;flex-direction:column;overflow:hidden}
+.cl-bar{display:flex;align-items:center;justify-content:space-between;padding:18px 34px;border-bottom:1px solid #EAE7DC;background:#FAF9F5;flex:none}
+.cl-brand{display:flex;align-items:center;gap:14px;font-family:Georgia,'Times New Roman',serif;font-size:30px;font-weight:700;color:#1F1E1C;letter-spacing:-.01em}
+.cl-logo{width:34px;height:34px;display:inline-flex;align-items:center;justify-content:center}
+.cl-model{font-size:20px;font-weight:600;color:#73726C;background:#F0EEE6;padding:6px 16px;border-radius:999px}
+.cl-body{flex:1;padding:24px 44px;display:flex;flex-direction:column;gap:20px;overflow:hidden}
+.cl-u{align-self:flex-end;max-width:78%;background:#F0EEE6;color:#1F1E1C;border:1px solid #E4E1D5;border-radius:22px 22px 6px 22px;padding:16px 26px;font-size:29px;font-weight:600;line-height:1.3}
+.cl-a{display:flex;gap:18px;align-items:flex-start;max-width:94%}
+.cl-av{flex:none;width:44px;height:44px;border-radius:50%;background:#FFF4EF;border:1.5px solid #F2C9B9;display:flex;align-items:center;justify-content:center;margin-top:4px}
+.cl-at{font-family:Georgia,'Times New Roman',serif;font-size:27px;line-height:1.38;color:#262522}
+.cl-at b,.cl-at strong{font-weight:800;color:#141413}
+.cl-at ol{margin:10px 0 0;padding-left:1.35em;font-family:system-ui,-apple-system,sans-serif;font-size:25px;line-height:1.42}
+.cl-at ol li{margin-bottom:5px;font-weight:700;color:#1F1E1C}
+.cl-at ol li span{font-weight:500;color:#62605A}
+.cl-at .cl-punch{color:#B83227;font-weight:800}
+.cl-foot{padding:16px 34px 20px;border-top:1px solid #EAE7DC;background:#FAF9F5;flex:none}
+.cl-input{display:flex;align-items:center;justify-content:space-between;background:#FFFFFF;border:1.5px solid #DFDCD0;border-radius:16px;padding:13px 22px;font-size:22px;color:#9A9890;box-shadow:0 2px 8px rgba(0,0,0,.03)}
+.cl-send{width:34px;height:34px;border-radius:10px;background:#D97757;color:#fff;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:900}
