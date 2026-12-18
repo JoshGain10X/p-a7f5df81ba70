@@ -157,11 +157,7 @@
         body: JSON.stringify({ action: 'state', ...st }),
       }).catch(() => {});
     } else if (mode === 'online' && room && (phoneConnected || ov.classList.contains('open'))) {
-      fetch(`https://ntfy.sh/${room}-state`, {
-        method: 'POST',
-        mode: 'no-cors',
-        body: JSON.stringify({ type: 'state', ...st, ts: Date.now() }),
-      }).catch(() => {});
+      fetch(`https://ntfy.sh/${room}-state/publish?message=${encodeURIComponent(JSON.stringify({ type: 'state', ...st, ts: Date.now() }))}`, { cache: 'no-store' }).catch(() => {});
     }
   }
 

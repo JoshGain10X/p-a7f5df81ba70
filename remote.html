@@ -176,11 +176,7 @@
         body: JSON.stringify(payload),
       }).catch(() => setConn(false));
     } else {
-      fetch(`https://ntfy.sh/${room}-cmd`, {
-        method: 'POST',
-        mode: 'no-cors',
-        body: JSON.stringify({ type: 'cmd', ...payload, ts: Date.now() }),
-      }).catch(() => setConn(false));
+      fetch(`https://ntfy.sh/${room}-cmd/publish?message=${encodeURIComponent(JSON.stringify({ type: 'cmd', ...payload, ts: Date.now() }))}`, { cache: 'no-store' }).catch(() => setConn(false));
     }
   }
 
@@ -261,7 +257,7 @@
       sse = new EventSource(`https://ntfy.sh/${room}-state/sse`);
       sse.onopen = () => {
         setConn(true, 'Live · Connected');
-        fetch(`https://ntfy.sh/${room}-cmd`, { method: 'POST', mode: 'no-cors', body: JSON.stringify({ type: 'hello', ts: Date.now() }) }).catch(() => {});
+        fetch(`https://ntfy.sh/${room}-cmd/publish?message=${encodeURIComponent(JSON.stringify({ type: 'hello', ts: Date.now() }))}`, { cache: 'no-store' }).catch(() => {});
       };
       sse.onmessage = (ev) => {
         try {
