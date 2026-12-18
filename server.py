@@ -140,6 +140,46 @@ class SyncHub:
 
 
 HUB = SyncHub()
+
+CUSTOM_NOTES_PATH = ROOT / "assets" / "custom-notes.json"
+NOTES_LOCK = threading.Lock()
+
+
+def read_custom_notes():
+    with NOTES_LOCK:
+        if not CUSTOM_NOTES_PATH.exists():
+            return {}
+        try:
+            data = json.loads(CUSTOM_NOTES_PATH.read_text("utf-8"))
+            return data if isinstance(data, dict) else {}
+        except Exception:
+            return {}
+
+
+def update_custom_note(slide_id, text, reset=False):
+    slide_id = str(slide_id or "").strip()
+    if not slide_id:
+        return {"ok": False, "error": "missing slideId"}
+    with NOTES_LOCK:
+        notes = {}
+        if CUSTOM_NOTES_PATH.exists():
+            try:
+                d = json.loads(CUSTOM_NOTES_PATH.read_text("utf-8"))
+                if isinstance(d, dict):
+                    notes = d
+            except Exception:
+                notes = {}
+        if reset or text is None or str(text).strip() == "":
+            notes.pop(slide_id, None)
+        else:
+            notes[slide_id] = str(text)
+        CUSTOM_NOTES_PATH.parent.mkdir(parents=True, exist_ok=True)
+        tmp = CUSTOM_NOTES_PATH.with_suffix(".json.tmp")
+        tmp.write_text(json.dumps(notes, ensure_ascii=False, indent=2), "utf-8")
+        os.replace(tmp, CUSTOM_NOTES_PATH)
+    HUB.broadcast({"type": "notes-updated", "notes": notes})
+    return {"ok": True, "notes": notes}
+
 SERVER_PORT = 8765
 
 
@@ -187,6 +227,9 @@ class DeckHandler(http.server.SimpleHTTPRequestHandler):
         if parsed.path == "/api/state":
             self._send_json(HUB.get_state())
             return
+        if parsed.path == "/api/notes":
+            self._send_json(read_custom_notes())
+            return
         if parsed.path == "/api/events":
             qs = urllib.parse.parse_qs(parsed.query)
             role = (qs.get("role") or ["phone"])[0]
@@ -215,6 +258,16 @@ class DeckHandler(http.server.SimpleHTTPRequestHandler):
 
     def do_POST(self):
         parsed = urllib.parse.urlparse(self.path)
+        if parsed.path == "/api/notes":
+            length = int(self.headers.get("Content-Length", "0") or "0")
+            raw = self.rfile.read(length) if length > 0 else b"{}"
+            try:
+                payload = json.loads(raw.decode("utf-8"))
+            except Exception:
+                self._send_json({"ok": False, "error": "bad json"}, code=400)
+                return
+            self._send_json(update_custom_note(payload.get("slideId"), payload.get("text"), bool(payload.get("reset"))))
+            return
         if parsed.path == "/api/cmd":
             length = int(self.headers.get("Content-Length", "0") or "0")
             raw = self.rfile.read(length) if length > 0 else b"{}"

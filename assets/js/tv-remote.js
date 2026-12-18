@@ -121,6 +121,7 @@
   // Keyboard shortcut: R toggles overlay, Esc closes overlay
   document.addEventListener('keydown', (e) => {
     if (e.metaKey || e.ctrlKey || e.altKey) return;
+    if (e.target && /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
     if (e.key === 'r' || e.key === 'R') {
       e.preventDefault();
       e.stopPropagation();
@@ -177,6 +178,8 @@
           if (msg.type === 'cmd') {
             setConnected(true);
             applyCommand(msg);
+          } else if (msg.type === 'notes-updated' && msg.notes) {
+            window.dispatchEvent(new CustomEvent('bms-notes-updated', { detail: msg.notes }));
           } else if (msg.type === 'presence') {
             setConnected(!!msg.phoneConnected);
             if (msg.phoneConnected) pushState(true);

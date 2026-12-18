@@ -134,7 +134,7 @@ const CHARTS = {
   const buildsOf = (i) => parseInt(slides[i].dataset.builds || '0', 10);
   const cuesOf = (i) => (slides[i].dataset.cues || '').split('|').filter(Boolean);
   // v15: ASSET_V cache-busts every media URL so a phone never pairs a new page with old cached files
-  const ASSET_V = '34';
+  const ASSET_V = '35';
   const entry = (v) => {
     if (v == null) return null;
     const o = Object.assign({}, typeof v === 'string' ? { src: v } : v);
@@ -512,18 +512,87 @@ const CHARTS = {
   }
   function nextSlide() { if (cur < total - 1) show(cur + 1, 0); }
 
-  /* ---------- presenter notes ---------- */
+  /* ---------- presenter notes (Edit mode + disk/localStorage persistence) ---------- */
+  const NOTES_LS = 'bms_custom_notes_v1';
+  let customNotes = {};
+  let notesEditing = false;
+  try { customNotes = JSON.parse(localStorage.getItem(NOTES_LS) || '{}') || {}; } catch (_) {}
+
+  function slideIdOf(i) {
+    const toks = Array.from(slides[i].classList).filter((t) => !['slide', 'gen', 'dark', 'wide-clip', 'active'].includes(t) && !/^b\d+$/.test(t));
+    return toks[0] || ('slide-' + (i + 1));
+  }
+  function htmlToPlain(htmlStr) {
+    const d = document.createElement('div');
+    d.innerHTML = htmlStr || '';
+    const ps = d.querySelectorAll('p');
+    if (!ps.length) return (d.textContent || '').trim();
+    return Array.from(ps).map((p) => {
+      const ck = p.querySelector('b.ck');
+      const num = ck ? ck.textContent.trim() : '';
+      if (ck) ck.remove();
+      const txt = p.innerHTML.replace(/<br\s*\/?>/gi, '\n').replace(/<[^>]+>/g, '');
+      const dec = document.createElement('textarea');
+      dec.innerHTML = txt;
+      return (num !== '' ? '[' + num + '] ' : '') + dec.value.trim();
+    }).join('\n\n');
+  }
+  function plainToHtml(txt) {
+    const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    return String(txt || '').split(/\n\s*\n/).filter((b) => b.trim()).map((blk) => {
+      const m = /^\[(\d+)\]\s*([\s\S]*)$/.exec(blk.trim());
+      if (m) return '<p><b class="ck">' + m[1] + '</b> ' + esc(m[2]).replace(/\n/g, '<br>') + '</p>';
+      return '<p>' + esc(blk.trim()).replace(/\n/g, '<br>') + '</p>';
+    }).join('');
+  }
+  if (location.protocol !== 'file:') {
+    fetch('/api/notes', { cache: 'no-store' }).then((r) => (r.ok ? r.json() : null)).then((d) => {
+      if (d && typeof d === 'object') { customNotes = Object.assign({}, customNotes, d); try { localStorage.setItem(NOTES_LS, JSON.stringify(customNotes)); } catch (_) {} renderNotes(); }
+    }).catch(() => {});
+    window.addEventListener('bms-notes-updated', (ev) => {
+      if (ev.detail && typeof ev.detail === 'object') { customNotes = ev.detail; try { localStorage.setItem(NOTES_LS, JSON.stringify(customNotes)); } catch (_) {} if (!notesEditing) renderNotes(); }
+    });
+  }
+  function saveMacNote(sid, text, reset) {
+    if (reset || !text || !text.trim()) delete customNotes[sid]; else customNotes[sid] = text;
+    try { localStorage.setItem(NOTES_LS, JSON.stringify(customNotes)); } catch (_) {}
+    if (location.protocol !== 'file:') {
+      fetch('/api/notes', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ slideId: sid, text: reset ? null : text, reset: !!reset }) }).catch(() => {});
+    }
+  }
   function renderNotes() {
     if (notesEl.classList.contains('hidden')) return;
+    const sid = slideIdOf(cur);
+    const hasCustom = Object.prototype.hasOwnProperty.call(customNotes, sid);
     const aside = slides[cur].querySelector('.notes');
     const max = buildsOf(cur), cues = cuesOf(cur);
-    notesEl.querySelector('.n-pos').textContent = 'Slide ' + (cur + 1) + '/' + total + '  ·  click ' + step + '/' + max + (zq ? '  ·  ZOOM ' + (zq.i + 1) + '/' + zq.list.length : '') + (zoomOn ? '' : '  ·  zoom off');
+    const posEl = notesEl.querySelector('.n-pos');
+    posEl.innerHTML = 'Slide ' + (cur + 1) + '/' + total + '  ·  click ' + step + '/' + max + (zq ? '  ·  ZOOM ' + (zq.i + 1) + '/' + zq.list.length : '') + (zoomOn ? '' : '  ·  zoom off')
+      + (hasCustom ? ' <span style="background:#2e7d32;color:#fff;font-size:11px;padding:2px 7px;border-radius:99px;margin-left:6px">Edited</span>' : '')
+      + ' <button type="button" id="n-edit-btn" style="margin-left:10px;background:#262b3b;color:#fff;border:1px solid rgba(255,255,255,.25);border-radius:6px;padding:2px 10px;font-size:12px;font-weight:700;cursor:pointer">' + (notesEditing ? 'Editing…' : 'Edit') + '</button>';
+    const eb = posEl.querySelector('#n-edit-btn');
+    if (eb) eb.onclick = (ev) => { ev.stopPropagation(); notesEditing = !notesEditing; renderNotes(); };
     notesEl.querySelector('.n-next').innerHTML = zq ? (zq.i + 1 < zq.list.length ? 'Next click: zoom the next photo/clip' : 'Next click: settle the photo/clip back into place') : step < max
       ? 'Next click: ' + (cues[step] || 'build ' + (step + 1))
       : (cur < total - 1 ? 'Next click: next slide' : 'End of deck');
     const body = notesEl.querySelector('.n-body');
-    body.innerHTML = aside ? aside.innerHTML : '';
-    // highlight the beat for the current click (script notes are one <p> per click, starting at click 0)
+    if (notesEditing) {
+      const curTxt = hasCustom ? customNotes[sid] : htmlToPlain(aside ? aside.innerHTML : '');
+      body.innerHTML = '<div style="display:flex;gap:8px;margin-bottom:8px">'
+        + '<button type="button" id="n-save" style="background:#2e7d32;color:#fff;border:0;border-radius:7px;padding:6px 14px;font-weight:800;cursor:pointer">Save</button>'
+        + '<button type="button" id="n-cancel" style="background:#333;color:#ddd;border:1px solid #555;border-radius:7px;padding:6px 12px;font-weight:700;cursor:pointer">Cancel</button>'
+        + (hasCustom ? '<button type="button" id="n-reset" style="margin-left:auto;background:none;color:#ff8a80;border:1px solid rgba(255,138,128,.4);border-radius:7px;padding:6px 12px;font-weight:700;cursor:pointer">Reset</button>' : '')
+        + '</div><textarea id="n-ta" style="width:100%;min-height:170px;background:#11141d;color:#fff;border:1px solid rgba(255,255,255,.25);border-radius:10px;padding:12px;font:16px/1.45 system-ui,-apple-system,sans-serif;resize:vertical"></textarea>';
+      const ta = body.querySelector('#n-ta');
+      ta.value = curTxt;
+      ta.focus();
+      body.querySelector('#n-save').onclick = () => { saveMacNote(sid, ta.value, false); notesEditing = false; renderNotes(); };
+      body.querySelector('#n-cancel').onclick = () => { notesEditing = false; renderNotes(); };
+      const rb = body.querySelector('#n-reset');
+      if (rb) rb.onclick = () => { saveMacNote(sid, null, true); notesEditing = false; renderNotes(); };
+      return;
+    }
+    body.innerHTML = hasCustom ? plainToHtml(customNotes[sid]) : (aside ? aside.innerHTML : '');
     const ps = body.querySelectorAll('p');
     if (ps.length === max + 1 && ps[step]) {
       ps[step].classList.add('now');
@@ -557,6 +626,7 @@ const CHARTS = {
   /* ---------- input ---------- */
   document.addEventListener('keydown', (e) => {
     if (e.ctrlKey || e.metaKey || e.altKey) return;
+    if (e.target && /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
     const k = e.key;
     if (gotoBuf !== null) {
       if (/^[0-9]$/.test(k)) { gotoBuf += k; gotoEl.textContent = 'Go to slide: ' + gotoBuf + '_'; armGoto(); e.preventDefault(); return; }
