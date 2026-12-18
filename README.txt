@@ -1,4 +1,4 @@
-MASON: MY LITTLE BROTHER — best man deck v27 (full speech, 50 slides, 286 clicks incl. 44 zoom clicks; closes on Mason's letter + the toast)
+MASON: MY LITTLE BROTHER — best man deck v28 (full speech, 50 slides, 286 clicks incl. 44 zoom clicks; closes on Mason's letter + the toast)
 
 RUN LOCALLY: double-click index.html (Chrome recommended), press F for fullscreen. Works fully offline.
 LIVE LINK (once published): https://joshgain10x.github.io/p-a7f5df81ba70/   (unlisted, no password)
@@ -347,3 +347,8 @@ v27 NOTES
   Slide 18 (THE ORIGINAL PERFORMANCE): updated dan-nam-reconstruction.mp4 and poster dan-nam-reconstruction.jpg with
   refined choreography — both feet firmly planted on the chair, exaggerated camp side-to-side hip wiggle, upper arm
   tucked to his side swinging from the elbow down, synced to Nanny Glor's 12 s audio.
+
+v28 NOTES
+  Slide 18 (THE ORIGINAL PERFORMANCE): updated dan-nam-reconstruction.mp4 with circular forearm-whipping motion from
+  the elbow down while keeping both feet firmly planted and the camp side-to-side hip wiggle, synced to Nanny Glor's
+  12 s audio.
